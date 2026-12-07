@@ -1,0 +1,1602 @@
+{
+  "version": 1,
+  "source": "Airbnb search",
+  "collectedAt": "2026-12-07",
+  "currency": "USD",
+  "priceBasis": "search-displayed-30-night-total",
+  "adults": 1,
+  "roomType": "entire-home",
+  "maxBedrooms": 1,
+  "cities": [
+    {
+      "cityId": "guadalajara",
+      "medianTotalCents": 108000,
+      "sampleSize": 33,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Guadalajara%2C%20Mexico/homes?tab_id=home_tab&query=Guadalajara%2C+Mexico&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=20.9267&ne_lng=-103.0975&sw_lat=20.4267&sw_lng=-103.5975&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Guadalajara%2C%20Mexico/homes?tab_id=home_tab&query=Guadalajara%2C+Mexico&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=20.9267&ne_lng=-103.0975&sw_lat=20.4267&sw_lng=-103.5975&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Guadalajara%2C%20Mexico/homes?tab_id=home_tab&query=Guadalajara%2C+Mexico&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=20.9267&ne_lng=-103.0975&sw_lat=20.4267&sw_lng=-103.5975&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "buenos-aires",
+      "medianTotalCents": 134000,
+      "sampleSize": 52,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Buenos%20Aires%2C%20Argentina/homes?tab_id=home_tab&query=Buenos+Aires%2C+Argentina&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-34.3537&ne_lng=-58.1316&sw_lat=-34.8537&sw_lng=-58.6316&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Buenos%20Aires%2C%20Argentina/homes?tab_id=home_tab&query=Buenos+Aires%2C+Argentina&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-34.3537&ne_lng=-58.1316&sw_lat=-34.8537&sw_lng=-58.6316&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Buenos%20Aires%2C%20Argentina/homes?tab_id=home_tab&query=Buenos+Aires%2C+Argentina&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-34.3537&ne_lng=-58.1316&sw_lat=-34.8537&sw_lng=-58.6316&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "santiago",
+      "medianTotalCents": 134000,
+      "sampleSize": 46,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Santiago%2C%20Chile/homes?tab_id=home_tab&query=Santiago%2C+Chile&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-33.1989&ne_lng=-70.4193&sw_lat=-33.6989&sw_lng=-70.9193&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Santiago%2C%20Chile/homes?tab_id=home_tab&query=Santiago%2C+Chile&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-33.1989&ne_lng=-70.4193&sw_lat=-33.6989&sw_lng=-70.9193&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Santiago%2C%20Chile/homes?tab_id=home_tab&query=Santiago%2C+Chile&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-33.1989&ne_lng=-70.4193&sw_lat=-33.6989&sw_lng=-70.9193&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "lima",
+      "medianTotalCents": 137000,
+      "sampleSize": 39,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Lima%2C%20Peru/homes?tab_id=home_tab&query=Lima%2C+Peru&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-11.7964&ne_lng=-76.7928&sw_lat=-12.2964&sw_lng=-77.2928&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Lima%2C%20Peru/homes?tab_id=home_tab&query=Lima%2C+Peru&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-11.7964&ne_lng=-76.7928&sw_lat=-12.2964&sw_lng=-77.2928&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Lima%2C%20Peru/homes?tab_id=home_tab&query=Lima%2C+Peru&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-11.7964&ne_lng=-76.7928&sw_lat=-12.2964&sw_lng=-77.2928&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "bogota",
+      "medianTotalCents": 107000,
+      "sampleSize": 32,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Bogot%C3%A1%2C%20Colombia/homes?tab_id=home_tab&query=Bogot%C3%A1%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=4.961&ne_lng=-73.8221&sw_lat=4.461&sw_lng=-74.3221&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Bogot%C3%A1%2C%20Colombia/homes?tab_id=home_tab&query=Bogot%C3%A1%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=4.961&ne_lng=-73.8221&sw_lat=4.461&sw_lng=-74.3221&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Bogot%C3%A1%2C%20Colombia/homes?tab_id=home_tab&query=Bogot%C3%A1%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=4.961&ne_lng=-73.8221&sw_lat=4.461&sw_lng=-74.3221&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "mexico-city",
+      "medianTotalCents": 163000,
+      "sampleSize": 38,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Mexico%20City%2C%20Mexico/homes?tab_id=home_tab&query=Mexico+City%2C+Mexico&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=19.6826&ne_lng=-98.8832&sw_lat=19.1826&sw_lng=-99.3832&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Mexico%20City%2C%20Mexico/homes?tab_id=home_tab&query=Mexico+City%2C+Mexico&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=19.6826&ne_lng=-98.8832&sw_lat=19.1826&sw_lng=-99.3832&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Mexico%20City%2C%20Mexico/homes?tab_id=home_tab&query=Mexico+City%2C+Mexico&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=19.6826&ne_lng=-98.8832&sw_lat=19.1826&sw_lng=-99.3832&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "medellin",
+      "medianTotalCents": 122000,
+      "sampleSize": 37,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Medell%C3%ADn%2C%20Colombia/homes?tab_id=home_tab&query=Medell%C3%ADn%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=6.48083&ne_lng=-75.34056&sw_lat=5.98083&sw_lng=-75.84056&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Medell%C3%ADn%2C%20Colombia/homes?tab_id=home_tab&query=Medell%C3%ADn%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=6.48083&ne_lng=-75.34056&sw_lat=5.98083&sw_lng=-75.84056&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Medell%C3%ADn%2C%20Colombia/homes?tab_id=home_tab&query=Medell%C3%ADn%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=6.48083&ne_lng=-75.34056&sw_lat=5.98083&sw_lng=-75.84056&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "cali",
+      "medianTotalCents": 173000,
+      "sampleSize": 16,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Cali%2C%20Colombia/homes?tab_id=home_tab&query=Cali%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=3.67056&ne_lng=-76.27222&sw_lat=3.17056&sw_lng=-76.77222&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Cali%2C%20Colombia/homes?tab_id=home_tab&query=Cali%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=3.67056&ne_lng=-76.27222&sw_lat=3.17056&sw_lng=-76.77222&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Cali%2C%20Colombia/homes?tab_id=home_tab&query=Cali%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=3.67056&ne_lng=-76.27222&sw_lat=3.17056&sw_lng=-76.77222&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "rio-de-janeiro",
+      "medianTotalCents": 198000,
+      "sampleSize": 56,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Rio%20de%20Janeiro%2C%20Brazil/homes?tab_id=home_tab&query=Rio+de+Janeiro%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-22.6611&ne_lng=-42.9556&sw_lat=-23.1611&sw_lng=-43.4556&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Rio%20de%20Janeiro%2C%20Brazil/homes?tab_id=home_tab&query=Rio+de+Janeiro%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-22.6611&ne_lng=-42.9556&sw_lat=-23.1611&sw_lng=-43.4556&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Rio%20de%20Janeiro%2C%20Brazil/homes?tab_id=home_tab&query=Rio+de+Janeiro%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-22.6611&ne_lng=-42.9556&sw_lat=-23.1611&sw_lng=-43.4556&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "barranquilla",
+      "medianTotalCents": 123000,
+      "sampleSize": 31,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Barranquilla%2C%20Colombia/homes?tab_id=home_tab&query=Barranquilla%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=11.2185&ne_lng=-74.5569&sw_lat=10.7185&sw_lng=-75.0569&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Barranquilla%2C%20Colombia/homes?tab_id=home_tab&query=Barranquilla%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=11.2185&ne_lng=-74.5569&sw_lat=10.7185&sw_lng=-75.0569&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Barranquilla%2C%20Colombia/homes?tab_id=home_tab&query=Barranquilla%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=11.2185&ne_lng=-74.5569&sw_lat=10.7185&sw_lng=-75.0569&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "sao-paulo",
+      "medianTotalCents": 120000,
+      "sampleSize": 57,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/S%C3%A3o%20Paulo%2C%20Brazil/homes?tab_id=home_tab&query=S%C3%A3o+Paulo%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-23.3005&ne_lng=-46.3833&sw_lat=-23.8005&sw_lng=-46.8833&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/S%C3%A3o%20Paulo%2C%20Brazil/homes?tab_id=home_tab&query=S%C3%A3o+Paulo%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-23.3005&ne_lng=-46.3833&sw_lat=-23.8005&sw_lng=-46.8833&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/S%C3%A3o%20Paulo%2C%20Brazil/homes?tab_id=home_tab&query=S%C3%A3o+Paulo%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-23.3005&ne_lng=-46.3833&sw_lat=-23.8005&sw_lng=-46.8833&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "curitiba",
+      "medianTotalCents": 84000,
+      "sampleSize": 34,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Curitiba%2C%20Brazil/homes?tab_id=home_tab&query=Curitiba%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-25.1784&ne_lng=-49.0233&sw_lat=-25.6784&sw_lng=-49.5233&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Curitiba%2C%20Brazil/homes?tab_id=home_tab&query=Curitiba%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-25.1784&ne_lng=-49.0233&sw_lat=-25.6784&sw_lng=-49.5233&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Curitiba%2C%20Brazil/homes?tab_id=home_tab&query=Curitiba%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-25.1784&ne_lng=-49.0233&sw_lat=-25.6784&sw_lng=-49.5233&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "caracas",
+      "medianTotalCents": 161000,
+      "sampleSize": 24,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Caracas%2C%20Venezuela/homes?tab_id=home_tab&query=Caracas%2C+Venezuela&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=10.75611&ne_lng=-66.66444&sw_lat=10.25611&sw_lng=-67.16444&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Caracas%2C%20Venezuela/homes?tab_id=home_tab&query=Caracas%2C+Venezuela&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=10.75611&ne_lng=-66.66444&sw_lat=10.25611&sw_lng=-67.16444&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Caracas%2C%20Venezuela/homes?tab_id=home_tab&query=Caracas%2C+Venezuela&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=10.75611&ne_lng=-66.66444&sw_lat=10.25611&sw_lng=-67.16444&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "quito",
+      "medianTotalCents": 63000,
+      "sampleSize": 22,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Quito%2C%20Ecuador/homes?tab_id=home_tab&query=Quito%2C+Ecuador&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=0.03&ne_lng=-78.2625&sw_lat=-0.47&sw_lng=-78.7625&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Quito%2C%20Ecuador/homes?tab_id=home_tab&query=Quito%2C+Ecuador&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=0.03&ne_lng=-78.2625&sw_lat=-0.47&sw_lng=-78.7625&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Quito%2C%20Ecuador/homes?tab_id=home_tab&query=Quito%2C+Ecuador&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=0.03&ne_lng=-78.2625&sw_lat=-0.47&sw_lng=-78.7625&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "montevideo",
+      "medianTotalCents": 179000,
+      "sampleSize": 50,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Montevideo%2C%20Uruguay/homes?tab_id=home_tab&query=Montevideo%2C+Uruguay&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-34.6511&ne_lng=-55.9145&sw_lat=-35.1511&sw_lng=-56.4145&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Montevideo%2C%20Uruguay/homes?tab_id=home_tab&query=Montevideo%2C+Uruguay&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-34.6511&ne_lng=-55.9145&sw_lat=-35.1511&sw_lng=-56.4145&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Montevideo%2C%20Uruguay/homes?tab_id=home_tab&query=Montevideo%2C+Uruguay&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-34.6511&ne_lng=-55.9145&sw_lat=-35.1511&sw_lng=-56.4145&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "asuncion",
+      "medianTotalCents": 116000,
+      "sampleSize": 48,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Asunci%C3%B3n%2C%20Paraguay/homes?tab_id=home_tab&query=Asunci%C3%B3n%2C+Paraguay&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-25.03&ne_lng=-57.3844&sw_lat=-25.53&sw_lng=-57.8844&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Asunci%C3%B3n%2C%20Paraguay/homes?tab_id=home_tab&query=Asunci%C3%B3n%2C+Paraguay&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-25.03&ne_lng=-57.3844&sw_lat=-25.53&sw_lng=-57.8844&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Asunci%C3%B3n%2C%20Paraguay/homes?tab_id=home_tab&query=Asunci%C3%B3n%2C+Paraguay&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-25.03&ne_lng=-57.3844&sw_lat=-25.53&sw_lng=-57.8844&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "la-paz",
+      "medianTotalCents": 68000,
+      "sampleSize": 38,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/La%20Paz%2C%20Bolivia/homes?tab_id=home_tab&query=La+Paz%2C+Bolivia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-16.2397&ne_lng=-67.8693&sw_lat=-16.7397&sw_lng=-68.3693&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/La%20Paz%2C%20Bolivia/homes?tab_id=home_tab&query=La+Paz%2C+Bolivia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-16.2397&ne_lng=-67.8693&sw_lat=-16.7397&sw_lng=-68.3693&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/La%20Paz%2C%20Bolivia/homes?tab_id=home_tab&query=La+Paz%2C+Bolivia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-16.2397&ne_lng=-67.8693&sw_lat=-16.7397&sw_lng=-68.3693&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "santa-cruz-de-la-sierra",
+      "medianTotalCents": 72000,
+      "sampleSize": 49,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Santa%20Cruz%20de%20la%20Sierra%2C%20Bolivia/homes?tab_id=home_tab&query=Santa+Cruz+de+la+Sierra%2C+Bolivia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-17.5333&ne_lng=-62.9312&sw_lat=-18.0333&sw_lng=-63.4312&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Santa%20Cruz%20de%20la%20Sierra%2C%20Bolivia/homes?tab_id=home_tab&query=Santa+Cruz+de+la+Sierra%2C+Bolivia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-17.5333&ne_lng=-62.9312&sw_lat=-18.0333&sw_lng=-63.4312&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Santa%20Cruz%20de%20la%20Sierra%2C%20Bolivia/homes?tab_id=home_tab&query=Santa+Cruz+de+la+Sierra%2C+Bolivia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-17.5333&ne_lng=-62.9312&sw_lat=-18.0333&sw_lng=-63.4312&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "cochabamba",
+      "medianTotalCents": 52000,
+      "sampleSize": 45,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Cochabamba%2C%20Bolivia/homes?tab_id=home_tab&query=Cochabamba%2C+Bolivia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-17.1395&ne_lng=-65.9068&sw_lat=-17.6395&sw_lng=-66.4068&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Cochabamba%2C%20Bolivia/homes?tab_id=home_tab&query=Cochabamba%2C+Bolivia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-17.1395&ne_lng=-65.9068&sw_lat=-17.6395&sw_lng=-66.4068&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Cochabamba%2C%20Bolivia/homes?tab_id=home_tab&query=Cochabamba%2C+Bolivia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-17.1395&ne_lng=-65.9068&sw_lat=-17.6395&sw_lng=-66.4068&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "san-salvador",
+      "medianTotalCents": 151000,
+      "sampleSize": 20,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/San%20Salvador%2C%20El%20Salvador/homes?tab_id=home_tab&query=San+Salvador%2C+El+Salvador&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=13.9429&ne_lng=-88.9682&sw_lat=13.4429&sw_lng=-89.4682&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/San%20Salvador%2C%20El%20Salvador/homes?tab_id=home_tab&query=San+Salvador%2C+El+Salvador&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=13.9429&ne_lng=-88.9682&sw_lat=13.4429&sw_lng=-89.4682&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/San%20Salvador%2C%20El%20Salvador/homes?tab_id=home_tab&query=San+Salvador%2C+El+Salvador&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=13.9429&ne_lng=-88.9682&sw_lat=13.4429&sw_lng=-89.4682&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "cuenca",
+      "medianTotalCents": 72000,
+      "sampleSize": 43,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Cuenca%2C%20Ecuador/homes?tab_id=home_tab&query=Cuenca%2C+Ecuador&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-2.6474&ne_lng=-78.7545&sw_lat=-3.1474&sw_lng=-79.2545&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Cuenca%2C%20Ecuador/homes?tab_id=home_tab&query=Cuenca%2C+Ecuador&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-2.6474&ne_lng=-78.7545&sw_lat=-3.1474&sw_lng=-79.2545&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Cuenca%2C%20Ecuador/homes?tab_id=home_tab&query=Cuenca%2C+Ecuador&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-2.6474&ne_lng=-78.7545&sw_lat=-3.1474&sw_lng=-79.2545&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "arequipa",
+      "medianTotalCents": 83000,
+      "sampleSize": 37,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Arequipa%2C%20Peru/homes?tab_id=home_tab&query=Arequipa%2C+Peru&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-16.1488&ne_lng=-71.2875&sw_lat=-16.6488&sw_lng=-71.7875&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Arequipa%2C%20Peru/homes?tab_id=home_tab&query=Arequipa%2C+Peru&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-16.1488&ne_lng=-71.2875&sw_lat=-16.6488&sw_lng=-71.7875&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Arequipa%2C%20Peru/homes?tab_id=home_tab&query=Arequipa%2C+Peru&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-16.1488&ne_lng=-71.2875&sw_lat=-16.6488&sw_lng=-71.7875&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "puebla",
+      "medianTotalCents": 94000,
+      "sampleSize": 28,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Puebla%2C%20Mexico/homes?tab_id=home_tab&query=Puebla%2C+Mexico&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=19.283&ne_lng=-97.933&sw_lat=18.783&sw_lng=-98.433&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Puebla%2C%20Mexico/homes?tab_id=home_tab&query=Puebla%2C+Mexico&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=19.283&ne_lng=-97.933&sw_lat=18.783&sw_lng=-98.433&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Puebla%2C%20Mexico/homes?tab_id=home_tab&query=Puebla%2C+Mexico&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=19.283&ne_lng=-97.933&sw_lat=18.783&sw_lng=-98.433&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "salvador",
+      "medianTotalCents": 225000,
+      "sampleSize": 44,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Salvador%2C%20Brazil/homes?tab_id=home_tab&query=Salvador%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-12.7214&ne_lng=-38.2514&sw_lat=-13.2214&sw_lng=-38.7514&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Salvador%2C%20Brazil/homes?tab_id=home_tab&query=Salvador%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-12.7214&ne_lng=-38.2514&sw_lat=-13.2214&sw_lng=-38.7514&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Salvador%2C%20Brazil/homes?tab_id=home_tab&query=Salvador%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-12.7214&ne_lng=-38.2514&sw_lat=-13.2214&sw_lng=-38.7514&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "cartagena",
+      "medianTotalCents": null,
+      "sampleSize": 0,
+      "error": "Server Error"
+    },
+    {
+      "cityId": "cusco",
+      "medianTotalCents": 111000,
+      "sampleSize": 31,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Cusco%2C%20Peru/homes?tab_id=home_tab&query=Cusco%2C+Peru&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-13.2766&ne_lng=-71.7175&sw_lat=-13.7766&sw_lng=-72.2175&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Cusco%2C%20Peru/homes?tab_id=home_tab&query=Cusco%2C+Peru&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-13.2766&ne_lng=-71.7175&sw_lat=-13.7766&sw_lng=-72.2175&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Cusco%2C%20Peru/homes?tab_id=home_tab&query=Cusco%2C+Peru&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-13.2766&ne_lng=-71.7175&sw_lat=-13.7766&sw_lng=-72.2175&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "trujillo",
+      "medianTotalCents": 70000,
+      "sampleSize": 17,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Trujillo%2C%20Peru/homes?tab_id=home_tab&query=Trujillo%2C+Peru&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-7.862&ne_lng=-78.7791&sw_lat=-8.362&sw_lng=-79.2791&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Trujillo%2C%20Peru/homes?tab_id=home_tab&query=Trujillo%2C+Peru&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-7.862&ne_lng=-78.7791&sw_lat=-8.362&sw_lng=-79.2791&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Trujillo%2C%20Peru/homes?tab_id=home_tab&query=Trujillo%2C+Peru&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-7.862&ne_lng=-78.7791&sw_lat=-8.362&sw_lng=-79.2791&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "bucaramanga",
+      "medianTotalCents": 81000,
+      "sampleSize": 26,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Bucaramanga%2C%20Colombia/homes?tab_id=home_tab&query=Bucaramanga%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=7.3694&ne_lng=-72.8698&sw_lat=6.8694&sw_lng=-73.3698&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Bucaramanga%2C%20Colombia/homes?tab_id=home_tab&query=Bucaramanga%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=7.3694&ne_lng=-72.8698&sw_lat=6.8694&sw_lng=-73.3698&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Bucaramanga%2C%20Colombia/homes?tab_id=home_tab&query=Bucaramanga%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=7.3694&ne_lng=-72.8698&sw_lat=6.8694&sw_lng=-73.3698&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "pereira",
+      "medianTotalCents": 77000,
+      "sampleSize": 24,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Pereira%2C%20Colombia/homes?tab_id=home_tab&query=Pereira%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=5.0633&ne_lng=-75.4421&sw_lat=4.5633&sw_lng=-75.9421&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Pereira%2C%20Colombia/homes?tab_id=home_tab&query=Pereira%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=5.0633&ne_lng=-75.4421&sw_lat=4.5633&sw_lng=-75.9421&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Pereira%2C%20Colombia/homes?tab_id=home_tab&query=Pereira%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=5.0633&ne_lng=-75.4421&sw_lat=4.5633&sw_lng=-75.9421&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "san-jose",
+      "medianTotalCents": 139000,
+      "sampleSize": 36,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/San%20Jos%C3%A9%2C%20Costa%20Rica/homes?tab_id=home_tab&query=San+Jos%C3%A9%2C+Costa+Rica&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=10.1781&ne_lng=-83.8407&sw_lat=9.6781&sw_lng=-84.3407&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/San%20Jos%C3%A9%2C%20Costa%20Rica/homes?tab_id=home_tab&query=San+Jos%C3%A9%2C+Costa+Rica&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=10.1781&ne_lng=-83.8407&sw_lat=9.6781&sw_lng=-84.3407&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/San%20Jos%C3%A9%2C%20Costa%20Rica/homes?tab_id=home_tab&query=San+Jos%C3%A9%2C+Costa+Rica&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=10.1781&ne_lng=-83.8407&sw_lat=9.6781&sw_lng=-84.3407&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "cordoba",
+      "medianTotalCents": 117000,
+      "sampleSize": 52,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/C%C3%B3rdoba%2C%20Argentina/homes?tab_id=home_tab&query=C%C3%B3rdoba%2C+Argentina&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-31.1701&ne_lng=-63.9388&sw_lat=-31.6701&sw_lng=-64.4388&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/C%C3%B3rdoba%2C%20Argentina/homes?tab_id=home_tab&query=C%C3%B3rdoba%2C+Argentina&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-31.1701&ne_lng=-63.9388&sw_lat=-31.6701&sw_lng=-64.4388&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/C%C3%B3rdoba%2C%20Argentina/homes?tab_id=home_tab&query=C%C3%B3rdoba%2C+Argentina&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-31.1701&ne_lng=-63.9388&sw_lat=-31.6701&sw_lng=-64.4388&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "manaus",
+      "medianTotalCents": 88000,
+      "sampleSize": 32,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Manaus%2C%20Brazil/homes?tab_id=home_tab&query=Manaus%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-2.8519&ne_lng=-59.7712&sw_lat=-3.3519&sw_lng=-60.2712&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Manaus%2C%20Brazil/homes?tab_id=home_tab&query=Manaus%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-2.8519&ne_lng=-59.7712&sw_lat=-3.3519&sw_lng=-60.2712&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Manaus%2C%20Brazil/homes?tab_id=home_tab&query=Manaus%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-2.8519&ne_lng=-59.7712&sw_lat=-3.3519&sw_lng=-60.2712&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "belo-horizonte",
+      "medianTotalCents": 134000,
+      "sampleSize": 49,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Belo%20Horizonte%2C%20Brazil/homes?tab_id=home_tab&query=Belo+Horizonte%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-19.6708&ne_lng=-43.6878&sw_lat=-20.1708&sw_lng=-44.1878&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Belo%20Horizonte%2C%20Brazil/homes?tab_id=home_tab&query=Belo+Horizonte%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-19.6708&ne_lng=-43.6878&sw_lat=-20.1708&sw_lng=-44.1878&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Belo%20Horizonte%2C%20Brazil/homes?tab_id=home_tab&query=Belo+Horizonte%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-19.6708&ne_lng=-43.6878&sw_lat=-20.1708&sw_lng=-44.1878&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "florianopolis",
+      "medianTotalCents": 207000,
+      "sampleSize": 59,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Florian%C3%B3polis%2C%20Brazil/homes?tab_id=home_tab&query=Florian%C3%B3polis%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-27.3454&ne_lng=-48.2982&sw_lat=-27.8454&sw_lng=-48.7982&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Florian%C3%B3polis%2C%20Brazil/homes?tab_id=home_tab&query=Florian%C3%B3polis%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-27.3454&ne_lng=-48.2982&sw_lat=-27.8454&sw_lng=-48.7982&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Florian%C3%B3polis%2C%20Brazil/homes?tab_id=home_tab&query=Florian%C3%B3polis%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-27.3454&ne_lng=-48.2982&sw_lat=-27.8454&sw_lng=-48.7982&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "fortaleza",
+      "medianTotalCents": 168000,
+      "sampleSize": 46,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Fortaleza%2C%20Brazil/homes?tab_id=home_tab&query=Fortaleza%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-3.4672&ne_lng=-38.2747&sw_lat=-3.9672&sw_lng=-38.7747&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Fortaleza%2C%20Brazil/homes?tab_id=home_tab&query=Fortaleza%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-3.4672&ne_lng=-38.2747&sw_lat=-3.9672&sw_lng=-38.7747&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Fortaleza%2C%20Brazil/homes?tab_id=home_tab&query=Fortaleza%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-3.4672&ne_lng=-38.2747&sw_lat=-3.9672&sw_lng=-38.7747&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "recife",
+      "medianTotalCents": 128000,
+      "sampleSize": 55,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Recife%2C%20Brazil/homes?tab_id=home_tab&query=Recife%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-7.8039000000000005&ne_lng=-34.6311&sw_lat=-8.3039&sw_lng=-35.1311&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Recife%2C%20Brazil/homes?tab_id=home_tab&query=Recife%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-7.8039000000000005&ne_lng=-34.6311&sw_lat=-8.3039&sw_lng=-35.1311&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Recife%2C%20Brazil/homes?tab_id=home_tab&query=Recife%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-7.8039000000000005&ne_lng=-34.6311&sw_lat=-8.3039&sw_lng=-35.1311&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "merida",
+      "medianTotalCents": 110000,
+      "sampleSize": 37,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/M%C3%A9rida%2C%20Mexico/homes?tab_id=home_tab&query=M%C3%A9rida%2C+Mexico&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=21.2174&ne_lng=-89.3728&sw_lat=20.7174&sw_lng=-89.8728&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/M%C3%A9rida%2C%20Mexico/homes?tab_id=home_tab&query=M%C3%A9rida%2C+Mexico&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=21.2174&ne_lng=-89.3728&sw_lat=20.7174&sw_lng=-89.8728&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/M%C3%A9rida%2C%20Mexico/homes?tab_id=home_tab&query=M%C3%A9rida%2C+Mexico&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=21.2174&ne_lng=-89.3728&sw_lat=20.7174&sw_lng=-89.8728&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "leon",
+      "medianTotalCents": 62000,
+      "sampleSize": 24,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Le%C3%B3n%2C%20Mexico/homes?tab_id=home_tab&query=Le%C3%B3n%2C+Mexico&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=21.3667&ne_lng=-101.4332&sw_lat=20.8667&sw_lng=-101.9332&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Le%C3%B3n%2C%20Mexico/homes?tab_id=home_tab&query=Le%C3%B3n%2C+Mexico&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=21.3667&ne_lng=-101.4332&sw_lat=20.8667&sw_lng=-101.9332&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Le%C3%B3n%2C%20Mexico/homes?tab_id=home_tab&query=Le%C3%B3n%2C+Mexico&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=21.3667&ne_lng=-101.4332&sw_lat=20.8667&sw_lng=-101.9332&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "tegucigalpa",
+      "medianTotalCents": 107000,
+      "sampleSize": 22,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Tegucigalpa%2C%20Honduras/homes?tab_id=home_tab&query=Tegucigalpa%2C+Honduras&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=14.3318&ne_lng=-86.9568&sw_lat=13.8318&sw_lng=-87.4568&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Tegucigalpa%2C%20Honduras/homes?tab_id=home_tab&query=Tegucigalpa%2C+Honduras&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=14.3318&ne_lng=-86.9568&sw_lat=13.8318&sw_lng=-87.4568&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Tegucigalpa%2C%20Honduras/homes?tab_id=home_tab&query=Tegucigalpa%2C+Honduras&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=14.3318&ne_lng=-86.9568&sw_lat=13.8318&sw_lng=-87.4568&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "guatemala-city",
+      "medianTotalCents": 108000,
+      "sampleSize": 30,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Guatemala%20City%2C%20Guatemala/homes?tab_id=home_tab&query=Guatemala+City%2C+Guatemala&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=14.8849&ne_lng=-90.2633&sw_lat=14.3849&sw_lng=-90.7633&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Guatemala%20City%2C%20Guatemala/homes?tab_id=home_tab&query=Guatemala+City%2C+Guatemala&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=14.8849&ne_lng=-90.2633&sw_lat=14.3849&sw_lng=-90.7633&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Guatemala%20City%2C%20Guatemala/homes?tab_id=home_tab&query=Guatemala+City%2C+Guatemala&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=14.8849&ne_lng=-90.2633&sw_lat=14.3849&sw_lng=-90.7633&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "managua",
+      "medianTotalCents": 122000,
+      "sampleSize": 19,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Managua%2C%20Nicaragua/homes?tab_id=home_tab&query=Managua%2C+Nicaragua&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=12.3864&ne_lng=-86.0406&sw_lat=11.8864&sw_lng=-86.5406&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Managua%2C%20Nicaragua/homes?tab_id=home_tab&query=Managua%2C+Nicaragua&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=12.3864&ne_lng=-86.0406&sw_lat=11.8864&sw_lng=-86.5406&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Managua%2C%20Nicaragua/homes?tab_id=home_tab&query=Managua%2C+Nicaragua&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=12.3864&ne_lng=-86.0406&sw_lat=11.8864&sw_lng=-86.5406&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "san-pedro-sula",
+      "medianTotalCents": 142000,
+      "sampleSize": 18,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/San%20Pedro%20Sula%2C%20Honduras/homes?tab_id=home_tab&query=San+Pedro+Sula%2C+Honduras&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=15.754&ne_lng=-87.7751&sw_lat=15.254&sw_lng=-88.2751&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/San%20Pedro%20Sula%2C%20Honduras/homes?tab_id=home_tab&query=San+Pedro+Sula%2C+Honduras&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=15.754&ne_lng=-87.7751&sw_lat=15.254&sw_lng=-88.2751&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/San%20Pedro%20Sula%2C%20Honduras/homes?tab_id=home_tab&query=San+Pedro+Sula%2C+Honduras&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=15.754&ne_lng=-87.7751&sw_lat=15.254&sw_lng=-88.2751&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "valparaiso",
+      "medianTotalCents": 110000,
+      "sampleSize": 36,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Valpara%C3%ADso%2C%20Chile/homes?tab_id=home_tab&query=Valpara%C3%ADso%2C+Chile&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-32.7972&ne_lng=-71.3773&sw_lat=-33.2972&sw_lng=-71.8773&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Valpara%C3%ADso%2C%20Chile/homes?tab_id=home_tab&query=Valpara%C3%ADso%2C+Chile&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-32.7972&ne_lng=-71.3773&sw_lat=-33.2972&sw_lng=-71.8773&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Valpara%C3%ADso%2C%20Chile/homes?tab_id=home_tab&query=Valpara%C3%ADso%2C+Chile&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-32.7972&ne_lng=-71.3773&sw_lat=-33.2972&sw_lng=-71.8773&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "concepcion",
+      "medianTotalCents": 92000,
+      "sampleSize": 44,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Concepci%C3%B3n%2C%20Chile/homes?tab_id=home_tab&query=Concepci%C3%B3n%2C+Chile&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-36.577&ne_lng=-72.7998&sw_lat=-37.077&sw_lng=-73.2998&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Concepci%C3%B3n%2C%20Chile/homes?tab_id=home_tab&query=Concepci%C3%B3n%2C+Chile&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-36.577&ne_lng=-72.7998&sw_lat=-37.077&sw_lng=-73.2998&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Concepci%C3%B3n%2C%20Chile/homes?tab_id=home_tab&query=Concepci%C3%B3n%2C+Chile&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-36.577&ne_lng=-72.7998&sw_lat=-37.077&sw_lng=-73.2998&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "mendoza",
+      "medianTotalCents": 100000,
+      "sampleSize": 40,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Mendoza%2C%20Argentina/homes?tab_id=home_tab&query=Mendoza%2C+Argentina&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-32.6395&ne_lng=-68.5958&sw_lat=-33.1395&sw_lng=-69.0958&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Mendoza%2C%20Argentina/homes?tab_id=home_tab&query=Mendoza%2C+Argentina&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-32.6395&ne_lng=-68.5958&sw_lat=-33.1395&sw_lng=-69.0958&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Mendoza%2C%20Argentina/homes?tab_id=home_tab&query=Mendoza%2C+Argentina&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-32.6395&ne_lng=-68.5958&sw_lat=-33.1395&sw_lng=-69.0958&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "porto-alegre",
+      "medianTotalCents": 82000,
+      "sampleSize": 56,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Porto%20Alegre%2C%20Brazil/homes?tab_id=home_tab&query=Porto+Alegre%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-29.7846&ne_lng=-50.9677&sw_lat=-30.2846&sw_lng=-51.4677&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Porto%20Alegre%2C%20Brazil/homes?tab_id=home_tab&query=Porto+Alegre%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-29.7846&ne_lng=-50.9677&sw_lat=-30.2846&sw_lng=-51.4677&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Porto%20Alegre%2C%20Brazil/homes?tab_id=home_tab&query=Porto+Alegre%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-29.7846&ne_lng=-50.9677&sw_lat=-30.2846&sw_lng=-51.4677&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "panama-city",
+      "medianTotalCents": 189000,
+      "sampleSize": 33,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Panama%20City%2C%20Panama/homes?tab_id=home_tab&query=Panama+City%2C+Panama&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=9.2436&ne_lng=-79.2697&sw_lat=8.7436&sw_lng=-79.7697&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Panama%20City%2C%20Panama/homes?tab_id=home_tab&query=Panama+City%2C+Panama&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=9.2436&ne_lng=-79.2697&sw_lat=8.7436&sw_lng=-79.7697&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Panama%20City%2C%20Panama/homes?tab_id=home_tab&query=Panama+City%2C+Panama&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=9.2436&ne_lng=-79.2697&sw_lat=8.7436&sw_lng=-79.7697&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "sucre",
+      "medianTotalCents": 53000,
+      "sampleSize": 25,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Sucre%2C%20Bolivia/homes?tab_id=home_tab&query=Sucre%2C+Bolivia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-18.7696&ne_lng=-65.0127&sw_lat=-19.2696&sw_lng=-65.5127&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Sucre%2C%20Bolivia/homes?tab_id=home_tab&query=Sucre%2C+Bolivia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-18.7696&ne_lng=-65.0127&sw_lat=-19.2696&sw_lng=-65.5127&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Sucre%2C%20Bolivia/homes?tab_id=home_tab&query=Sucre%2C+Bolivia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-18.7696&ne_lng=-65.0127&sw_lat=-19.2696&sw_lng=-65.5127&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "ibague",
+      "medianTotalCents": 83000,
+      "sampleSize": 18,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Ibagu%C3%A9%2C%20Colombia/homes?tab_id=home_tab&query=Ibagu%C3%A9%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=4.6889&ne_lng=-74.9821&sw_lat=4.1889&sw_lng=-75.4821&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Ibagu%C3%A9%2C%20Colombia/homes?tab_id=home_tab&query=Ibagu%C3%A9%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=4.6889&ne_lng=-74.9821&sw_lat=4.1889&sw_lng=-75.4821&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Ibagu%C3%A9%2C%20Colombia/homes?tab_id=home_tab&query=Ibagu%C3%A9%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=4.6889&ne_lng=-74.9821&sw_lat=4.1889&sw_lng=-75.4821&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "santa-marta",
+      "medianTotalCents": 106000,
+      "sampleSize": 48,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Santa%20Marta%2C%20Colombia/homes?tab_id=home_tab&query=Santa+Marta%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=11.4908&ne_lng=-73.9494&sw_lat=10.9908&sw_lng=-74.4494&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Santa%20Marta%2C%20Colombia/homes?tab_id=home_tab&query=Santa+Marta%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=11.4908&ne_lng=-73.9494&sw_lat=10.9908&sw_lng=-74.4494&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Santa%20Marta%2C%20Colombia/homes?tab_id=home_tab&query=Santa+Marta%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=11.4908&ne_lng=-73.9494&sw_lat=10.9908&sw_lng=-74.4494&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "chiclayo",
+      "medianTotalCents": 72000,
+      "sampleSize": 20,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Chiclayo%2C%20Peru/homes?tab_id=home_tab&query=Chiclayo%2C+Peru&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-6.5216&ne_lng=-79.5887&sw_lat=-7.0216&sw_lng=-80.0887&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Chiclayo%2C%20Peru/homes?tab_id=home_tab&query=Chiclayo%2C+Peru&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-6.5216&ne_lng=-79.5887&sw_lat=-7.0216&sw_lng=-80.0887&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Chiclayo%2C%20Peru/homes?tab_id=home_tab&query=Chiclayo%2C+Peru&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-6.5216&ne_lng=-79.5887&sw_lat=-7.0216&sw_lng=-80.0887&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "piura",
+      "medianTotalCents": 89000,
+      "sampleSize": 14,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Piura%2C%20Peru/homes?tab_id=home_tab&query=Piura%2C+Peru&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-4.9471&ne_lng=-80.3767&sw_lat=-5.4471&sw_lng=-80.8767&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Piura%2C%20Peru/homes?tab_id=home_tab&query=Piura%2C+Peru&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-4.9471&ne_lng=-80.3767&sw_lat=-5.4471&sw_lng=-80.8767&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Piura%2C%20Peru/homes?tab_id=home_tab&query=Piura%2C+Peru&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-4.9471&ne_lng=-80.3767&sw_lat=-5.4471&sw_lng=-80.8767&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "iquitos",
+      "medianTotalCents": 78000,
+      "sampleSize": 22,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Iquitos%2C%20Peru/homes?tab_id=home_tab&query=Iquitos%2C+Peru&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-3.5&ne_lng=-73&sw_lat=-4&sw_lng=-73.5&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Iquitos%2C%20Peru/homes?tab_id=home_tab&query=Iquitos%2C+Peru&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-3.5&ne_lng=-73&sw_lat=-4&sw_lng=-73.5&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Iquitos%2C%20Peru/homes?tab_id=home_tab&query=Iquitos%2C+Peru&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-3.5&ne_lng=-73&sw_lat=-4&sw_lng=-73.5&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "chimbote",
+      "medianTotalCents": 65000,
+      "sampleSize": 17,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Chimbote%2C%20Peru/homes?tab_id=home_tab&query=Chimbote%2C+Peru&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-8.8912&ne_lng=-78.3436&sw_lat=-9.3912&sw_lng=-78.8436&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Chimbote%2C%20Peru/homes?tab_id=home_tab&query=Chimbote%2C+Peru&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-8.8912&ne_lng=-78.3436&sw_lat=-9.3912&sw_lng=-78.8436&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Chimbote%2C%20Peru/homes?tab_id=home_tab&query=Chimbote%2C+Peru&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-8.8912&ne_lng=-78.3436&sw_lat=-9.3912&sw_lng=-78.8436&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "guayaquil",
+      "medianTotalCents": 96000,
+      "sampleSize": 29,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Guayaquil%2C%20Ecuador/homes?tab_id=home_tab&query=Guayaquil%2C+Ecuador&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-1.9394&ne_lng=-79.6211&sw_lat=-2.4394&sw_lng=-80.1211&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Guayaquil%2C%20Ecuador/homes?tab_id=home_tab&query=Guayaquil%2C+Ecuador&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-1.9394&ne_lng=-79.6211&sw_lat=-2.4394&sw_lng=-80.1211&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Guayaquil%2C%20Ecuador/homes?tab_id=home_tab&query=Guayaquil%2C+Ecuador&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-1.9394&ne_lng=-79.6211&sw_lat=-2.4394&sw_lng=-80.1211&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "santo-domingo",
+      "medianTotalCents": 71000,
+      "sampleSize": 13,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Santo%20Domingo%2C%20Ecuador/homes?tab_id=home_tab&query=Santo+Domingo%2C+Ecuador&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=0.001799999999999996&ne_lng=-78.9221&sw_lat=-0.4982&sw_lng=-79.4221&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Santo%20Domingo%2C%20Ecuador/homes?tab_id=home_tab&query=Santo+Domingo%2C+Ecuador&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=0.001799999999999996&ne_lng=-78.9221&sw_lat=-0.4982&sw_lng=-79.4221&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Santo%20Domingo%2C%20Ecuador/homes?tab_id=home_tab&query=Santo+Domingo%2C+Ecuador&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=0.001799999999999996&ne_lng=-78.9221&sw_lat=-0.4982&sw_lng=-79.4221&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "manta",
+      "medianTotalCents": 91000,
+      "sampleSize": 21,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Manta%2C%20Ecuador/homes?tab_id=home_tab&query=Manta%2C+Ecuador&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-0.7035&ne_lng=-80.4821&sw_lat=-1.2035&sw_lng=-80.9821&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Manta%2C%20Ecuador/homes?tab_id=home_tab&query=Manta%2C+Ecuador&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-0.7035&ne_lng=-80.4821&sw_lat=-1.2035&sw_lng=-80.9821&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Manta%2C%20Ecuador/homes?tab_id=home_tab&query=Manta%2C+Ecuador&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-0.7035&ne_lng=-80.4821&sw_lat=-1.2035&sw_lng=-80.9821&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "cucuta",
+      "medianTotalCents": 84000,
+      "sampleSize": 19,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/C%C3%BAcuta%2C%20Colombia/homes?tab_id=home_tab&query=C%C3%BAcuta%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=8.133600000000001&ne_lng=-72.2589&sw_lat=7.6336&sw_lng=-72.7589&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/C%C3%BAcuta%2C%20Colombia/homes?tab_id=home_tab&query=C%C3%BAcuta%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=8.133600000000001&ne_lng=-72.2589&sw_lat=7.6336&sw_lng=-72.7589&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/C%C3%BAcuta%2C%20Colombia/homes?tab_id=home_tab&query=C%C3%BAcuta%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=8.133600000000001&ne_lng=-72.2589&sw_lat=7.6336&sw_lng=-72.7589&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "manizales",
+      "medianTotalCents": 135000,
+      "sampleSize": 32,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Manizales%2C%20Colombia/homes?tab_id=home_tab&query=Manizales%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=5.3188&ne_lng=-75.2473&sw_lat=4.8188&sw_lng=-75.7473&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Manizales%2C%20Colombia/homes?tab_id=home_tab&query=Manizales%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=5.3188&ne_lng=-75.2473&sw_lat=4.8188&sw_lng=-75.7473&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Manizales%2C%20Colombia/homes?tab_id=home_tab&query=Manizales%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=5.3188&ne_lng=-75.2473&sw_lat=4.8188&sw_lng=-75.7473&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "villavicencio",
+      "medianTotalCents": 67000,
+      "sampleSize": 21,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Villavicencio%2C%20Colombia/homes?tab_id=home_tab&query=Villavicencio%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=4.3931&ne_lng=-73.3847&sw_lat=3.8930999999999996&sw_lng=-73.8847&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Villavicencio%2C%20Colombia/homes?tab_id=home_tab&query=Villavicencio%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=4.3931&ne_lng=-73.3847&sw_lat=3.8930999999999996&sw_lng=-73.8847&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Villavicencio%2C%20Colombia/homes?tab_id=home_tab&query=Villavicencio%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=4.3931&ne_lng=-73.3847&sw_lat=3.8930999999999996&sw_lng=-73.8847&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "pasto",
+      "medianTotalCents": 73000,
+      "sampleSize": 25,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Pasto%2C%20Colombia/homes?tab_id=home_tab&query=Pasto%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=1.4636&ne_lng=-77.0267&sw_lat=0.9636&sw_lng=-77.5267&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Pasto%2C%20Colombia/homes?tab_id=home_tab&query=Pasto%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=1.4636&ne_lng=-77.0267&sw_lat=0.9636&sw_lng=-77.5267&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Pasto%2C%20Colombia/homes?tab_id=home_tab&query=Pasto%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=1.4636&ne_lng=-77.0267&sw_lat=0.9636&sw_lng=-77.5267&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "monteria",
+      "medianTotalCents": 91000,
+      "sampleSize": 15,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Monter%C3%ADa%2C%20Colombia/homes?tab_id=home_tab&query=Monter%C3%ADa%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=9.009&ne_lng=-75.6363&sw_lat=8.509&sw_lng=-76.1363&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Monter%C3%ADa%2C%20Colombia/homes?tab_id=home_tab&query=Monter%C3%ADa%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=9.009&ne_lng=-75.6363&sw_lat=8.509&sw_lng=-76.1363&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Monter%C3%ADa%2C%20Colombia/homes?tab_id=home_tab&query=Monter%C3%ADa%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=9.009&ne_lng=-75.6363&sw_lat=8.509&sw_lng=-76.1363&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "valledupar",
+      "medianTotalCents": 87000,
+      "sampleSize": 12,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Valledupar%2C%20Colombia/homes?tab_id=home_tab&query=Valledupar%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=10.723&ne_lng=-73.0053&sw_lat=10.223&sw_lng=-73.5053&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Valledupar%2C%20Colombia/homes?tab_id=home_tab&query=Valledupar%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=10.723&ne_lng=-73.0053&sw_lat=10.223&sw_lng=-73.5053&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Valledupar%2C%20Colombia/homes?tab_id=home_tab&query=Valledupar%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=10.723&ne_lng=-73.0053&sw_lat=10.223&sw_lng=-73.5053&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "armenia",
+      "medianTotalCents": 72000,
+      "sampleSize": 20,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Armenia%2C%20Colombia/homes?tab_id=home_tab&query=Armenia%2C+Colombia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=4.7845&ne_lng=-75.4367&sw_lat=4.2845&sw_lng=-75.9367&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Armenia%2C%20Colombia/homes?tab_id=home_tab&query=Armenia%2C+Colombia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=4.7845&ne_lng=-75.4367&sw_lat=4.2845&sw_lng=-75.9367&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Armenia%2C%20Colombia/homes?tab_id=home_tab&query=Armenia%2C+Colombia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=4.7845&ne_lng=-75.4367&sw_lat=4.2845&sw_lng=-75.9367&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "oaxaca",
+      "medianTotalCents": 86000,
+      "sampleSize": 27,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Oaxaca%2C%20Mexico/homes?tab_id=home_tab&query=Oaxaca%2C+Mexico&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=17.3106&ne_lng=-96.4753&sw_lat=16.8106&sw_lng=-96.9753&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Oaxaca%2C%20Mexico/homes?tab_id=home_tab&query=Oaxaca%2C+Mexico&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=17.3106&ne_lng=-96.4753&sw_lat=16.8106&sw_lng=-96.9753&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Oaxaca%2C%20Mexico/homes?tab_id=home_tab&query=Oaxaca%2C+Mexico&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=17.3106&ne_lng=-96.4753&sw_lat=16.8106&sw_lng=-96.9753&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "monterrey",
+      "medianTotalCents": 120000,
+      "sampleSize": 33,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Monterrey%2C%20Mexico/homes?tab_id=home_tab&query=Monterrey%2C+Mexico&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=25.9366&ne_lng=-100.0661&sw_lat=25.4366&sw_lng=-100.5661&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Monterrey%2C%20Mexico/homes?tab_id=home_tab&query=Monterrey%2C+Mexico&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=25.9366&ne_lng=-100.0661&sw_lat=25.4366&sw_lng=-100.5661&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Monterrey%2C%20Mexico/homes?tab_id=home_tab&query=Monterrey%2C+Mexico&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=25.9366&ne_lng=-100.0661&sw_lat=25.4366&sw_lng=-100.5661&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "puerto-vallarta",
+      "medianTotalCents": 222000,
+      "sampleSize": 33,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Puerto%20Vallarta%2C%20Mexico/homes?tab_id=home_tab&query=Puerto+Vallarta%2C+Mexico&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=20.9034&ne_lng=-104.9802&sw_lat=20.4034&sw_lng=-105.4802&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Puerto%20Vallarta%2C%20Mexico/homes?tab_id=home_tab&query=Puerto+Vallarta%2C+Mexico&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=20.9034&ne_lng=-104.9802&sw_lat=20.4034&sw_lng=-105.4802&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Puerto%20Vallarta%2C%20Mexico/homes?tab_id=home_tab&query=Puerto+Vallarta%2C+Mexico&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=20.9034&ne_lng=-104.9802&sw_lat=20.4034&sw_lng=-105.4802&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "mazatlan",
+      "medianTotalCents": 89000,
+      "sampleSize": 20,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Mazatlan%2C%20Mexico/homes?tab_id=home_tab&query=Mazatlan%2C+Mexico&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=23.467&ne_lng=-106.167&sw_lat=22.967&sw_lng=-106.667&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Mazatlan%2C%20Mexico/homes?tab_id=home_tab&query=Mazatlan%2C+Mexico&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=23.467&ne_lng=-106.167&sw_lat=22.967&sw_lng=-106.667&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Mazatlan%2C%20Mexico/homes?tab_id=home_tab&query=Mazatlan%2C+Mexico&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=23.467&ne_lng=-106.167&sw_lat=22.967&sw_lng=-106.667&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "veracruz",
+      "medianTotalCents": 81000,
+      "sampleSize": 24,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Veracruz%2C%20Mexico/homes?tab_id=home_tab&query=Veracruz%2C+Mexico&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=19.44028&ne_lng=-95.90333&sw_lat=18.94028&sw_lng=-96.40333&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Veracruz%2C%20Mexico/homes?tab_id=home_tab&query=Veracruz%2C+Mexico&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=19.44028&ne_lng=-95.90333&sw_lat=18.94028&sw_lng=-96.40333&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Veracruz%2C%20Mexico/homes?tab_id=home_tab&query=Veracruz%2C+Mexico&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=19.44028&ne_lng=-95.90333&sw_lat=18.94028&sw_lng=-96.40333&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "belem",
+      "medianTotalCents": 85000,
+      "sampleSize": 41,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Bel%C3%A9m%2C%20Brazil/homes?tab_id=home_tab&query=Bel%C3%A9m%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-1.2058&ne_lng=-48.2402&sw_lat=-1.7058&sw_lng=-48.7402&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Bel%C3%A9m%2C%20Brazil/homes?tab_id=home_tab&query=Bel%C3%A9m%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-1.2058&ne_lng=-48.2402&sw_lat=-1.7058&sw_lng=-48.7402&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Bel%C3%A9m%2C%20Brazil/homes?tab_id=home_tab&query=Bel%C3%A9m%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-1.2058&ne_lng=-48.2402&sw_lat=-1.7058&sw_lng=-48.7402&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "vitoria",
+      "medianTotalCents": 112000,
+      "sampleSize": 38,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Vit%C3%B3ria%2C%20Brazil/homes?tab_id=home_tab&query=Vit%C3%B3ria%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-20.0655&ne_lng=-40.0878&sw_lat=-20.5655&sw_lng=-40.5878&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Vit%C3%B3ria%2C%20Brazil/homes?tab_id=home_tab&query=Vit%C3%B3ria%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-20.0655&ne_lng=-40.0878&sw_lat=-20.5655&sw_lng=-40.5878&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Vit%C3%B3ria%2C%20Brazil/homes?tab_id=home_tab&query=Vit%C3%B3ria%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-20.0655&ne_lng=-40.0878&sw_lat=-20.5655&sw_lng=-40.5878&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "joao-pessoa",
+      "medianTotalCents": 157000,
+      "sampleSize": 49,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Jo%C3%A3o%20Pessoa%2C%20Brazil/homes?tab_id=home_tab&query=Jo%C3%A3o+Pessoa%2C+Brazil&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-6.865&ne_lng=-34.627&sw_lat=-7.365&sw_lng=-35.127&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Jo%C3%A3o%20Pessoa%2C%20Brazil/homes?tab_id=home_tab&query=Jo%C3%A3o+Pessoa%2C+Brazil&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-6.865&ne_lng=-34.627&sw_lat=-7.365&sw_lng=-35.127&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Jo%C3%A3o%20Pessoa%2C%20Brazil/homes?tab_id=home_tab&query=Jo%C3%A3o+Pessoa%2C+Brazil&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-6.865&ne_lng=-34.627&sw_lat=-7.365&sw_lng=-35.127&zoom=11"
+        }
+      ]
+    },
+    {
+      "cityId": "oruro",
+      "medianTotalCents": 106000,
+      "sampleSize": 17,
+      "searches": [
+        {
+          "checkin": "2026-12-30",
+          "checkout": "2027-01-29",
+          "url": "https://www.airbnb.com/s/Oruro%2C%20Bolivia/homes?tab_id=home_tab&query=Oruro%2C+Bolivia&checkin=2026-12-30&checkout=2027-01-29&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-17.7329&ne_lng=-66.8778&sw_lat=-18.2329&sw_lng=-67.3778&zoom=11"
+        },
+        {
+          "checkin": "2027-01-06",
+          "checkout": "2027-02-05",
+          "url": "https://www.airbnb.com/s/Oruro%2C%20Bolivia/homes?tab_id=home_tab&query=Oruro%2C+Bolivia&checkin=2027-01-06&checkout=2027-02-05&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-17.7329&ne_lng=-66.8778&sw_lat=-18.2329&sw_lng=-67.3778&zoom=11"
+        },
+        {
+          "checkin": "2027-01-13",
+          "checkout": "2027-02-12",
+          "url": "https://www.airbnb.com/s/Oruro%2C%20Bolivia/homes?tab_id=home_tab&query=Oruro%2C+Bolivia&checkin=2027-01-13&checkout=2027-02-12&adults=1&room_types%5B%5D=Entire+home%2Fapt&min_bedrooms=0&max_bedrooms=1&search_by_map=true&ne_lat=-17.7329&ne_lng=-66.8778&sw_lat=-18.2329&sw_lng=-67.3778&zoom=11"
+        }
+      ]
+    }
+  ]
+}

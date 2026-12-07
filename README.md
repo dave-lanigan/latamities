@@ -14,6 +14,38 @@ To update coverage, verify the profile's country and city ID, check a city-speci
 
 Run `bun test data/resource-directory.test.ts` to validate coverage IDs, duplicates, categories, all profile resolutions, and affiliate/finance behavior.
 
+## Airbnb price snapshots
+
+Collect quotes from a source that permits using them for this comparison. Each import covers one set of stay dates across all cities. Use the same search method and city coverage for each run; repeat weekly if useful. The importer does not fetch quotes or verify that a provider's export matches its declared currency and fee basis.
+
+The input JSON has these fields:
+
+| Fields | Values |
+| --- | --- |
+| `source`, `collectedAt` | Provider or source name and collection date (`YYYY-MM-DD`) |
+| `checkin`, `checkout` | `YYYY-MM-DD`, exactly 30 nights apart |
+| `currency`, `priceBasis` | `USD`, `total-including-fees-and-taxes` |
+| `adults`, `roomType`, `maxBedrooms` | `1`, `entire-home`, `1` |
+| `cities` | Array of `{ cityId, quotes }`, with `quotes` an array of `{ listingId, totalCents }` |
+
+Use city IDs from the city profiles, a stable listing ID per property, and the full stay total in integer USD cents. Preview or save an external export with:
+
+```bash
+bun run airbnb:averages path/to/quotes.json
+bun run airbnb:averages path/to/quotes.json --write
+```
+
+To collect directly with the local Nuxt server running, use the same three 30-night searches for every city and save the resulting snapshot:
+
+```bash
+bun run dev
+AIRBNB_API_BASE_URL=http://127.0.0.1:3000 bun run airbnb:averages --collect --write
+```
+
+Add `--city <id>` to test one city first. Direct collection is a point-in-time search sample, not a guaranteed market-wide census.
+
+Keep the raw export outside the repo. `--write` adds a dated summary under `data/airbnb-snapshots/` without modifying profiles or storing listing IDs. Commit the summary and rebuild to publish. A city needs at least three unique quotes to display a median. The app ranks cities from the newest run with at least three eligible cities, keeping price ties together. If no run qualifies for ranking, it can show prices from the newest usable run without assigning tiers. The tiers describe relative short-stay prices, not local rents or overall living costs.
+
 ## Required environment
 
 Add a public Mapbox token before starting the app:

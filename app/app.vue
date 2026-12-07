@@ -41,10 +41,12 @@ import cityProfiles, { type CityProfile, type MonthlyDatum } from '~~/data/city-
 import { countryFinanceProfiles } from '~~/data/country-finance'
 import countryData, { type CountryProfile } from '~~/data/country-profiles'
 import { cityStayGuides } from '~~/data/city-stay-guides'
-import { getHousingTier } from '~~/data/housing-tiers'
+import { getHousingTiers, type AirbnbSnapshot } from '~~/data/housing-tiers'
 import { resolveResourceGroups, type ResourceGroup, type ResolvedResourceLink } from '~~/data/resource-directory'
 
 const MAP_ID = 'main'
+const housingTiers = getHousingTiers(import.meta.glob<AirbnbSnapshot>('../data/airbnb-snapshots/*.json', { eager: true, import: 'default' }))
+const formatHousingPrice = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format
 const mapOptions = {
   style: 'mapbox://styles/mapbox/light-v11',
   center: [-75, -12] as [number, number],
@@ -75,10 +77,7 @@ const isResolvingFlightOrigin = ref(false)
 const isLoadingFlightPrice = ref(false)
 const flightPriceError = ref('')
 const flightPriceQuote = ref<{ formattedPrice: string | null; origin: string; destination: string } | null>(null)
-const isLoadingAirbnbAverage = ref(false)
-const airbnbAverageError = ref('')
-const airbnbAverage = ref<{ formattedPrice: string; sampleSize: number; provider: string; searches?: { url: string; checkin: string; checkout: string }[] } | null>(null)
-let airbnbAverageRequestId = 0
+const airbnbPrice = computed(() => selectedCity.value ? housingTiers.get(selectedCity.value.id) : undefined)
 const climateView = ref<'temperature' | 'rainfall'>('temperature')
 const climateRotation = ref(-22)
 const climatePitch = ref(58)
@@ -207,7 +206,6 @@ const selectCity = (city: CityProfile) => {
     return
   }
   selectedCity.value = city
-  void lookupAirbnbAverage()
   void centerBubble()
 }
 
@@ -243,9 +241,9 @@ const averageDownloadMbps = cityProfiles.reduce((total, city) => total + city.sn
 const relativePercent = (value: number, average: number) => Math.round(Math.abs((value - average) / average) * 100)
 
 const cityIndicators = (city: CityProfile) => {
-  const housingTier = getHousingTier(city)
+  const housingTier = housingTiers.get(city.id)
   return {
-    cheapHousing: housingTier.tier === 'cheap',
+    cheapHousing: housingTier?.tier === 'cheap',
     fastInternet: city.snapshot.internet.downloadMbps >= CITY_INDICATOR_THRESHOLDS.fastInternetMbps,
     eliteDining: world50RestaurantCount(city) >= CITY_INDICATOR_THRESHOLDS.eliteDiningCount
   }
@@ -255,15 +253,15 @@ const selectedCityIndicatorSummary = computed(() => {
   if (!selectedCity.value) return null
 
   const city = selectedCity.value
-  const housingTier = getHousingTier(city)
+  const housingTier = housingTiers.get(city.id)
   const internetPercent = relativePercent(city.snapshot.internet.downloadMbps, averageDownloadMbps)
 
   return {
     restaurants: world50RestaurantCount(city),
     bars: city.details.bars?.length ?? 0,
-    housing: housingTier.hasData && housingTier.avgMonthlyUSD != null
-      ? `${housingTier.label} · $${housingTier.avgMonthlyUSD.toLocaleString('en-US')}/mo`
-      : housingTier.label,
+    housing: housingTier
+      ? `${housingTier.label} · ${formatHousingPrice(housingTier.medianMonthlyUSD)}/30 nights`
+      : 'No Airbnb snapshot',
     internet: `${internetPercent}% ${city.snapshot.internet.downloadMbps >= averageDownloadMbps ? 'above' : 'below'} average`
   }
 })
@@ -648,46 +646,9 @@ const lookupFlightPrice = async () => {
   }
 }
 
-const lookupAirbnbAverage = async () => {
-  if (!selectedCity.value) return
-
-  const city = selectedCity.value
-  const requestId = ++airbnbAverageRequestId
-  airbnbAverageError.value = ''
-  airbnbAverage.value = null
-  isLoadingAirbnbAverage.value = true
-
-  try {
-    const response = await $fetch<{ formattedPrice: string; sampleSize: number; provider: string; searches?: { url: string; checkin: string; checkout: string }[] }>('/api/airbnb-average', {
-      query: {
-        city: city.name,
-        country: city.country,
-        longitude: city.coordinates[0],
-        latitude: city.coordinates[1]
-      }
-    })
-
-    console.log('Airbnb search URLs', response.searches?.map((search) => search.url) ?? [])
-
-    if (requestId === airbnbAverageRequestId) {
-      airbnbAverage.value = response
-    }
-  } catch (error) {
-    if (requestId === airbnbAverageRequestId) {
-      airbnbAverageError.value = error instanceof Error ? error.message : 'Unable to fetch Airbnb prices right now.'
-    }
-  } finally {
-    if (requestId === airbnbAverageRequestId) {
-      isLoadingAirbnbAverage.value = false
-    }
-  }
-}
-
 watch(() => selectedCity.value?.id, () => {
   flightPriceError.value = ''
   flightPriceQuote.value = null
-  airbnbAverageError.value = ''
-  airbnbAverage.value = null
   selectedMapOverlayLabel.value = null
   void loadCityMap()
 
@@ -772,7 +733,7 @@ onMounted(() => {
             <div class="h-px bg-slate-100" />
             <div class="space-y-2">
               <p class="text-[10px] font-bold uppercase tracking-wide text-slate-400">City indicators</p>
-              <p class="text-xs leading-5 text-slate-500"><span class="font-semibold text-slate-700">Cheap housing:</span> bottom third of cities by trusted monthly Airbnb average.</p>
+              <p class="text-xs leading-5 text-slate-500"><span class="font-semibold text-slate-700">Cheap housing:</span> lowest third by median 30-night Airbnb price in the same snapshot.</p>
               <p class="text-xs leading-5 text-slate-500"><span class="font-semibold text-slate-700">Fast internet:</span> download speed of at least {{ CITY_INDICATOR_THRESHOLDS.fastInternetMbps }} Mbps.</p>
               <p class="text-xs leading-5 text-slate-500"><span class="font-semibold text-slate-700">Elite dining:</span> at least {{ CITY_INDICATOR_THRESHOLDS.eliteDiningCount }} World’s 50 Best restaurant listings.</p>
             </div>
@@ -997,11 +958,8 @@ onMounted(() => {
                 <div class="col-span-2 rounded-xl bg-emerald-50 p-2.5">
                   <div class="flex items-center justify-between">
                     <div>
-                      <p class="text-[10px] font-bold uppercase tracking-wide text-emerald-600">Airbnb avg / month</p>
-                      <p class="mt-1 flex items-center justify-center gap-1.5 text-base font-extrabold text-slate-900">
-                        <LoaderCircle v-if="isLoadingAirbnbAverage" class="h-3.5 w-3.5 animate-spin text-slate-400" />
-                        <template v-else>{{ airbnbAverage?.formattedPrice || 'Unavailable' }}</template>
-                      </p>
+                      <p class="text-[10px] font-bold uppercase tracking-wide text-emerald-600">Airbnb median</p>
+                      <p class="mt-1 text-base font-extrabold text-slate-900">{{ airbnbPrice ? formatHousingPrice(airbnbPrice.medianMonthlyUSD) : 'No snapshot' }}</p>
                       <p class="text-[10px] text-slate-400">Studio or 1-bed, 30 nights</p>
                     </div>
                     <div class="text-right">
@@ -1261,17 +1219,15 @@ onMounted(() => {
                     <Home class="h-4 w-4 text-slate-400" />
                     <div>
                       <p class="flex items-center gap-1.5 text-sm font-bold text-slate-900">
-                        <LoaderCircle v-if="isLoadingAirbnbAverage" class="h-3.5 w-3.5 animate-spin text-slate-400" />
-                        <template v-else-if="airbnbAverage">
-                          ~{{ airbnbAverage.formattedPrice }} <span class="text-xs font-normal text-slate-500">/ month avg</span>
+                        <template v-if="airbnbPrice">
+                          {{ formatHousingPrice(airbnbPrice.medianMonthlyUSD) }} <span class="text-xs font-normal text-slate-500">median / 30 nights</span>
                         </template>
                         <template v-else>
-                          <span class="text-slate-400">Avg Airbnb cost unavailable</span>
+                          <span class="text-slate-400">No Airbnb price snapshot</span>
                         </template>
                       </p>
                       <p class="text-xs text-slate-400">
-                        <template v-if="airbnbAverage">Studio or 1-bed baseline from {{ airbnbAverage.sampleSize }} listings</template>
-                        <template v-else-if="airbnbAverageError">{{ airbnbAverageError }}</template>
+                        <template v-if="airbnbPrice">{{ airbnbPrice.label }} · {{ airbnbPrice.sampleSize }} listings · {{ airbnbPrice.collectedAt }}</template>
                         <template v-else>Studio or 1-bed, 30 nights</template>
                       </p>
                     </div>
