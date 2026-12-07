@@ -56,6 +56,11 @@ Each city page should include:
 
 ### Affiliate categories
 
+Implemented in this phase (see `docs/affiliates.md`): Stay22 for long-stay
+accommodation links and Airalo for eSIMs. Both are config-gated — they do
+nothing until David sets `NUXT_PUBLIC_STAY22_SCRIPT_URL` /
+`NUXT_PUBLIC_AIRALO_AFFILIATE_URL` in Vercel.
+
 Prioritize affiliate offers in this order:
 
 1. Nomad insurance

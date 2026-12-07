@@ -35,6 +35,7 @@ import CardDescription from '~/components/ui/CardDescription.vue'
 import CardHeader from '~/components/ui/CardHeader.vue'
 import CardTitle from '~/components/ui/CardTitle.vue'
 import { cityAmenityProfiles } from '~~/data/city-amenities'
+import { getAffiliateConfig, isAiraloReady, resolveAiraloHref } from '~~/data/affiliates'
 import { cityFlightDestinations } from '~~/data/city-flight-destinations'
 import { cityOutdoorGuides } from '~~/data/city-outdoor-guides'
 import cityProfiles, { type CityProfile, type MonthlyDatum } from '~~/data/city-profiles'
@@ -336,7 +337,10 @@ type ClimateMetric = {
   floorColor: string
 }
 
-const selectedCityResourceGroups = computed<ResourceGroup[]>(() => selectedCity.value ? resolveResourceGroups(selectedCity.value) : [])
+const selectedCityResourceGroups = computed<ResourceGroup[]>(() => selectedCity.value ? resolveResourceGroups(selectedCity.value, { airalo: affiliates.value.airaloAffiliateUrl }) : [])
+const affiliates = computed(() => getAffiliateConfig(useRuntimeConfig().public))
+const airaloHref = computed(() => resolveAiraloHref(affiliates.value))
+const airaloIsAffiliateReady = computed(() => isAiraloReady(affiliates.value))
 const selectedCityFlightResource = computed<ResolvedResourceLink | null>(() =>
   selectedCityResourceGroups.value.find((group) => group.id === 'flights')?.items[0] ?? null
 )
@@ -1303,6 +1307,11 @@ onMounted(() => {
                       </p>
                     </div>
                   </div>
+                  <!-- Stay22: when the Let Me Allez script is configured (see
+                       app/plugins/stay22.client.ts and docs/affiliates.md),
+                       Stay22 converts this plain Airbnb search link into a
+                       tracked affiliate link in the background. Keep the href
+                       as-is — do not paste an affiliate/referral link here. -->
                   <a
                     :href="`https://www.airbnb.com/s/${encodeURIComponent(selectedCity.name + ', ' + selectedCity.country)}/homes`"
                     target="_blank"
@@ -1423,6 +1432,12 @@ onMounted(() => {
                 </div>
               </div>
               <p class="text-sm leading-7 text-slate-600">{{ selectedCity.details.workstyle }}</p>
+              <a
+                :href="airaloHref"
+                target="_blank"
+                :rel="airaloIsAffiliateReady ? 'noopener noreferrer sponsored' : 'noopener noreferrer'"
+                class="text-xs font-bold text-lagoon-500 hover:underline"
+              >Get an eSIM for {{ selectedCity.name }} →</a>
               <a
                 :href="`https://www.coworker.com/search?q=${encodeURIComponent(selectedCity.name)}`"
                 target="_blank"
@@ -1816,6 +1831,7 @@ onMounted(() => {
                 <ArrowRight class="h-4 w-4 shrink-0 text-slate-400 transition group-hover:translate-x-0.5" />
               </a>
             </div>
+            <p class="mt-2 text-[10px] leading-4 text-slate-400">Some links are affiliate links — we may earn a commission at no extra cost to you.</p>
             <p class="mt-2 text-right text-[10px] text-slate-300">Partner links</p>
           </div>
 
