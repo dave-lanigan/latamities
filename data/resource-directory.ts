@@ -1,7 +1,7 @@
 import type { CityProfile } from './city-profiles'
 import { cityServiceCoverage } from './city-services'
 
-export type ResourceCategory = 'flights' | 'getting-around' | 'delivery' | 'money-cash'
+export type ResourceCategory = 'flights' | 'getting-around' | 'delivery' | 'money-cash' | 'connectivity'
 
 export interface ResourceLink {
   id: string
@@ -29,14 +29,16 @@ const categoryTitles: Record<ResourceCategory, string> = {
   flights: 'Flights',
   'getting-around': 'Getting around',
   delivery: 'Delivery',
-  'money-cash': 'Money & cash'
+  'money-cash': 'Money & cash',
+  connectivity: 'Stay connected'
 }
 
 const categorySummaries: Record<ResourceCategory, string> = {
   flights: 'Search and price discovery for getting into the city.',
   'getting-around': 'Reported city coverage; vehicle options, driver availability, and airport pickup rules vary.',
   delivery: 'Reported city coverage; restaurants and delivery areas depend on your address.',
-  'money-cash': 'Wise is still the cleanest default for transfers, while local QR and cash-offramp tools matter more in specific markets.'
+  'money-cash': 'Wise is still the cleanest default for transfers, while local QR and cash-offramp tools matter more in specific markets.',
+  connectivity: 'Get data before landing — an eSIM works in 200+ countries, with no physical SIM to swap.'
 }
 
 export const resourceProviders: Record<string, ResourceLink> = {
@@ -137,12 +139,26 @@ export const resourceProviders: Record<string, ResourceLink> = {
     description: 'Convert crypto to local cash via QR code — a practical option in markets where banking infrastructure is less accessible.',
     websiteUrl: 'https://www.offramp.xyz/',
     affiliateUrl: ''
+  },
+  airalo: {
+    id: 'airalo',
+    label: 'Airalo',
+    category: 'connectivity',
+    description: 'Get an eSIM before landing — data in 200+ countries, no physical SIM',
+    websiteUrl: 'https://www.airalo.com/',
+    // Affiliate link comes from NUXT_PUBLIC_AIRALO_AFFILIATE_URL via the
+    // affiliateOverrides argument of resolveResourceGroups (see
+    // data/affiliates.ts). Empty here = links fall back to websiteUrl and
+    // isAffiliateReady stays false until David configures it.
+    affiliateUrl: '',
+    badge: 'Affiliate'
   }
 }
 
 const basePlacements: Partial<Record<ResourceCategory, string[]>> = {
   flights: ['skyscanner'],
-  'money-cash': ['wise', 'moneygram']
+  'money-cash': ['wise', 'moneygram'],
+  connectivity: ['airalo']
 }
 
 const countryPlacements: Partial<Record<string, Partial<Record<ResourceCategory, string[]>>>> = {
@@ -183,7 +199,14 @@ const cityPlacements: Partial<Record<string, Partial<Record<ResourceCategory, st
 
 const uniq = (values: string[]) => [...new Set(values)]
 
-export const resolveResourceGroups = (city: Pick<CityProfile, 'id' | 'country'>): ResourceGroup[] => {
+export const resolveResourceGroups = (
+  city: Pick<CityProfile, 'id' | 'country'>,
+  // Optional per-provider affiliate URLs, e.g. { airalo: '<Travelpayouts/Impact link>' }.
+  // Supplied by the caller from runtime config (see data/affiliates.ts).
+  // An empty/missing override leaves the provider's own affiliateUrl in
+  // place; with no affiliate URL at all the link falls back to websiteUrl.
+  affiliateOverrides: Partial<Record<string, string>> = {}
+): ResourceGroup[] => {
   const countryGroup = countryPlacements[city.country] ?? {}
   const cityGroup = cityPlacements[city.id] ?? {}
   const cityServiceIds = cityServiceCoverage
@@ -202,11 +225,14 @@ export const resolveResourceGroups = (city: Pick<CityProfile, 'id' | 'country'>)
     const items = providerIds
       .map((providerId) => resourceProviders[providerId])
       .filter((provider): provider is ResourceLink => Boolean(provider))
-      .map((provider) => ({
-        ...provider,
-        href: provider.affiliateUrl?.trim() || provider.websiteUrl,
-        isAffiliateReady: Boolean(provider.affiliateUrl?.trim())
-      }))
+      .map((provider) => {
+        const affiliateUrl = affiliateOverrides[provider.id]?.trim() || provider.affiliateUrl?.trim() || ''
+        return {
+          ...provider,
+          href: affiliateUrl || provider.websiteUrl,
+          isAffiliateReady: Boolean(affiliateUrl)
+        }
+      })
 
     return {
       id: category,
