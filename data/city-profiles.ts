@@ -68,129 +68,145 @@ const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 const series = (values: number[]) => months.map((month, index) => ({ month, value: values[index] }))
 
 const climate = {
-  mexicanHighland: {
-    temperatureByMonth: series([20, 22, 24, 26, 28, 27, 25, 25, 24, 22, 21, 20]),
-    rainfallByMonth: series([8, 5, 6, 9, 40, 165, 245, 215, 145, 55, 14, 7])
+  guadalajaraHighland: {
+    temperatureByMonth: series([17.4, 19.0, 21.0, 23.1, 24.6, 23.7, 21.8, 21.8, 21.5, 21.0, 19.3, 17.7]),
+    rainfallByMonth: series([16.3, 11.0, 8.3, 3.8, 26.3, 183.8, 271.3, 220.5, 193.7, 58.8, 12.3, 7.4])
+  },
+  mexicoCityHighland: {
+    temperatureByMonth: series([15.4, 16.9, 18.6, 20.3, 20.4, 19.8, 18.8, 18.9, 18.4, 17.6, 16.4, 15.4]),
+    rainfallByMonth: series([11.9, 5.7, 11.8, 24.2, 59.4, 132.5, 174.0, 175.6, 158.1, 71.3, 17.4, 5.0])
+  },
+  pueblaHighland: {
+    temperatureByMonth: series([14.2, 15.9, 17.8, 19.7, 20.4, 19.6, 19.0, 19.1, 18.5, 17.7, 16.2, 14.7]),
+    rainfallByMonth: series([9.8, 7.5, 13.9, 28.7, 91.0, 202.2, 174.7, 191.3, 213.5, 82.4, 25.7, 4.2])
   },
   oaxacaHighland: {
     temperatureByMonth: series([18, 20, 22, 24, 25, 24, 23, 23, 22, 21, 20, 18]),
     rainfallByMonth: series([10, 8, 12, 25, 70, 160, 140, 150, 180, 85, 22, 12])
   },
   monterreySemiArid: {
-    temperatureByMonth: series([15, 18, 22, 26, 30, 33, 35, 35, 31, 26, 20, 16]),
+    temperatureByMonth: series([15.2, 17.8, 20.9, 24.2, 26.5, 28.6, 28.8, 28.9, 26.1, 23.1, 18.9, 15.6]),
     rainfallByMonth: series([15, 14, 20, 38, 65, 55, 40, 75, 150, 65, 25, 18])
   },
-  mexicanPacific: {
-    temperatureByMonth: series([25, 25, 26, 27, 29, 30, 30, 30, 30, 29, 27, 25]),
-    rainfallByMonth: series([20, 8, 4, 3, 18, 175, 250, 265, 245, 95, 25, 15])
+  puertoVallartaPacific: {
+    temperatureByMonth: series([21.7, 21.7, 22.2, 23.6, 25.6, 28.3, 28.6, 28.3, 28.3, 27.8, 25.3, 22.8]),
+    rainfallByMonth: series([33.8, 5.3, 2.0, 1.5, 15.4, 187.6, 328.1, 312.4, 370.0, 93.8, 19.8, 22.5])
+  },
+  mazatlanPacific: {
+    temperatureByMonth: series([20.1, 20.4, 21.1, 22.9, 25.4, 28.6, 29.1, 29.1, 29.0, 27.9, 24.5, 21.8]),
+    rainfallByMonth: series([41.9, 8.8, 2.4, 5.2, 1.9, 20.6, 175.8, 230.6, 174.1, 66.5, 46.6, 25.9])
   },
   veracruzTropical: {
     temperatureByMonth: series([23, 24, 26, 28, 30, 29, 29, 29, 28, 27, 25, 23]),
-    rainfallByMonth: series([40, 32, 38, 55, 100, 220, 170, 195, 255, 180, 80, 50])
+    rainfallByMonth: series([40, 18, 13, 24, 100, 220, 385, 195, 255, 180, 32, 50])
   },
   riverPlate: {
     temperatureByMonth: series([25, 24, 22, 18, 14, 11, 10, 12, 14, 17, 20, 23]),
     rainfallByMonth: series([118, 111, 124, 104, 87, 67, 63, 68, 78, 120, 117, 110])
   },
   santiagoMediterranean: {
-    temperatureByMonth: series([29, 28, 25, 21, 17, 14, 13, 15, 18, 21, 24, 27]),
-    rainfallByMonth: series([4, 3, 8, 15, 40, 68, 78, 58, 28, 15, 8, 5])
+    temperatureByMonth: series([22.0, 21.4, 19.7, 16.1, 12.9, 10.4, 9.8, 11.2, 13.5, 15.8, 18.5, 20.6]),
+    rainfallByMonth: series([4, 3, 8, 15, 40, 68, 50.4, 58, 28, 15, 8, 5])
   },
   limaCoastal: {
-    temperatureByMonth: series([27, 28, 27, 25, 22, 20, 19, 18, 18, 19, 21, 24]),
-    rainfallByMonth: series([1, 0, 0, 1, 2, 3, 4, 4, 3, 2, 1, 1])
+    temperatureByMonth: series([23.7, 24.6, 24.2, 22.2, 20.2, 18.6, 17.8, 17.3, 17.5, 18.5, 19.8, 21.6]),
+    rainfallByMonth: series([1, 0, 0, 1, 2, 0.7, 1.0, 1.5, 0.7, 2, 1, 1])
   },
   bogotaHighland: {
-    temperatureByMonth: series([19, 19, 19, 18, 18, 17, 17, 18, 18, 18, 18, 18]),
+    temperatureByMonth: series([13.6, 14.0, 14.1, 14.3, 14.3, 14.2, 13.8, 13.8, 13.8, 13.7, 13.8, 13.7]),
     rainfallByMonth: series([48, 69, 95, 122, 108, 58, 40, 52, 73, 110, 97, 67])
   },
   eternalSpring: {
-    temperatureByMonth: series([27, 27, 27, 27, 27, 27, 27, 27, 27, 26, 26, 26]),
-    rainfallByMonth: series([85, 95, 135, 185, 215, 145, 120, 130, 165, 205, 175, 110])
+    temperatureByMonth: series([23.0, 23.3, 23.1, 22.8, 23.0, 23.7, 24.0, 23.9, 23.2, 22.2, 22.0, 22.5]),
+    rainfallByMonth: series([141.0, 148.8, 250.9, 299.8, 238.5, 87.2, 56.0, 53.4, 114.9, 276.1, 327.3, 244.4])
   },
-  tropicalSavanna: {
-    temperatureByMonth: series([31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31]),
-    rainfallByMonth: series([4, 1, 2, 18, 85, 125, 155, 162, 148, 114, 36, 9])
+  caliSavanna: {
+    temperatureByMonth: series([24.0, 24.2, 24.2, 23.9, 23.9, 23.9, 24.1, 24.3, 24.1, 23.5, 23.4, 23.6]),
+    rainfallByMonth: series([47.6, 54.0, 89.2, 134.2, 103.1, 49.7, 32.1, 28.7, 64.6, 99.2, 105.0, 68.5])
+  },
+  barranquillaSavanna: {
+    temperatureByMonth: series([28.5, 28.7, 29.1, 29.9, 30.0, 29.9, 29.8, 29.9, 29.7, 29.1, 29.1, 29.0]),
+    rainfallByMonth: series([1.1, 1.8, 1.5, 28.9, 126.9, 87.5, 87.7, 107.0, 173.5, 159.1, 114.9, 30.2])
   },
   rioTropical: {
-    temperatureByMonth: series([31, 31, 30, 28, 26, 25, 25, 25, 26, 27, 28, 30]),
+    temperatureByMonth: series([27.8, 31, 30, 28, 26, 25, 25, 25, 26, 27, 28, 26.8]),
     rainfallByMonth: series([137, 121, 138, 104, 83, 56, 49, 44, 72, 89, 96, 132])
   },
   saoPauloPlateau: {
-    temperatureByMonth: series([28, 28, 27, 25, 22, 21, 21, 23, 24, 25, 26, 27]),
+    temperatureByMonth: series([23.1, 22.5, 22.5, 21.2, 18.4, 17.0, 16.3, 18.1, 19.1, 20.5, 21.2, 22.3]),
     rainfallByMonth: series([240, 215, 180, 95, 75, 55, 45, 40, 85, 125, 145, 205])
   },
   curitibaMild: {
-    temperatureByMonth: series([26, 26, 24, 22, 19, 18, 18, 19, 20, 22, 24, 25]),
+    temperatureByMonth: series([21.3, 21.4, 20.8, 18.5, 15.5, 14.3, 13.8, 14.9, 16.0, 17.7, 18.9, 20.7]),
     rainfallByMonth: series([180, 155, 130, 95, 100, 90, 85, 80, 110, 125, 120, 155])
   },
   caracasTropical: {
-    temperatureByMonth: series([29, 29, 30, 30, 29, 28, 28, 29, 29, 29, 29, 29]),
-    rainfallByMonth: series([13, 10, 12, 35, 72, 106, 111, 110, 126, 104, 63, 24])
+    temperatureByMonth: series([21.7, 22.1, 23.1, 24.1, 24.5, 24.1, 23.5, 23.7, 24.3, 24.1, 23.5, 22.3]),
+    rainfallByMonth: series([56.1, 42.5, 12, 35, 72, 106, 111, 110, 126, 104, 130.0, 107.4])
   },
   quitoHighland: {
-    temperatureByMonth: series([19, 19, 19, 19, 19, 18, 18, 19, 19, 19, 19, 19]),
-    rainfallByMonth: series([117, 126, 162, 176, 135, 70, 38, 43, 91, 143, 120, 116])
+    temperatureByMonth: series([15.5, 15.6, 15.5, 15.6, 15.6, 15.5, 15.5, 15.9, 15.9, 15.7, 15.5, 15.5]),
+    rainfallByMonth: series([117, 126, 162, 176, 135, 39.5, 21.5, 27.7, 91, 143, 120, 116])
   },
   asuncionHeat: {
-    temperatureByMonth: series([34, 33, 31, 28, 24, 22, 23, 25, 27, 30, 32, 34]),
-    rainfallByMonth: series([140, 128, 123, 142, 121, 74, 46, 70, 97, 141, 138, 133])
+    temperatureByMonth: series([28.0, 26.9, 25.9, 23.2, 19.4, 18.3, 17.1, 19.6, 21.5, 24.1, 25.2, 26.9]),
+    rainfallByMonth: series([140, 128, 123, 142, 121, 74, 46, 38.7, 97, 141, 138, 133])
   },
   laPazAltitude: {
     temperatureByMonth: series([14, 14, 14, 14, 13, 12, 12, 13, 14, 15, 15, 14]),
-    rainfallByMonth: series([130, 95, 65, 26, 8, 4, 6, 11, 23, 42, 69, 105])
+    rainfallByMonth: series([130, 95, 65, 26, 8, 4, 6, 11, 23, 42, 43.9, 105])
   },
   santaCruzWarm: {
-    temperatureByMonth: series([32, 32, 31, 29, 26, 24, 24, 27, 29, 31, 32, 32]),
+    temperatureByMonth: series([26.8, 26.3, 26.2, 24.7, 22.4, 20.8, 21.1, 23.3, 25.6, 26.8, 27.1, 26.9]),
     rainfallByMonth: series([180, 155, 145, 96, 72, 51, 38, 46, 68, 110, 132, 165])
   },
   cochabambaSpring: {
-    temperatureByMonth: series([27, 27, 27, 27, 26, 25, 25, 26, 27, 28, 28, 27]),
+    temperatureByMonth: series([18.7, 18.4, 18.4, 17.6, 15.3, 13.4, 13.4, 15.2, 17.2, 19.1, 19.8, 19.4]),
     rainfallByMonth: series([115, 92, 68, 18, 6, 5, 4, 8, 18, 32, 49, 83])
   },
   sanSalvadorWarm: {
-    temperatureByMonth: series([31, 32, 33, 33, 31, 30, 30, 30, 30, 30, 30, 30]),
+    temperatureByMonth: series([23.1, 23.9, 24.7, 25.4, 24.9, 24.3, 24.3, 24.2, 23.7, 23.6, 23.3, 23.1]),
     rainfallByMonth: series([6, 5, 10, 42, 192, 300, 285, 265, 305, 250, 60, 12])
   },
   cuencaHighland: {
     temperatureByMonth: series([17, 17, 16, 16, 16, 15, 15, 16, 16, 16, 16, 17]),
-    rainfallByMonth: series([50, 65, 120, 110, 80, 40, 30, 35, 60, 100, 90, 65])
+    rainfallByMonth: series([50, 65, 120, 110, 80, 40, 30, 19.8, 60, 100, 90, 65])
   },
   arequipaHighland: {
-    temperatureByMonth: series([17, 17, 16, 15, 13, 12, 11, 12, 14, 16, 17, 17]),
-    rainfallByMonth: series([28, 24, 16, 4, 1, 0, 0, 1, 2, 5, 12, 24])
+    temperatureByMonth: series([15.9, 15.8, 15.8, 16.0, 15.4, 14.9, 14.7, 15.0, 15.6, 15.8, 15.5, 15.9]),
+    rainfallByMonth: series([28, 24, 16, 4, 1, 0, 0, 1, 2, 5, 1.0, 4.7])
   },
   salvadorCoastal: {
     temperatureByMonth: series([28, 28, 27, 27, 26, 25, 25, 25, 26, 27, 27, 28]),
     rainfallByMonth: series([70, 80, 170, 300, 285, 190, 150, 100, 85, 90, 120, 90])
   },
   cartagenaCaribbean: {
-    temperatureByMonth: series([31, 31, 31, 32, 32, 31, 31, 31, 31, 31, 31, 31]),
-    rainfallByMonth: series([15, 5, 3, 5, 70, 130, 145, 155, 165, 165, 120, 40])
+    temperatureByMonth: series([26.9, 27.0, 27.3, 28.1, 28.6, 28.9, 28.6, 28.7, 28.6, 28.3, 28.1, 27.5]),
+    rainfallByMonth: series([15, 5, 3, 18.6, 117.4, 130, 145, 155, 165, 165, 120, 40])
   },
   cuscoAltitude: {
     temperatureByMonth: series([13, 13, 13, 12, 11, 9, 9, 10, 12, 14, 14, 13]),
-    rainfallByMonth: series([145, 120, 100, 45, 8, 2, 2, 5, 22, 60, 95, 130])
+    rainfallByMonth: series([145, 120, 100, 45, 8, 2, 5.9, 5, 22, 60, 95, 130])
   },
   trujilloCoastal: {
     temperatureByMonth: series([24, 25, 24, 22, 20, 18, 17, 17, 18, 19, 21, 23]),
-    rainfallByMonth: series([0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0])
+    rainfallByMonth: series([2.3, 7.0, 9.1, 1.4, 0.2, 0, 0, 0, 0.2, 0.4, 0.2, 1.5])
   },
   bucaramangaClimate: {
-    temperatureByMonth: series([25, 25, 25, 24, 24, 24, 25, 26, 25, 24, 24, 25]),
-    rainfallByMonth: series([55, 80, 120, 165, 135, 75, 50, 50, 95, 155, 140, 70])
+    temperatureByMonth: series([23.1, 23.3, 23.4, 23.3, 23.2, 23.2, 23.1, 23.2, 23.0, 22.6, 22.6, 22.8]),
+    rainfallByMonth: series([55, 80, 120, 165, 135, 75, 111.7, 81.7, 95, 155, 140, 70])
   },
   pereiraCoffee: {
     temperatureByMonth: series([22, 22, 21, 21, 22, 22, 22, 22, 22, 22, 22, 22]),
-    rainfallByMonth: series([115, 135, 195, 215, 175, 100, 75, 80, 135, 195, 205, 140])
+    rainfallByMonth: series([127.9, 151.1, 245.3, 254.8, 260.9, 199.3, 128.8, 128.7, 173.9, 281.7, 302.1, 206.0])
   },
   sanJoseHighland: {
-    temperatureByMonth: series([22, 23, 24, 25, 26, 26, 25, 26, 26, 25, 24, 22]),
-    rainfallByMonth: series([15, 5, 10, 40, 215, 235, 185, 255, 285, 295, 145, 30])
+    temperatureByMonth: series([22, 23, 24, 25, 22.9, 22.5, 25, 22.4, 22.0, 21.8, 24, 22]),
+    rainfallByMonth: series([6.3, 10.2, 10, 79.9, 215, 235, 185, 255, 285, 295, 145, 30])
   },
   cordobaArgentina: {
     temperatureByMonth: series([27, 26, 24, 20, 17, 13, 12, 14, 17, 21, 24, 26]),
-    rainfallByMonth: series([85, 75, 90, 55, 35, 20, 15, 15, 28, 55, 75, 80])
+    rainfallByMonth: series([85, 75, 90, 55, 20.7, 6.7, 6.7, 8.0, 28, 55, 75, 80])
   },
   manausEquatorial: {
     temperatureByMonth: series([28, 28, 28, 28, 28, 28, 28, 29, 30, 30, 30, 29]),
@@ -202,7 +218,7 @@ const climate = {
   },
   vitoriaCoastal: {
     temperatureByMonth: series([28, 29, 28, 26, 24, 23, 22, 23, 24, 25, 26, 28]),
-    rainfallByMonth: series([145, 120, 145, 90, 55, 40, 45, 45, 65, 120, 185, 205])
+    rainfallByMonth: series([145, 79.4, 145, 90, 55, 40, 45, 45, 65, 120, 185, 205])
   },
   joaoPessoaTropical: {
     temperatureByMonth: series([30, 30, 30, 29, 28, 27, 27, 27, 28, 29, 30, 30]),
@@ -218,35 +234,35 @@ const climate = {
   },
   fortalezaClimate: {
     temperatureByMonth: series([30, 30, 30, 29, 29, 29, 29, 29, 30, 30, 30, 30]),
-    rainfallByMonth: series([210, 295, 355, 340, 195, 75, 30, 15, 10, 15, 25, 85])
+    rainfallByMonth: series([156.4, 187.0, 355, 340, 195, 75, 69.7, 15, 10, 15, 9.8, 37.1])
   },
   recifeClimate: {
-    temperatureByMonth: series([30, 30, 30, 29, 28, 27, 27, 27, 28, 29, 30, 30]),
+    temperatureByMonth: series([30, 30, 30, 29, 28, 27, 27, 27, 28, 29, 26.7, 30]),
     rainfallByMonth: series([100, 125, 210, 320, 360, 340, 270, 190, 115, 65, 55, 70])
   },
   meridaClimate: {
-    temperatureByMonth: series([24, 26, 29, 33, 34, 33, 32, 33, 32, 30, 27, 24]),
+    temperatureByMonth: series([23.8, 24.8, 26.8, 28.7, 29.5, 29.0, 28.8, 28.9, 28.4, 27.1, 25.4, 24.1]),
     rainfallByMonth: series([25, 18, 10, 18, 75, 155, 145, 145, 165, 115, 40, 28])
   },
   leonMexicoClimate: {
-    temperatureByMonth: series([18, 20, 23, 26, 28, 27, 25, 25, 24, 22, 20, 18]),
+    temperatureByMonth: series([16.2, 18.1, 20.3, 22.7, 24.1, 23.4, 21.6, 21.7, 21.3, 20.3, 18.4, 16.8]),
     rainfallByMonth: series([8, 5, 5, 8, 25, 135, 190, 175, 135, 55, 12, 6])
   },
   tegucigalpaClimate: {
-    temperatureByMonth: series([24, 25, 27, 28, 28, 27, 26, 27, 26, 25, 24, 23]),
-    rainfallByMonth: series([8, 5, 8, 22, 105, 145, 75, 95, 145, 120, 40, 12])
+    temperatureByMonth: series([19.5, 20.4, 22.1, 23.4, 23.6, 22.6, 22.1, 22.4, 22.2, 21.5, 20.4, 19.7]),
+    rainfallByMonth: series([5.3, 5, 8, 42.9, 105, 145, 75, 95, 145, 120, 40, 12])
   },
   guatemalaCityClimate: {
     temperatureByMonth: series([19, 20, 22, 23, 23, 22, 22, 22, 22, 21, 20, 19]),
-    rainfallByMonth: series([5, 3, 10, 40, 155, 250, 200, 215, 240, 175, 40, 10])
+    rainfallByMonth: series([2.1, 3, 4.1, 40, 155, 250, 200, 215, 240, 175, 40, 5.2])
   },
   managuaClimate: {
-    temperatureByMonth: series([31, 32, 34, 35, 35, 32, 31, 31, 31, 31, 31, 31]),
+    temperatureByMonth: series([26.3, 27.2, 28.5, 29.3, 29.3, 27.2, 26.8, 27.2, 26.8, 26.5, 26.3, 26.2]),
     rainfallByMonth: series([4, 2, 3, 12, 130, 200, 105, 145, 190, 175, 55, 10])
   },
   sanPedroSulaClimate: {
     temperatureByMonth: series([24, 25, 27, 28, 28, 27, 27, 27, 27, 26, 25, 24]),
-    rainfallByMonth: series([35, 20, 18, 40, 110, 135, 95, 100, 145, 145, 80, 40])
+    rainfallByMonth: series([72.0, 59.6, 18, 40, 62.9, 135, 95, 100, 145, 145, 80, 121.7])
   },
   valparaisoClimate: {
     temperatureByMonth: series([20, 20, 18, 16, 13, 11, 10, 11, 13, 15, 17, 19]),
@@ -254,87 +270,87 @@ const climate = {
   },
   concepcionClimate: {
     temperatureByMonth: series([19, 19, 17, 14, 11, 9, 8, 9, 11, 14, 16, 18]),
-    rainfallByMonth: series([38, 35, 55, 95, 155, 190, 210, 175, 125, 80, 55, 42])
+    rainfallByMonth: series([9.9, 14.9, 22.2, 68.8, 151.6, 221.2, 168.1, 148.9, 77.2, 53.2, 27.2, 21.1])
   },
   mendozaClimate: {
-    temperatureByMonth: series([29, 28, 25, 20, 15, 11, 10, 13, 17, 21, 25, 28]),
-    rainfallByMonth: series([28, 24, 18, 10, 8, 6, 5, 5, 8, 12, 18, 24])
+    temperatureByMonth: series([25.9, 24.1, 21.5, 16.5, 12.1, 8.7, 7.9, 10.8, 14.5, 18.7, 22.3, 25.1]),
+    rainfallByMonth: series([28, 24, 18, 18.5, 8, 6, 5, 5, 8, 12, 18, 24])
   },
   portoAlegreClimate: {
     temperatureByMonth: series([26, 26, 24, 21, 18, 15, 14, 15, 17, 20, 22, 25]),
     rainfallByMonth: series([105, 100, 110, 115, 105, 115, 115, 130, 130, 130, 110, 100])
   },
   panamaCityClimate: {
-    temperatureByMonth: series([32, 32, 33, 33, 32, 32, 32, 32, 32, 32, 31, 31]),
-    rainfallByMonth: series([30, 20, 8, 15, 195, 225, 195, 215, 220, 285, 280, 90])
+    temperatureByMonth: series([26.8, 27.1, 27.5, 28.0, 27.6, 27.2, 27.2, 27.2, 26.9, 26.6, 26.6, 26.9]),
+    rainfallByMonth: series([30, 12.3, 8, 71.0, 195, 225, 195, 215, 220, 285, 280, 90])
   },
   sucreClimateBo: {
     temperatureByMonth: series([16, 16, 15, 14, 13, 11, 11, 13, 14, 15, 16, 16]),
-    rainfallByMonth: series([100, 88, 60, 14, 4, 2, 2, 3, 12, 32, 62, 88])
+    rainfallByMonth: series([100, 88, 60, 14, 4, 2, 2, 8.3, 26.5, 32, 62, 88])
   },
   ibagueColombia: {
-    temperatureByMonth: series([28, 28, 27, 27, 27, 28, 28, 28, 27, 26, 26, 27]),
+    temperatureByMonth: series([20.3, 20.6, 20.9, 20.6, 20.7, 20.8, 20.9, 21.1, 20.9, 20.3, 20.2, 20.2]),
     rainfallByMonth: series([55, 80, 120, 185, 165, 90, 60, 65, 120, 195, 160, 80])
   },
   santaMartaCaribbean: {
     temperatureByMonth: series([30, 30, 31, 32, 32, 31, 31, 31, 31, 31, 30, 30]),
-    rainfallByMonth: series([2, 2, 2, 8, 35, 40, 28, 45, 65, 90, 60, 10])
+    rainfallByMonth: series([0.1, 1.3, 2.2, 13.6, 51.8, 60.2, 62.0, 62.5, 99.0, 126.9, 74.3, 8.3])
   },
   chiclayoCoastal: {
-    temperatureByMonth: series([30, 31, 30, 28, 25, 22, 21, 21, 22, 24, 27, 29]),
-    rainfallByMonth: series([0, 0, 0, 0, 1, 3, 5, 3, 1, 0, 0, 0])
+    temperatureByMonth: series([24.3, 25.5, 25.4, 23.7, 21.9, 20.6, 19.4, 19.0, 19.1, 19.5, 20.6, 22.1]),
+    rainfallByMonth: series([5.9, 2.4, 8.8, 4.0, 1.3, 0.4, 0.0, 0.3, 0.6, 0.8, 1.9, 0.5])
   },
   piuraDesert: {
-    temperatureByMonth: series([31, 32, 32, 30, 27, 24, 23, 23, 24, 26, 28, 30]),
-    rainfallByMonth: series([25, 20, 5, 0, 0, 0, 0, 0, 0, 3, 10, 15])
+    temperatureByMonth: series([28.0, 28.9, 28.8, 27.4, 25.5, 23.9, 22.9, 22.8, 23.2, 23.6, 24.3, 26.1]),
+    rainfallByMonth: series([16.9, 19.0, 32.4, 24.4, 15.1, 5.0, 0.5, 0.0, 0.0, 1.1, 0.8, 1.2])
   },
   iquitosAmazon: {
     temperatureByMonth: series([28, 28, 28, 28, 28, 28, 28, 29, 29, 29, 29, 29]),
     rainfallByMonth: series([350, 320, 330, 280, 210, 140, 120, 130, 180, 240, 310, 360])
   },
   chimboteCoastal: {
-    temperatureByMonth: series([26, 27, 26, 24, 21, 19, 18, 18, 19, 21, 23, 25]),
-    rainfallByMonth: series([0, 0, 0, 1, 2, 5, 8, 6, 2, 0, 0, 0])
+    temperatureByMonth: series([22.1, 23.1, 22.9, 21.3, 19.8, 18.7, 17.9, 17.8, 17.6, 18.3, 19.3, 20.8]),
+    rainfallByMonth: series([1.6, 3.7, 3.6, 1.6, 0.2, 0.0, 0.3, 0.2, 0.0, 0.2, 0.2, 0.3])
   },
   guayaquilTropical: {
     temperatureByMonth: series([29, 30, 30, 29, 28, 26, 25, 25, 26, 27, 28, 29]),
-    rainfallByMonth: series([250, 285, 280, 185, 65, 15, 5, 10, 25, 45, 120, 200])
+    rainfallByMonth: series([250, 285, 280, 185, 65, 15, 5, 1.2, 1.5, 5.6, 29.1, 68.0])
   },
   santoDomingoClimate: {
     temperatureByMonth: series([25, 25, 26, 25, 25, 24, 24, 24, 25, 25, 25, 25]),
-    rainfallByMonth: series([215, 235, 290, 300, 280, 165, 120, 125, 155, 235, 280, 250])
+    rainfallByMonth: series([525.0, 495.0, 290, 300, 280, 165, 120, 61.0, 102.0, 85.0, 80.0, 250])
   },
   mantaCoastal: {
     temperatureByMonth: series([28, 29, 29, 28, 27, 25, 24, 24, 25, 26, 27, 28]),
-    rainfallByMonth: series([150, 180, 190, 120, 30, 5, 2, 3, 10, 35, 85, 130])
+    rainfallByMonth: series([30, 67, 76, 31, 3, 3, 0, 0, 3, 1, 0, 3])
   },
   cucutaBorder: {
-    temperatureByMonth: series([31, 32, 33, 32, 31, 30, 30, 31, 30, 30, 30, 31]),
+    temperatureByMonth: series([25.9, 26.4, 26.7, 27.2, 27.9, 28.2, 28.2, 28.7, 28.7, 27.7, 26.6, 26.0]),
     rainfallByMonth: series([45, 40, 85, 125, 95, 40, 25, 30, 65, 140, 145, 80])
   },
   manizalesCloud: {
-    temperatureByMonth: series([20, 20, 20, 19, 19, 19, 19, 19, 19, 19, 19, 20]),
-    rainfallByMonth: series([270, 280, 320, 340, 300, 230, 180, 190, 250, 340, 360, 310])
+    temperatureByMonth: series([16.9, 17.2, 17.2, 17.2, 17.2, 17.1, 17.2, 17.2, 16.9, 16.6, 16.6, 16.8]),
+    rainfallByMonth: series([103.5, 94.0, 133.9, 176.2, 161.9, 108.9, 74.2, 74.2, 139.8, 209.0, 176.5, 131.5])
   },
   villavicencioLlano: {
     temperatureByMonth: series([27, 27, 28, 28, 27, 26, 26, 27, 27, 27, 27, 27]),
-    rainfallByMonth: series([85, 120, 165, 215, 185, 95, 55, 65, 135, 225, 215, 125])
+    rainfallByMonth: series([63.0, 132.2, 230.4, 520.2, 673.8, 541.6, 460.6, 399.6, 406.8, 498.9, 424.5, 186.3])
   },
   pastoPotential: {
-    temperatureByMonth: series([17, 17, 17, 17, 16, 16, 16, 16, 17, 17, 17, 17]),
-    rainfallByMonth: series([105, 120, 140, 160, 140, 95, 75, 85, 110, 155, 145, 120])
+    temperatureByMonth: series([12.9, 13.2, 13.3, 13.4, 13.5, 13.1, 12.6, 12.6, 13.1, 13.1, 13.0, 13.0]),
+    rainfallByMonth: series([77.2, 70.0, 81.4, 87.2, 85.9, 45.3, 35.4, 24.1, 30.4, 85.1, 114.3, 91.1])
   },
   monteriaCaribb: {
-    temperatureByMonth: series([31, 32, 32, 32, 31, 30, 30, 30, 31, 31, 31, 31]),
-    rainfallByMonth: series([35, 20, 15, 25, 60, 85, 95, 90, 110, 145, 130, 60])
+    temperatureByMonth: series([28.0, 28.3, 28.5, 28.6, 28.2, 28.3, 28.3, 28.1, 27.7, 27.6, 27.6, 27.8]),
+    rainfallByMonth: series([8.0, 11.1, 27.8, 94.6, 182.3, 164.5, 165.4, 170.1, 181.5, 140.1, 114.3, 41.1])
   },
   valleduparCaribbean: {
     temperatureByMonth: series([31, 32, 33, 32, 31, 30, 30, 31, 31, 31, 31, 31]),
-    rainfallByMonth: series([20, 10, 5, 10, 30, 50, 55, 60, 80, 120, 100, 40])
+    rainfallByMonth: series([7, 29, 78, 126, 181, 119, 114, 141, 155, 170, 149, 40])
   },
   armeniaClimate: {
     temperatureByMonth: series([22, 22, 23, 22, 22, 22, 22, 22, 22, 22, 22, 22]),
-    rainfallByMonth: series([145, 165, 210, 245, 210, 140, 100, 110, 165, 245, 255, 180])
+    rainfallByMonth: series([145, 165, 210, 245, 210, 85, 100, 110, 165, 245, 255, 180])
   },
   oruLoClimate: {
     temperatureByMonth: series([11, 11, 10, 9, 8, 6, 6, 7, 9, 10, 11, 11]),
@@ -350,9 +366,9 @@ const cityFoodDrinkMetadata = {
   bogota: { foods: ['ajiaco santafereño', 'tamal bogotano', 'chocolate santafereño'], coffee: 'Colombia is a major arabica producer; Bogotá has a deep café culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo', 'refajo'] },
   'mexico-city': { foods: ['tacos al pastor', 'tlacoyos', 'chiles en nogada'], coffee: 'Mexico has a strong coffee culture and produces arabica, notably in southern states.', wine: 'Mexico has a growing wine industry, led by Baja California.', spirits: ['tequila', 'mezcal', 'pulque'], cocktails: ['paloma', 'margarita'] },
   medellin: { foods: ['bandeja paisa', 'arepa antioqueña', 'buñuelos'], coffee: 'Colombia is a major arabica producer; Antioquia is a key coffee region.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente antioqueño', 'rum'], cocktails: ['canelazo', 'refajo'] },
-  cali: { foods: ['sancocho de gallina', 'chuleta valluna', 'abórrajado'], coffee: 'Colombia is a major arabica producer with an established coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'viche'], cocktails: ['canelazo', 'refajo'] },
+  cali: { foods: ['sancocho de gallina', 'chuleta valluna', 'abórrajado'], coffee: 'Colombia is a major arabica producer with an established coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'viche'], cocktails: ['refajo'] },
   'rio-de-janeiro': { foods: ['feijoada', 'biscoito Globo', 'bolinho de bacalhau'], coffee: 'Brazil is the world’s largest coffee producer and has a strong café culture.', wine: 'Brazil produces wine, chiefly in the south.', spirits: ['cachaça'], cocktails: ['caipirinha', 'batida'] },
-  barranquilla: { foods: ['arepa de huevo', 'butifarra soledeña', 'arroz de lisa'], coffee: 'Colombia is a major arabica producer with an established coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo', 'refajo'] },
+  barranquilla: { foods: ['arepa de huevo', 'butifarra soledeña', 'arroz de lisa'], coffee: 'Colombia is a major arabica producer with an established coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['refajo'] },
   'sao-paulo': { foods: ['virado à paulista', 'mortadella sandwich', 'coxinha'], coffee: 'Brazil is the world’s largest coffee producer; São Paulo is central to its coffee culture.', wine: 'Brazil produces wine, chiefly in the south.', spirits: ['cachaça'], cocktails: ['caipirinha', 'batida'] },
   curitiba: { foods: ['barreado', 'pierogi', 'carne de onça'], coffee: 'Brazil is the world’s largest coffee producer and has a strong café culture.', wine: 'Brazil produces wine, chiefly in the south.', spirits: ['cachaça'], cocktails: ['caipirinha'] },
   caracas: { foods: ['arepas', 'pabellón criollo', 'cachapas'], coffee: 'Venezuela has a long coffee-growing tradition and café culture.', wine: 'Not a wine-producing country at scale.', spirits: ['Venezuelan rum', 'cocuy'], cocktails: ['cuba libre'] },
@@ -362,12 +378,12 @@ const cityFoodDrinkMetadata = {
   'la-paz': { foods: ['salteñas', 'plato paceño', 'anticuchos'], coffee: 'Bolivia produces specialty coffee in the Yungas and other highland foothills.', wine: 'Bolivia produces wine, principally in the Tarija region.', spirits: ['singani'], cocktails: ['chuflay', 'yungueñito'] },
   'santa-cruz-de-la-sierra': { foods: ['majadito', 'locro carretero', 'cuñapé'], coffee: 'Bolivia produces specialty coffee in the Yungas and other highland foothills.', wine: 'Bolivia produces wine, principally in the Tarija region.', spirits: ['singani'], cocktails: ['chuflay'] },
   cochabamba: { foods: ['pique macho', 'silpancho', 'chicharrón cochabambino'], coffee: 'Bolivia produces specialty coffee in the Yungas and other highland foothills.', wine: 'Bolivia produces wine, principally in the Tarija region.', spirits: ['singani'], cocktails: ['chuflay'] },
-  'san-salvador': { foods: ['pupusas', 'yuca frita con chicharrón', 'panes con pollo'], coffee: 'El Salvador is a notable arabica producer with a strong coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['chaparro', 'rum'], cocktails: ['tic tac'] },
+  'san-salvador': { foods: ['pupusas', 'yuca frita con chicharrón', 'panes con pollo'], coffee: 'El Salvador is a notable arabica producer with a strong coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['chaparro', 'tic tac', 'rum'], cocktails: [] },
   cuenca: { foods: ['mote pillo', 'cuy asado', 'cascaritas'], coffee: 'Ecuador produces specialty coffee, especially arabica from the Andes and coast.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'pájaro azul'], cocktails: ['canelazo'] },
   arequipa: { foods: ['rocoto relleno', 'adobo arequipeño', 'ocopa'], coffee: 'Peru produces high-quality arabica, including Andean and Amazonian coffees.', wine: 'Peru produces wine, though pisco is more internationally prominent.', spirits: ['pisco'], cocktails: ['pisco sour', 'chilcano'] },
   puebla: { foods: ['mole poblano', 'cemitas', 'chalupas'], coffee: 'Mexico has a strong coffee culture and produces arabica, notably in southern states.', wine: 'Mexico has a growing wine industry, led by Baja California.', spirits: ['tequila', 'mezcal'], cocktails: ['margarita', 'paloma'] },
   salvador: { foods: ['acarajé', 'moqueca baiana', 'vatapá'], coffee: 'Brazil is the world’s largest coffee producer and has a strong café culture.', wine: 'Brazil produces wine, chiefly in the south.', spirits: ['cachaça'], cocktails: ['caipirinha', 'batida'] },
-  cartagena: { foods: ['arepa de huevo', 'posta negra cartagenera', 'cazuela de mariscos'], coffee: 'Colombia is a major arabica producer with an established coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'Colombian rum'], cocktails: ['canelazo', 'refajo'] },
+  cartagena: { foods: ['arepa de huevo', 'posta negra cartagenera', 'cazuela de mariscos'], coffee: 'Colombia is a major arabica producer with an established coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'Colombian rum'], cocktails: ['refajo'] },
   cusco: { foods: ['cuy al horno', 'chiri uchu', 'alpaca steak'], coffee: 'Peru produces high-quality arabica, including Andean and Amazonian coffees.', wine: 'Peru produces wine, though pisco is more internationally prominent.', spirits: ['pisco'], cocktails: ['pisco sour', 'chilcano'] },
   trujillo: { foods: ['ceviche norteño', 'shambar', 'cabrito a la norteña'], coffee: 'Peru produces high-quality arabica, including Andean and Amazonian coffees.', wine: 'Peru produces wine, though pisco is more internationally prominent.', spirits: ['pisco'], cocktails: ['pisco sour', 'chilcano'] },
   bucaramanga: { foods: ['hormigas culonas', 'carne oreada', 'arepa santandereana'], coffee: 'Colombia is a major arabica producer with an established coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo', 'refajo'] },
@@ -401,14 +417,14 @@ const cityFoodDrinkMetadata = {
   iquitos: { foods: ['juanes', 'tacacho con cecina', 'patarashca'], coffee: 'Peru produces high-quality arabica, including Andean and Amazonian coffees.', wine: 'Peru produces wine, though pisco is more internationally prominent.', spirits: ['pisco', 'aguardiente de caña'], cocktails: ['pisco sour', 'chilcano'] },
   chimbote: { foods: ['ceviche', 'jalea', 'sudado de pescado'], coffee: 'Peru produces high-quality arabica, including Andean and Amazonian coffees.', wine: 'Peru produces wine, though pisco is more internationally prominent.', spirits: ['pisco'], cocktails: ['pisco sour', 'chilcano'] },
   guayaquil: { foods: ['encebollado', 'bolón de verde', 'seco de pollo'], coffee: 'Ecuador produces specialty coffee, especially arabica from the Andes and coast.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo'] },
-  'santo-domingo': { foods: ['maito de pescado', 'tilapia asada', 'bolón de verde'], coffee: 'Ecuador produces specialty coffee, especially arabica from the Andes and coast.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo'] },
+  'santo-domingo': { foods: ['tilapia asada', 'bolón de verde'], coffee: 'Ecuador produces specialty coffee, especially arabica from the Andes and coast.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo'] },
   manta: { foods: ['ceviche manabita', 'corviche', 'viche manabita'], coffee: 'Ecuador produces specialty coffee, especially arabica from the Andes and coast.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo'] },
   cucuta: { foods: ['mute santandereano', 'pastel de garbanzo', 'arepa ocañera'], coffee: 'Colombia is a major arabica producer with an established coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo', 'refajo'] },
   manizales: { foods: ['bandeja paisa', 'arepa de chócolo', 'sancocho'], coffee: 'In the Coffee Axis; Colombia is a major arabica producer.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo', 'refajo'] },
   villavicencio: { foods: ['mamona', 'hayacas', 'arroz llanero'], coffee: 'Colombia is a major arabica producer with an established coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo', 'refajo'] },
   pasto: { foods: ['cuy asado', 'empanadas de añejo', 'helado de paila'], coffee: 'Colombia is a major arabica producer; Nariño is a celebrated coffee origin.', wine: 'Not a wine-producing country at scale.', spirits: ['chapil', 'aguardiente'], cocktails: ['canelazo'] },
   monteria: { foods: ['mote de queso', 'bocachico frito', 'suero costeño'], coffee: 'Colombia is a major arabica producer with an established coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo', 'refajo'] },
-  valledupar: { foods: ['sancocho vallenato', 'arepa de queso', 'carne en posta'], coffee: 'Colombia is a major arabica producer with an established coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo', 'refajo'] },
+  valledupar: { foods: ['sancocho vallenato', 'arepa de queso'], coffee: 'Colombia is a major arabica producer with an established coffee culture.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo', 'refajo'] },
   armenia: { foods: ['bandeja paisa', 'sancocho', 'arepa de chócolo'], coffee: 'In the Coffee Axis; Colombia is a major arabica producer.', wine: 'Not a wine-producing country at scale.', spirits: ['aguardiente', 'rum'], cocktails: ['canelazo', 'refajo'] },
   oaxaca: { foods: ['tlayudas', 'mole negro', 'memelas'], coffee: 'Oaxaca is an important Mexican specialty-coffee region.', wine: 'Mexico has a growing wine industry, led by Baja California.', spirits: ['mezcal'], cocktails: ['mezcal negroni', 'margarita'] },
   monterrey: { foods: ['cabrito', 'machacado con huevo', 'carne asada'], coffee: 'Mexico has a strong coffee culture and produces arabica, notably in southern states.', wine: 'Mexico has a growing wine industry, led by Baja California.', spirits: ['tequila', 'mezcal'], cocktails: ['margarita', 'paloma'] },
@@ -423,14 +439,14 @@ const cityProfilesByName: Record<string, CityProfile> = {
     id: 'guadalajara',
     name: 'Guadalajara',
     country: 'Mexico',
-    coordinates: [-103.3496, 20.6597],
+    coordinates: [-103.3475, 20.6767],
     snapshot: {
       populationMetro: '5.3M',
       altitudeM: 1566,
       landscape: 'Highland basin with nearby mountains',
       purchasingPowerRank: 7,
       internet: { downloadMbps: 128, uploadMbps: 46, latencyMs: 18 },
-      ...climate.mexicanHighland
+      ...climate.guadalajaraHighland
     },
     details: {
       tagline: 'Mexico’s most balanced large city for climate, cost, and creative energy.',
@@ -446,6 +462,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       airport: {
         description: 'GDL with strong domestic links and good US connections.',
         rideshareFromAirport: true,
+        rideshareNote: 'Pickup is from the dedicated off-terminal rideshare lot (Patio para Vehículos de Plataforma, under 1 km away; free C-01 shuttle from international arrivals), not the terminal curb.',
       },
       timeToNature: 'Roughly 45 to 90 minutes to forest trails and lakeside day trips.',
       bars: [
@@ -469,7 +486,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Argentina',
     coordinates: [-58.3816, -34.6037],
     snapshot: {
-      populationMetro: '15.6M',
+      populationMetro: '16.4M',
       altitudeM: 25,
       landscape: 'Flat river plain',
       purchasingPowerRank: 10,
@@ -515,7 +532,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
         { name: 'Victor Audio Bar', note: 'Personal listening lounge', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/Victor-Audio-Bar.html' }
       ],
       restaurants: [
-        { name: 'Alo’s', note: 'Organic Argentinian haven', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/Alos.html' },
+        { name: 'Alo’s', note: 'Organic Argentinian haven — in San Isidro/Boulogne (Blanco Encalada 2120, La Horqueta), ~30 min from central BA', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/Alos.html' },
         { name: 'Anafe', note: 'Global flavour hub', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/Anafe.html' },
         { name: 'Anchoita', note: 'Produce-driven Argentine heroes', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/Anchoita.html' },
         { name: 'Aramburu', note: 'Experimental tasting menus', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/Aramburu.html' },
@@ -530,7 +547,6 @@ const cityProfilesByName: Record<string, CityProfile> = {
         { name: 'La Cabrera', note: 'Classically meaty Argentinian', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/La-Cabrera.html' },
         { name: 'La Carnicería', note: 'Buzzy butcher\'s shop', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/La-Carnicer%C3%ADa.html' },
         { name: 'Mengano', note: 'Contemporary bodega', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/Mengano.html' },
-        { name: 'Mercado de Liniers', note: 'Innovative tasting menus', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/Mercado-de-Liniers.html' },
         { name: 'Mishiguene', note: 'Updating Jewish classics', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/Mishiguene.html' },
         { name: 'Narda Comedor', note: 'Globally inspired greens', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/Narda-Comedor.html' },
         { name: 'Ness', note: 'Punk meets technical finesse', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Buenos-Aires/Ness.html' },
@@ -551,8 +567,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Chile',
     coordinates: [-70.6693, -33.4489],
     snapshot: {
-      populationMetro: '7.1M',
-      altitudeM: 520,
+      populationMetro: '6.9M',
+      altitudeM: 570,
       landscape: 'Valley ringed by the Andes',
       purchasingPowerRank: 5,
       internet: { downloadMbps: 240, uploadMbps: 140, latencyMs: 12 },
@@ -571,8 +587,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
       pace: 'Reserved by Latin American mega-city standards, but efficient.',
       airport: {
         description: 'SCL with strong South America coverage and many long-haul options.',
-        rideshareFromAirport: false,
-        rideshareNote: 'Rideshare apps are not permitted at SCL — use the official taxi rank in the arrivals hall.',
+        rideshareFromAirport: true,
+        rideshareNote: 'Rideshare works from designated pickup points, not the Arrivals kerb — Cabify runs the official airport van service, and Uber/Cabify/DiDi pick up at designated zones (Departures / “Transporte Privado” / parking structure).',
       },
       timeToNature: 'Ski areas and mountain trails are day-trip close in season.',
       bars: [
@@ -657,7 +673,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
         { name: 'Shizen Restaurante Nikkei', note: 'Ceviche meets sushi', link: 'https://www.theworlds50best.com/discovery/Establishments/Peru/Lima/Shizen-Restaurante-Nikkei.html' },
         { name: 'Siete', note: 'Sharing plates and cocktails', link: 'https://www.theworlds50best.com/discovery/Establishments/Peru/Lima/Siete.html' },
         { name: 'Tomo Cocina Nikkei', note: 'Andean-inspired sushi-ya', link: 'https://www.theworlds50best.com/discovery/Establishments/Peru/Lima/Tomo-Cocina-Nikkei.html' },
-        { name: 'Verbena', note: 'Electric night out', link: 'https://www.theworlds50best.com/discovery/Establishments/Peru/Lima/Verbena.html' }
+        { name: 'Verbena', note: 'Electric night out — relocated to San Isidro, Av. Los Conquistadores 396', link: 'https://www.theworlds50best.com/discovery/Establishments/Peru/Lima/Verbena.html' }
       ],
     }
   },
@@ -667,7 +683,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Colombia',
     coordinates: [-74.0721, 4.711],
     snapshot: {
-      populationMetro: '10.8M',
+      populationMetro: '11.7M',
       altitudeM: 2640,
       landscape: 'High plateau with eastern mountains',
       purchasingPowerRank: 11,
@@ -680,7 +696,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       foodAndDrink: cityFoodDrinkMetadata['bogota'],
       bestFor: ['People who like cooler weather', 'Frequent domestic travel', 'Business-style infrastructure'],
       watchouts: ['Altitude hits some people hard', 'Traffic planning matters every day', 'Rain can roll in quickly'],
-      neighborhoods: ['Tourist: Chapinero Alto', 'Residential: Zona G', 'Hip: Parque 93'],
+      neighborhoods: ['Tourist: Chapinero Alto', 'Hip: Parque 93'],
       mobility: 'Rideshare is practical, while TransMilenio is fast but often crowded.',
       climateNote: 'Mild year-round with pronounced wet periods in spring and autumn.',
       workstyle: 'Strong coworking market and many polished cafés in the north.',
@@ -722,12 +738,12 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Mexico',
     coordinates: [-99.1332, 19.4326],
     snapshot: {
-      populationMetro: '22.5M',
+      populationMetro: '22.75M',
       altitudeM: 2240,
       landscape: 'Highland basin with surrounding volcanoes',
       purchasingPowerRank: 4,
       internet: { downloadMbps: 178, uploadMbps: 78, latencyMs: 16 },
-      ...climate.mexicanHighland
+      ...climate.mexicoCityHighland
     },
     details: {
       tagline: 'The region’s heavyweight city for depth, variety, and creative momentum.',
@@ -742,7 +758,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
       pace: 'High stimulation and highly rewarding if that is what you want.',
       airport: {
         description: 'MEX with a vast domestic network plus AIFA overflow.',
-        rideshareFromAirport: true,
+        rideshareFromAirport: false,
+        rideshareNote: 'Uber/DiDi pickup is banned inside the terminal federal zone (enforced since March 2026); walk roughly 500 m–1.2 km outside the airport perimeter to meet a driver. Drop-offs to the airport still work.',
       },
       timeToNature: 'Forest parks are inside the city and proper mountain escapes are weekend-ready.',
       bars: [
@@ -755,7 +772,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
         { name: 'Form + Matter', note: 'Sleek speakeasy', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Form-Matter.html' },
         { name: 'Handshake Speakeasy', note: 'Refined Mexican speakeasy', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Handshake-Speakeasy.html' },
         { name: 'Hanky Panky', note: 'Globally inspired speakeasy', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Hanky-Panky.html' },
-        { name: 'Kaito del Valle', note: 'Izakaya-style cocktails', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Kaito-del-Valle.html' },
+        { name: 'Kaito del Valle', note: 'Izakaya-style cocktails, now at Hamburgo 70B, Juárez', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Kaito-del-Valle.html' },
         { name: 'Less Is More', note: 'Maths meets cocktails', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Less-Is-More.html' },
         { name: 'Licoreria Limantour', note: 'Laidback liquor destination', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Licoreria-Limantour.html' },
         { name: 'Maison Artemisia', note: 'Absinthe and live music', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Maison-Artemisia.html' },
@@ -768,7 +785,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
         { name: 'Botánico', note: 'Bistro fare with finesse', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Bot%C3%A1nico.html' },
         { name: 'Carmela y Sal', note: 'Tabascan culinary symphony', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Carmela-y-Sal.html' },
         { name: 'Contramar', note: 'Iconic seafood cantina', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Contramar.html' },
-        { name: 'Em', note: 'Japanese-Mexican culinary theatre', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Em.html' },
+        { name: 'Em', note: 'Japanese-Mexican culinary theatre, now at Ámsterdam 76, Condesa', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Em.html' },
         { name: 'Expendio de Maiz Sin Nombre', note: 'Rural maize meets city', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Expendio-de-Maiz-Sin-Nombre.html' },
         { name: 'Gaba', note: 'Fresh takes on Mexican flavours', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/Gaba.html' },
         { name: 'La Docena Oyster Bar & Grill', note: 'Bustling community oyster house', link: 'https://www.theworlds50best.com/discovery/Establishments/Mexico/Mexico-City/La-Docena-Oyster-Bar-and-Grill.html' },
@@ -791,7 +808,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     id: 'medellin',
     name: 'Medellín',
     country: 'Colombia',
-    coordinates: [-75.5636, 6.2518],
+    coordinates: [-75.59056, 6.23083],
     snapshot: {
       populationMetro: '4.1M',
       altitudeM: 1495,
@@ -806,7 +823,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       foodAndDrink: cityFoodDrinkMetadata['medellin'],
       bestFor: ['Mild weather every month', 'Apartment-based stays', 'Social nomad hubs'],
       watchouts: ['Tourist concentration changes the feel in hot spots', 'Heavy rain stretches happen', 'You need judgment on neighborhood selection'],
-      neighborhoods: ['Tourist: Laureles', 'Residential: El Poblado', 'Hip: Envigado'],
+      neighborhoods: ['Tourist: El Poblado', 'Residential: Laureles'],
       mobility: 'Metro plus cable cars are great for coverage, and rideshare is easy.',
       climateNote: 'Warm, mild, and wet enough that an umbrella stays relevant.',
       workstyle: 'Good coworking density and abundant furnished rentals.',
@@ -831,14 +848,14 @@ const cityProfilesByName: Record<string, CityProfile> = {
     id: 'cali',
     name: 'Cali',
     country: 'Colombia',
-    coordinates: [-76.532, 3.4516],
+    coordinates: [-76.52222, 3.42056],
     snapshot: {
-      populationMetro: '2.8M',
+      populationMetro: '3.4M',
       altitudeM: 1018,
       landscape: 'Valley with western cordillera backdrop',
       purchasingPowerRank: 16,
-      internet: { downloadMbps: 112, uploadMbps: 44, latencyMs: 24 },
-      ...climate.tropicalSavanna
+      internet: { downloadMbps: 207, uploadMbps: 44, latencyMs: 24 },
+      ...climate.caliSavanna
     },
     details: {
       tagline: 'A salsa-first city with warmth, speed, and a less polished remote-work scene.',
@@ -848,7 +865,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       watchouts: ['Fewer polished coworking options', 'Heat is constant', 'Neighborhood choice matters a lot for comfort'],
       neighborhoods: ['Tourist: Granada', 'Residential: Ciudad Jardín', 'Hip: San Antonio'],
       mobility: 'Rideshare is simplest; the BRT helps selectively.',
-      climateNote: 'Hot and fairly steady, with wetter months mid-year and in autumn.',
+      climateNote: 'Hot and fairly steady, with the wettest months in April–May and October–November and the driest in July–August.',
       workstyle: 'Better for apartment-first routines than all-day café hopping.',
       pace: 'Expressive, musical, and fast-moving.',
       airport: {
@@ -865,13 +882,13 @@ const cityProfilesByName: Record<string, CityProfile> = {
     id: 'rio-de-janeiro',
     name: 'Rio de Janeiro',
     country: 'Brazil',
-    coordinates: [-43.1729, -22.9068],
+    coordinates: [-43.2056, -22.9111],
     snapshot: {
       populationMetro: '13.7M',
       altitudeM: 2,
       landscape: 'Coastal mountains and beaches',
       purchasingPowerRank: 9,
-      internet: { downloadMbps: 196, uploadMbps: 98, latencyMs: 15 },
+      internet: { downloadMbps: 153, uploadMbps: 98, latencyMs: 15 },
       ...climate.rioTropical
     },
     details: {
@@ -902,8 +919,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
       altitudeM: 18,
       landscape: 'Caribbean lowlands near the Magdalena River',
       purchasingPowerRank: 18,
-      internet: { downloadMbps: 95, uploadMbps: 35, latencyMs: 27 },
-      ...climate.tropicalSavanna
+      internet: { downloadMbps: 214, uploadMbps: 35, latencyMs: 27 },
+      ...climate.barranquillaSavanna
     },
     details: {
       tagline: 'A practical Caribbean work base if you want heat, commerce, and lower prices.',
@@ -911,7 +928,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       foodAndDrink: cityFoodDrinkMetadata['barranquilla'],
       bestFor: ['Caribbean access without Cartagena prices', 'Spanish immersion', 'Short practical stays'],
       watchouts: ['Heat and humidity are heavy', 'Less walkable charm than coastal competitors', 'Premium remote-work infrastructure is limited'],
-      neighborhoods: ['Tourist: Alto Prado', 'Residential: Villa Country', 'Hip: Riomar'],
+      neighborhoods: ['Tourist: El Prado', 'Residential: Villa Country'],
       mobility: 'Taxi and rideshare dominate; car-based movement is common.',
       climateNote: 'Very hot year-round with a wetter late summer and autumn.',
       workstyle: 'Better from apartments or hotels than from café circuits.',
@@ -932,11 +949,11 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Brazil',
     coordinates: [-46.6333, -23.5505],
     snapshot: {
-      populationMetro: '22.4M',
+      populationMetro: '21.5M',
       altitudeM: 760,
       landscape: 'Plateau metropolis',
       purchasingPowerRank: 3,
-      internet: { downloadMbps: 224, uploadMbps: 116, latencyMs: 11 },
+      internet: { downloadMbps: 184, uploadMbps: 116, latencyMs: 11 },
       ...climate.saoPauloPlateau
     },
     details: {
@@ -963,7 +980,6 @@ const cityProfilesByName: Record<string, CityProfile> = {
         { name: 'Locale Caffè', note: 'All-day Italian', link: 'https://www.theworlds50best.com/discovery/Establishments/Brazil/S%C3%A3o-Paulo/locale-caffe.html' },
         { name: 'Picco', note: 'Casual cocktail and pizza joint', link: 'https://www.theworlds50best.com/discovery/Establishments/Brazil/S%C3%A3o-Paulo/Picco.html' },
         { name: 'Santana Bar', note: 'Classic cocktail specialist', link: 'https://www.theworlds50best.com/discovery/Establishments/Brazil/S%C3%A3o-Paulo/Santana-Bar.html' },
-        { name: 'Sub Astor', note: 'Hidden cocktail basement', link: 'https://www.theworlds50best.com/discovery/Establishments/Brazil/S%C3%A3o-Paulo/Sub-Astor.html' },
         { name: 'SubAstor', note: 'Flamboyant subterranean speakeasy', link: 'https://www.theworlds50best.com/discovery/Establishments/Brazil/S%C3%A3o-Paulo/SubAstor.html' },
         { name: 'Tan Tan', note: 'Japanese-inspired basement bar', link: 'https://www.theworlds50best.com/discovery/Establishments/Brazil/S%C3%A3o-Paulo/Tan-Tan.html' },
         { name: 'The Liquor Store', note: 'Minimal mod hideaway', link: 'https://www.theworlds50best.com/discovery/Establishments/Brazil/S%C3%A3o-Paulo/The-Liquor-Store.html' }
@@ -1010,7 +1026,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Brazil',
     coordinates: [-49.2733, -25.4284],
     snapshot: {
-      populationMetro: '3.8M',
+      populationMetro: '3.56M',
       altitudeM: 934,
       landscape: 'High plateau with abundant parks',
       purchasingPowerRank: 6,
@@ -1042,9 +1058,9 @@ const cityProfilesByName: Record<string, CityProfile> = {
     id: 'caracas',
     name: 'Caracas',
     country: 'Venezuela',
-    coordinates: [-66.9036, 10.4806],
+    coordinates: [-66.91444, 10.50611],
     snapshot: {
-      populationMetro: '3.0M',
+      populationMetro: '5.3M',
       altitudeM: 900,
       landscape: 'Mountain valley near the Caribbean coast',
       purchasingPowerRank: 20,
@@ -1081,7 +1097,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     id: 'quito',
     name: 'Quito',
     country: 'Ecuador',
-    coordinates: [-78.4678, -0.1807],
+    coordinates: [-78.51250, -0.22000],
     snapshot: {
       populationMetro: '2.8M',
       altitudeM: 2850,
@@ -1103,8 +1119,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
       pace: 'Measured and more compact than most capitals on this list.',
       airport: {
         description: 'UIO with decent regional access.',
-        rideshareFromAirport: false,
-        rideshareNote: 'Rideshare apps cannot pick up at UIO — book an official airport transfer or use the taxi desk in arrivals.',
+        rideshareFromAirport: true,
+        rideshareNote: 'Rideshare apps are legal at UIO — pickups happen from the designated area at ground level. Some drivers may ask you to walk to a different pickup spot to avoid disputes with the taxi queue.',
       },
       timeToNature: 'Volcanic viewpoints and cloud forest escapes are close.',
       restaurants: [
@@ -1124,7 +1140,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
         { name: 'Z-Food', note: 'Sustainable seafood shop', link: 'https://www.theworlds50best.com/discovery/Establishments/Ecuador/Quito/Z-Food.html' }
       ],
       cafes: [
-        { name: 'Strato' },
+        { name: 'Stratto' },
         { name: 'Fankor' }
       ],
       bars: [
@@ -1170,10 +1186,10 @@ const cityProfilesByName: Record<string, CityProfile> = {
     id: 'asuncion',
     name: 'Asunción',
     country: 'Paraguay',
-    coordinates: [-57.5759, -25.2637],
+    coordinates: [-57.6344, -25.28],
     snapshot: {
       populationMetro: '2.4M',
-      altitudeM: 43,
+      altitudeM: 120,
       landscape: 'River plain and low rolling terrain',
       purchasingPowerRank: 15,
       internet: { downloadMbps: 102, uploadMbps: 37, latencyMs: 28 },
@@ -1230,7 +1246,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       workstyle: 'Best for shorter focused stays or travelers with flexible meeting loads.',
       pace: 'Energetic, vertical, and unusual.',
       airport: {
-        description: 'LPB and nearby El Alto connections provide domestic reach.',
+        description: 'LPB (El Alto International Airport, in El Alto ~13 km from central La Paz) with domestic reach.',
         rideshareFromAirport: true,
       },
       timeToNature: 'Mountain access is immediate and dramatic.',
@@ -1251,8 +1267,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Bolivia',
     coordinates: [-63.1812, -17.7833],
     snapshot: {
-      populationMetro: '2.5M',
-      altitudeM: 416,
+      populationMetro: '1.9M',
+      altitudeM: 400,
       landscape: 'Tropical lowlands',
       purchasingPowerRank: 17,
       internet: { downloadMbps: 88, uploadMbps: 33, latencyMs: 29 },
@@ -1282,8 +1298,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Bolivia',
     coordinates: [-66.1568, -17.3895],
     snapshot: {
-      populationMetro: '1.6M',
-      altitudeM: 2558,
+      populationMetro: '1.1M',
+      altitudeM: 2570,
       landscape: 'Fertile Andean valley',
       purchasingPowerRank: 13,
       internet: { downloadMbps: 86, uploadMbps: 31, latencyMs: 30 },
@@ -1367,6 +1383,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       airport: {
         description: 'CUE with regional connections to Quito and Guayaquil.',
         rideshareFromAirport: true,
+        rideshareNote: 'Uber began operating in Cuenca in Nov 2025 but is still missing from Uber’s Ecuador directory, and local enforcement against unpermitted app drivers continued into Jul 2026. inDrive also available.',
       },
       timeToNature: 'Mountain trails and nature reserves are easy day outings.',
       restaurants: [
@@ -1412,22 +1429,22 @@ const cityProfilesByName: Record<string, CityProfile> = {
     id: 'puebla',
     name: 'Puebla',
     country: 'Mexico',
-    coordinates: [-98.2063, 19.0414],
+    coordinates: [-98.183, 19.033],
     snapshot: {
-      populationMetro: '3.2M',
+      populationMetro: '3.3M',
       altitudeM: 2135,
       landscape: 'Highland valley near Popocatépetl',
       purchasingPowerRank: 23,
       internet: { downloadMbps: 135, uploadMbps: 52, latencyMs: 19 },
-      ...climate.mexicanHighland
+      ...climate.pueblaHighland
     },
     details: {
       tagline: 'A grand colonial city with outstanding food, lower costs, and easy Mexico City proximity.',
-      overview: "Puebla is often treated as a day trip from Mexico City, but it is a compelling standalone base with a UNESCO historic center, one of Mexico's finest food traditions, and a lower cost of living than the capital. The Analco, Centro Histórico, and Cholula neighborhoods give remote workers pleasant walkable options.",
+      overview: "Puebla is often treated as a day trip from Mexico City, but it is a compelling standalone base with a UNESCO historic center, one of Mexico's finest food traditions, and a lower cost of living than the capital. The Analco and Centro Histórico neighborhoods give remote workers pleasant walkable options.",
       foodAndDrink: cityFoodDrinkMetadata['puebla'],
       bestFor: ['Mexican food culture', 'Colonial city atmosphere', 'Lower cost than CDMX'],
       watchouts: ['Nomad infrastructure is thinner than Mexico City', 'Smog from Popocatépetl activity can occur', 'Rainy season afternoons are heavy'],
-      neighborhoods: ['Tourist: Centro Histórico', 'Residential: Analco', 'Hip: Cholula'],
+      neighborhoods: ['Tourist: Centro Histórico', 'Residential: Analco'],
       mobility: 'Rideshare works well across the city; Cholula is walkable on its own.',
       climateNote: 'Dry and bright October to May, then afternoon rains through the summer.',
       workstyle: 'Strong home-office and café culture, especially near the university zones.',
@@ -1435,6 +1452,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       airport: {
         description: 'PBC is small; most travelers use MEX or the Puebla-CDMX express highway.',
         rideshareFromAirport: true,
+        rideshareNote: 'Pickup is in the parking area outside the terminal, not curbside.',
       },
       timeToNature: 'Popocatépetl views are immediate and Malinche national park is close.'
     }
@@ -1476,7 +1494,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Colombia',
     coordinates: [-75.5136, 10.3997],
     snapshot: {
-      populationMetro: '1.3M',
+      populationMetro: '1.0M',
       altitudeM: 2,
       landscape: 'Caribbean coast and historic walled city',
       purchasingPowerRank: 25,
@@ -1504,7 +1522,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
         { name: 'El Barón', note: 'Rustic sustainability champion', link: 'https://www.theworlds50best.com/discovery/Establishments/Colombia/Cartagena/El-Bar%C3%B3n.html' }
       ],
       restaurants: [
-        { name: 'Celele', note: 'Carribean-Columbian groundbreaker', link: 'https://www.theworlds50best.com/discovery/Establishments/Colombia/Cartagena/Celele.html' }
+        { name: 'Celele', note: 'Caribbean-Colombian groundbreaker', link: 'https://www.theworlds50best.com/discovery/Establishments/Colombia/Cartagena/Celele.html' }
       ],
     }
   },
@@ -1514,7 +1532,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Peru',
     coordinates: [-71.9675, -13.5266],
     snapshot: {
-      populationMetro: '0.5M',
+      populationMetro: '0.43M',
       altitudeM: 3399,
       landscape: 'High Andean valley, gateway to Machu Picchu',
       purchasingPowerRank: 26,
@@ -1556,7 +1574,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       ...climate.trujilloCoastal
     },
     details: {
-      tagline: "Peru's second city, dry and affordable with great surf and pre-Inca ruins at the door.",
+      tagline: "Peru's third-largest city, dry and affordable with great surf and pre-Inca ruins at the door.",
       overview: 'Trujillo is an underrated coastal base with a handsome colonial center, adjacent surf at Huanchaco, and the extraordinary Chan Chan citadel nearby. Lower costs and less complexity than Lima make it viable for longer stays, though the nomad infrastructure is thinner.',
       foodAndDrink: cityFoodDrinkMetadata['trujillo'],
       bestFor: ['Surfers and outdoor-first lifestyles', 'Low-cost coastal living', 'Archaeology and history'],
@@ -1567,7 +1585,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       workstyle: 'Apartment-first with selective café use; the scene is limited but functional.',
       pace: 'Relaxed, local, and less cosmopolitan than Lima.',
       airport: {
-        description: 'TRU with domestic connections to Lima and occasionally Cusco.',
+        description: 'TRU with domestic connections to Lima, plus a direct international route to Santiago (JetSMART, Mon/Fri/Sat). No direct Cusco flight — 1 stop via Lima (~2h50).',
         rideshareFromAirport: true,
       },
       timeToNature: 'Chan Chan ruins, Huanchaco beach, and nearby wetlands are immediate options.'
@@ -1632,7 +1650,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
         description: 'PEI with growing domestic and some international connections.',
         rideshareFromAirport: true,
       },
-      timeToNature: 'Cocora Valley and coffee farm tours are within 30 to 90 minutes.'
+      timeToNature: 'Coffee farm tours are within 30 minutes, and Cocora Valley is about 1.5 hours by car (1.5–2 hours by bus and Willys jeep via Salento).'
     }
   },
   'San José': {
@@ -1656,14 +1674,15 @@ const cityProfilesByName: Record<string, CityProfile> = {
       watchouts: ['The city center is not particularly scenic', 'Traffic management is important', 'Higher cost than most of Central America'],
       neighborhoods: ['Tourist: Escazú', 'Residential: Santa Ana', 'Hip: Barrio Escalante'],
       mobility: 'Rideshare is most practical; traffic patterns reward planning.',
-      climateNote: 'Dry and pleasant December through April; heavy rains from May with a short dry break in July.',
+      climateNote: 'Dry and pleasant December through March; April is a transition month (~80 mm of rain). Heavy rains from May with a short dry break in July.',
       workstyle: 'Good coworking and café options especially in the west side suburbs.',
       pace: 'Calm, organized, and less intense than South American capitals.',
       airport: {
         description: 'SJO is the major regional hub with strong US and European connections.',
         rideshareFromAirport: true,
+        rideshareNote: 'Uber serves SJO, but drivers cannot pick up at the arrivals curb — expect a ~5-minute walk with bags to meet the driver. Ridesharing is in a legal grey area; official orange airport taxis have been bookable inside the Uber app since June 2026.',
       },
-      timeToNature: 'Cloud forests, volcanoes, and both coasts are within two hours.'
+      timeToNature: 'Cloud forests and volcanoes are within two hours; the Caribbean coast (Limón) is 2h27m–~3 h and Puerto Viejo/Cahuita are 4–4.5 h away.'
     }
   },
   'Córdoba': {
@@ -1672,7 +1691,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Argentina',
     coordinates: [-64.1888, -31.4201],
     snapshot: {
-      populationMetro: '1.9M',
+      populationMetro: '2.16M',
       altitudeM: 423,
       landscape: 'Pampa hills and river plains',
       purchasingPowerRank: 31,
@@ -1696,8 +1715,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       },
       timeToNature: 'Sierras de Córdoba hills are quick day-trip escapes with hiking and rivers.',
       restaurants: [
-        { name: 'El Papagayo', note: 'Distinctive elegant elevated', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Cord%C3%B3ba/El-Papagayo.html' },
-        { name: 'Noor', note: 'Andalusian-Moorish exploration', link: 'https://www.theworlds50best.com/discovery/Establishments/Spain/Cordoba/Noor.html' }
+        { name: 'El Papagayo', note: 'Distinctive elegant elevated', link: 'https://www.theworlds50best.com/discovery/Establishments/Argentina/Cord%C3%B3ba/El-Papagayo.html' }
       ],
     }
   },
@@ -1707,7 +1725,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Brazil',
     coordinates: [-60.0212, -3.1019],
     snapshot: {
-      populationMetro: '2.3M',
+      populationMetro: '2.8M',
       altitudeM: 92,
       landscape: 'Amazon basin at the confluence of the Negro and Solimões rivers',
       purchasingPowerRank: 32,
@@ -1738,7 +1756,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Brazil',
     coordinates: [-48.4902, -1.4558],
     snapshot: {
-      populationMetro: '2.5M',
+      populationMetro: '2.25M',
       altitudeM: 10,
       landscape: 'Amazon river estuary city',
       purchasingPowerRank: 37,
@@ -1769,11 +1787,11 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Brazil',
     coordinates: [-43.9378, -19.9208],
     snapshot: {
-      populationMetro: '6.0M',
+      populationMetro: '6.35M',
       altitudeM: 858,
       landscape: 'Highland plateau ringed by hills',
       purchasingPowerRank: 33,
-      internet: { downloadMbps: 210, uploadMbps: 102, latencyMs: 13 },
+      internet: { downloadMbps: 182, uploadMbps: 102, latencyMs: 13 },
       ...climate.beloHorizonteClimate
     },
     details: {
@@ -1818,7 +1836,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       overview: "Florianópolis sits on an island connected to the mainland by bridge, with over 40 beaches and a reputation as Brazil's most livable mid-size city. Trindade and João Paulo cater to the tech and startup crowd, while Lagoa da Conceição offers a laid-back surf lifestyle node. It combines genuine urban services with beach access that no other city on this list can match.",
       foodAndDrink: cityFoodDrinkMetadata['florianopolis'],
       bestFor: ['Beach-plus-work lifestyle', 'Tech and startup community', 'Outdoor-first living'],
-      watchouts: ['Peak summer (Jan-Feb) brings intense crowds and price spikes', 'Getting around the island can be slow', 'Winters are mild but rainy and grey'],
+      watchouts: ['Peak summer (Jan-Feb) brings intense crowds and price spikes', 'Getting around the island can be slow', 'Winters are mild and the driest season, but grey and quiet'],
       neighborhoods: ['Tourist: Trindade', 'Residential: João Paulo', 'Hip: Lagoa da Conceição'],
       mobility: 'Car or rideshare is effectively essential to move between beaches and districts.',
       climateNote: 'Warm summers and mild winters; rain is spread throughout the year.',
@@ -1893,7 +1911,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
         description: 'FOR with domestic coverage and some international routes.',
         rideshareFromAirport: true,
       },
-      timeToNature: 'Jericoacoara and the Lençóis Maranhenses are within a day of travel.'
+      timeToNature: 'Jericoacoara (~300 km, ~4 h) is a day trip; the Lençóis Maranhenses (Barreirinhas, 616–700 km, 8.5–11 h one-way) are not — the normal gateway is São Luís.'
     }
   },
   'João Pessoa': {
@@ -1902,7 +1920,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Brazil',
     coordinates: [-34.877, -7.115],
     snapshot: {
-      populationMetro: '1.3M',
+      populationMetro: '1.39M',
       altitudeM: 40,
       landscape: 'Low-rise Atlantic coast with reefs and palms',
       purchasingPowerRank: 39,
@@ -1915,7 +1933,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       foodAndDrink: cityFoodDrinkMetadata['joao-pessoa'],
       bestFor: ['Quiet beach routine', 'Affordable Brazil', 'Walkable waterfront living'],
       watchouts: ['Rainy season is long', 'Coworking and nightlife are limited', 'International connectivity usually requires a domestic connection'],
-      neighborhoods: ['Tourist: Altiplano', 'Residential: Manaíra', 'Hip: Tambaú'],
+      neighborhoods: ['Tourist: Cabo Branco', 'Residential: Manaíra', 'Hip: Tambaú'],
       mobility: 'The waterfront neighborhoods are walkable; rideshare is easy for cross-city trips.',
       climateNote: 'Warm all year, with wetter months from April through August.',
       workstyle: 'Good apartment internet and enough cafés for light work; better for a calm home-office rhythm.',
@@ -1946,7 +1964,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       foodAndDrink: cityFoodDrinkMetadata['recife'],
       bestFor: ['Budget coastal living', 'Frevo and Carnaval culture', 'Reef swimming without an island trip'],
       watchouts: ['Heavy rains from March to July', 'Security awareness needed outside main zones', 'Humidity is persistent year-round'],
-      neighborhoods: ['Tourist: Boa Viagem', 'Residential: Recife Antigo', 'Hip: Boa Vista'],
+      neighborhoods: ['Tourist: Recife Antigo', 'Residential: Boa Viagem', 'Hip: Boa Vista'],
       mobility: 'Metro is useful north–south; rideshare covers the rest.',
       climateNote: 'Warm year-round with a very pronounced wet season from March through July.',
       workstyle: 'Strong broadband in Boa Viagem; coworking is growing but thinner than southern cities.',
@@ -1965,7 +1983,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     coordinates: [-89.6228, 20.9674],
     snapshot: {
       populationMetro: '1.3M',
-      altitudeM: 8,
+      altitudeM: 10,
       landscape: 'Flat Yucatán Peninsula lowlands',
       purchasingPowerRank: 37,
       internet: { downloadMbps: 120, uploadMbps: 48, latencyMs: 20 },
@@ -1973,7 +1991,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     },
     details: {
       tagline: 'The safest city in Mexico, with a grand colonial core and easy Yucatán access.',
-      overview: "Mérida is frequently cited as one of Mexico's safest and most livable cities, with a magnificent colonial center, strong culinary identity, and proximity to cenotes, ruins, and the Caribbean coast. The heat from April to June is extreme, but the rest of the year is manageable and the lifestyle rewards are high.",
+      overview: "Mérida is frequently cited as one of Mexico's safest and most livable cities, with a magnificent colonial center, strong culinary identity, and proximity to cenotes, ruins, and the Gulf coast. The heat from April to June is extreme, but the rest of the year is manageable and the lifestyle rewards are high.",
       foodAndDrink: cityFoodDrinkMetadata['merida'],
       bestFor: ['Safety-first travelers', 'Colonial city atmosphere', 'Yucatán exploration base'],
       watchouts: ['Heat from April to June is brutal', 'Less developed nomad infrastructure than CDMX or GDL', 'Flat terrain and car dependence outside the centro'],
@@ -1984,7 +2002,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
       pace: 'Gracious, slow-burning, and deeply rooted in Yucatecan identity.',
       airport: {
         description: 'MID with good domestic links and some US connections.',
-        rideshareFromAirport: true,
+        rideshareFromAirport: false,
+        rideshareNote: 'Rideshare apps are not permitted to pick up inside MID; walk about 1 km to Av. Aviación (5–7 min, with luggage) to meet a driver. Only authorized taxis pick up at the curb.',
       },
       timeToNature: 'Cenotes and Chichén Itzá are within an hour or two; the Gulf coast is close.',
       restaurants: [
@@ -2001,8 +2020,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Mexico',
     coordinates: [-101.6832, 21.1167],
     snapshot: {
-      populationMetro: '1.7M',
-      altitudeM: 1883,
+      populationMetro: '2.1M',
+      altitudeM: 1815,
       landscape: 'Highland basin in the Bajío region',
       purchasingPowerRank: 38,
       internet: { downloadMbps: 125, uploadMbps: 48, latencyMs: 19 },
@@ -2021,7 +2040,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
       pace: 'Industrial, practical, and quieter than the big three Mexican cities.',
       airport: {
         description: 'BJX (Del Bajío) serving León and Guanajuato with strong US and domestic links.',
-        rideshareFromAirport: true,
+        rideshareFromAirport: false,
+        rideshareNote: 'No rideshare pickup is authorized inside BJX; drivers cancel or ask you to walk out onto the Silao–León highway shoulder. Drop-off only — leave via authorized taxi, UNEBUS bus, rental car, or a pre-booked transfer.',
       },
       timeToNature: 'Guanajuato city and Sierra de Lobos park are both under an hour away.'
     }
@@ -2047,7 +2067,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       watchouts: ['Security requires consistent awareness and planning', 'Infrastructure is less reliable than Costa Rica or Panama', 'Nomad amenities are limited'],
       neighborhoods: ['Tourist: Centro Histórico', 'Residential: Lomas del Guijarro', 'Hip: Colonia Palmira'],
       mobility: 'Uber is available and is the simplest default for most visitor trips; use hotel-arranged taxis or trusted drivers when ride availability is thin.',
-      climateNote: 'Mild and pleasant October through May; rainy season brings heavy afternoon downpours.',
+      climateNote: 'Mild and pleasant November through April; May and October are rainy months with heavy afternoon downpours.',
       workstyle: 'Best from apartments with reliable home internet; coworking is sparse.',
       pace: 'Local, unhurried, and distinctly Central American.',
       airport: {
@@ -2083,10 +2103,10 @@ const cityProfilesByName: Record<string, CityProfile> = {
       workstyle: 'Solid coworking options in Zona 10; good café density in the modern zones.',
       pace: 'Busy, commercial, and fast-moving in the modern quarter.',
       airport: {
-        description: 'GUA is the main Central American hub with strong US and regional connections.',
+        description: 'GUA is Guatemala’s main airport — the fourth-busiest in Central America — with strong US and regional connections.',
         rideshareFromAirport: true,
       },
-      timeToNature: 'Antigua, Lake Atitlán, and volcanoes are all within two hours.'
+      timeToNature: 'Antigua (~45 min–1 h) and the volcanoes (~1–1.5 h) are within two hours; Lake Atitlán (Panajachel) is 2.5–3 h by car in the dry season (3.5–4 h when raining).'
     }
   },
   Managua: {
@@ -2095,8 +2115,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Nicaragua',
     coordinates: [-86.2906, 12.1364],
     snapshot: {
-      populationMetro: '1.5M',
-      altitudeM: 50,
+      populationMetro: '1.4M',
+      altitudeM: 83,
       landscape: 'Lakeside lowland capital',
       purchasingPowerRank: 41,
       internet: { downloadMbps: 65, uploadMbps: 24, latencyMs: 38 },
@@ -2114,10 +2134,11 @@ const cityProfilesByName: Record<string, CityProfile> = {
       workstyle: 'Apartment-first; internet is usable but not elite.',
       pace: 'Local, low-key, and uncrowded by tourists.',
       airport: {
-        description: 'MGA with regional Central American connections.',
-        rideshareFromAirport: true,
+        description: 'MGA with regional Central American connections plus direct US flights (Miami, Houston, Fort Lauderdale) and Mexico City.',
+        rideshareFromAirport: false,
+        rideshareNote: 'Uber does not operate in Nicaragua. Local ride-hailing apps inDrive, Ray and Aventón serve MGA.',
       },
-      timeToNature: 'Granada, Ometepe Island, and Pacific surf are all under two hours.'
+      timeToNature: 'Granada (~1 h) and Pacific surf are under two hours; Ometepe is ~3–3.5 h (bus to Rivas ~2.5 h + ferry ~1 h).'
     }
   },
   'San Pedro Sula': {
@@ -2127,7 +2148,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     coordinates: [-88.0251, 15.504],
     snapshot: {
       populationMetro: '1.4M',
-      altitudeM: 60,
+      altitudeM: 83,
       landscape: 'Lowland valley near the Caribbean coast',
       purchasingPowerRank: 42,
       internet: { downloadMbps: 78, uploadMbps: 30, latencyMs: 33 },
@@ -2141,14 +2162,14 @@ const cityProfilesByName: Record<string, CityProfile> = {
       watchouts: ['Security requires careful planning and zone awareness', 'Heat and humidity are constant', 'Very limited digital nomad infrastructure'],
       neighborhoods: ['Tourist: Zona Viva', 'Residential: Jardines del Valle', 'Hip: Los Andes'],
       mobility: 'Taxis and rideshare are the only practical options for safe movement.',
-      climateNote: 'Warm and humid year-round with a wetter season from May through November.',
+      climateNote: 'Warm and humid year-round with a wetter season from June through December.',
       workstyle: 'Best from hotels or apartments with reliable internet; coworking is minimal.',
       pace: 'Commercial, fast-moving, and purely functional in feel.',
       airport: {
         description: 'SAP is the busiest airport in Honduras with US and regional connections.',
         rideshareFromAirport: true,
       },
-      timeToNature: 'Copán ruins and Bay Islands are within two to three hours in either direction.'
+      timeToNature: 'Copán Ruinas is ~3 h by road; the Bay Islands are ~4.5–5 h by land (3 h to La Ceiba + ~75-min ferry) — only the ~30–45-min SAP–Roatán flight fits a 2–3 hour claim.'
     }
   },
   Valparaíso: {
@@ -2158,7 +2179,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     coordinates: [-71.6273, -33.0472],
     snapshot: {
       populationMetro: '1.0M',
-      altitudeM: 41,
+      altitudeM: 10,
       landscape: 'Pacific port city of stacked hillside neighborhoods',
       purchasingPowerRank: 43,
       internet: { downloadMbps: 195, uploadMbps: 105, latencyMs: 13 },
@@ -2178,7 +2199,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       airport: {
         description: 'No commercial airport; SCL (Santiago) is 90 minutes away.',
         rideshareFromAirport: false,
-        rideshareNote: 'The nearest commercial airport is SCL in Santiago (90 min away) — rideshare is not legal from that terminal; use official taxis.',
+        rideshareNote: 'The nearest commercial airport is SCL in Santiago (~90 min away) — rideshare is available there from designated pickup points (Cabify official vans since May 2025; Uber/Cabify/DiDi at designated zones), not the Arrivals kerb.',
       },
       timeToNature: 'Pacific beaches and coastal trails are immediate; wine country is under an hour east.',
       restaurants: [
@@ -2224,7 +2245,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Argentina',
     coordinates: [-68.8458, -32.8895],
     snapshot: {
-      populationMetro: '1.2M',
+      populationMetro: '1.03M',
       altitudeM: 827,
       landscape: 'Andean foothills at the base of Aconcagua',
       purchasingPowerRank: 45,
@@ -2246,7 +2267,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
         description: 'MDZ with domestic links and some direct international routes.',
         rideshareFromAirport: true,
       },
-      timeToNature: 'Aconcagua base camps, ski resorts, and white-water rafting are all within 90 minutes.'
+      timeToNature: 'White-water rafting at Potrerillos is ~1 hour away; the Aconcagua/Horcones trailhead is ~175 km, 2.5–3 hours by car, and the nearest ski resort (Penitentes) is ~3–3.25 hours.',
     }
   },
   "Porto Alegre": {
@@ -2259,7 +2280,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       altitudeM: 10,
       landscape: 'Lakeside subtropical city at the tip of Guaíba lake',
       purchasingPowerRank: 46,
-      internet: { downloadMbps: 215, uploadMbps: 105, latencyMs: 13 },
+      internet: { downloadMbps: 183, uploadMbps: 105, latencyMs: 13 },
       ...climate.portoAlegreClimate
     },
     details: {
@@ -2274,7 +2295,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       workstyle: 'Strong broadband, growing coworking scene, and productive café culture in upscale neighborhoods.',
       pace: 'Cosmopolitan, cultured, and more reserved than tropical Brazil.',
       airport: {
-        description: 'POA with wide domestic coverage and some direct international routes to Buenos Aires, Santiago, and Miami.',
+        description: 'POA with wide domestic coverage and direct international routes to Buenos Aires and Santiago.',
         rideshareFromAirport: true,
       },
       timeToNature: 'Serra Gaúcha wine country, Gramado, and the Pampas are all within 2 hours.'
@@ -2286,7 +2307,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Panama',
     coordinates: [-79.5197, 8.9936],
     snapshot: {
-      populationMetro: '1.9M',
+      populationMetro: '2.1M',
       altitudeM: 5,
       landscape: 'Tropical skyscraper city between two oceans at the Canal',
       purchasingPowerRank: 47,
@@ -2301,14 +2322,14 @@ const cityProfilesByName: Record<string, CityProfile> = {
       watchouts: ['Wet season rain is heavy from May through November', 'Heat and humidity are relentless year-round', 'Cost of living is higher than most of LatAm'],
       neighborhoods: ['Tourist: Casco Viejo', 'Residential: Miraflores', 'Hip: Punta Pacífica'],
       mobility: 'Metro, buses, and rideshare all operate; traffic can be severe at rush hour.',
-      climateNote: 'Tropical with a dry season from December to April and a heavy wet season the rest of the year. Temperatures are consistently around 32°C.',
+      climateNote: 'Tropical with a dry season from January to April and a heavy wet season the rest of the year; December is transitional and still wet (~125 mm). Temperatures average around 27°C year-round (32°C is the average daily high).',
       workstyle: 'Excellent broadband, many coworking spaces, and a business-oriented café culture.',
       pace: 'Fast-paced, international, and commercially focused.',
       airport: {
         description: 'PTY (Tocumen) is the major hub of Central America with extensive direct connections across the Americas.',
         rideshareFromAirport: true,
       },
-      timeToNature: 'San Blas Islands, Bocas del Toro, and the Cloud Forest at El Valle are all accessible as day or weekend trips.'
+      timeToNature: 'San Blas Islands and the Cloud Forest at El Valle are accessible as day or weekend trips; Bocas del Toro is only realistic by air for a short trip (~1 h flight from Albrook, $140–200+ one-way — overland is 10–11 h by bus + water taxi).'
     }
   },
   Sucre: {
@@ -2318,7 +2339,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     coordinates: [-65.2627, -19.0196],
     snapshot: {
       populationMetro: '0.4M',
-      altitudeM: 2750,
+      altitudeM: 2790,
       landscape: 'Whitewashed colonial capital in a highland valley',
       purchasingPowerRank: 48,
       internet: { downloadMbps: 55, uploadMbps: 28, latencyMs: 28 },
@@ -2339,7 +2360,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
         description: 'SRE with connections to La Paz, Cochabamba, and Santa Cruz.',
         rideshareFromAirport: true,
       },
-      timeToNature: 'Dinosaur footprints at Cal Orcko, the Uyuni salt flats 6 hours south, and Potosí a short drive away.'
+      timeToNature: 'Dinosaur footprints at Cal Orcko, the Uyuni salt flats 7–8 hours south, and Potosí a 3–3.5 hour drive away.'
     }
   },
   "Ibagué": {
@@ -2348,7 +2369,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Colombia',
     coordinates: [-75.2321, 4.4389],
     snapshot: {
-      populationMetro: '0.7M',
+      populationMetro: '0.5M',
       altitudeM: 1285,
       landscape: 'Andean valley city at the foot of the Central Cordillera',
       purchasingPowerRank: 49,
@@ -2363,11 +2384,11 @@ const cityProfilesByName: Record<string, CityProfile> = {
       watchouts: ['Limited coworking infrastructure compared to Medellín or Bogotá', 'Fewer international flight options', 'Bimodal heavy rain seasons in April-May and October-November'],
       neighborhoods: ['Tourist: Ambala', 'Residential: El Jordán', 'Hip: Picaleña'],
       mobility: 'Buses and rideshare cover the city; walking is practical in central areas.',
-      climateNote: 'Warm subtropical highland climate around 27°C with bimodal rainfall. April-May and October-November are the wettest periods.',
+      climateNote: 'Warm subtropical highland climate around 21°C with bimodal rainfall. April-May and October-November are the wettest periods.',
       workstyle: 'Good fibre broadband in built-up areas; café culture is developing but less dense than Medellín.',
       pace: 'Easy-going, warm, and community-oriented.',
       airport: {
-        description: 'IBE (Perales) with connections to Bogotá; plans for a new airport are ongoing.',
+        description: 'IBE (Perales) with connections to Bogotá and Medellín (Clic Air, seasonal). The new Perales terminal opened in 2018; current work is upgrades and international projection at Perales, not a new airport.',
         rideshareFromAirport: true,
       },
       timeToNature: 'Nevado del Tolima, the coffee region, and the Magdalena river valley are all close by.'
@@ -2380,7 +2401,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     coordinates: [-74.1994, 11.2408],
     snapshot: {
       populationMetro: '0.6M',
-      altitudeM: 4,
+      altitudeM: 15,
       landscape: 'Caribbean beach city beneath the Sierra Nevada',
       purchasingPowerRank: 50,
       internet: { downloadMbps: 145, uploadMbps: 70, latencyMs: 20 },
@@ -2398,13 +2419,10 @@ const cityProfilesByName: Record<string, CityProfile> = {
       workstyle: 'Adequate broadband in main residential zones; coworking is limited but growing with the nomad scene.',
       pace: 'Relaxed Caribbean pace — unhurried, warm, and beach-oriented.',
       airport: {
-        description: 'SMR (Simón Bolívar) with flights to Bogotá, Medellín, and some Caribbean destinations.',
+        description: 'SMR (Simón Bolívar) with flights to Bogotá, Medellín, Cali, Pereira, and Bucaramanga, plus Copa to Panama City–Tocumen — its only international route.',
         rideshareFromAirport: true,
       },
       timeToNature: 'Tayrona National Park is 45 minutes away; Ciudad Perdida trek departs from here; Minca cloud forest in the hills above.',
-      restaurants: [
-        { name: 'Proyecto Nativa', note: 'Taste of adventure', link: 'https://www.theworlds50best.com/discovery/Establishments/Bolivia/Sucre/Proyecto-Nativa.html' }
-      ],
     }
   },
   Chiclayo: {
@@ -2422,20 +2440,20 @@ const cityProfilesByName: Record<string, CityProfile> = {
     },
     details: {
       tagline: 'Peru\'s second-largest metro on the north coast — warm, affordable, and archaeologically rich.',
-      overview: 'Chiclayo is the commercial hub of northern Peru and a major gateway to extraordinary Moche and Sicán archaeology (Huacas de Moche, Túmulo Huaca Rajada). The city sits on a pleasant desert plain with a warm climate year-round. Costs are very low, broadband is solid, and there\'s a lively local culture with strong traditional crafts markets. It\'s underrated and undervisited.',
+      overview: 'Chiclayo is the commercial hub of northern Peru and a major gateway to extraordinary Moche and Sicán archaeology (Túmulo Huaca Rajada and the Lord of Sipán sites). The city sits on a pleasant desert plain with a warm climate year-round. Costs are very low, broadband is solid, and there\'s a lively local culture with strong traditional crafts markets. It\'s underrated and undervisited.',
       foodAndDrink: cityFoodDrinkMetadata['chiclayo'],
       bestFor: ['Archaeology access (Moche/Sicán sites)', 'Very low cost of living', 'North Peru base for regional travel'],
       watchouts: ['Very dry — don\'t expect beaches or green', 'Smaller city — fewer luxury services', 'Limited direct international flights'],
-      neighborhoods: ['Tourist: Centro', 'Residential: La Victoria', 'Hip: Monsefu'],
+      neighborhoods: ['Tourist: Centro', 'Residential: La Victoria'],
       mobility: 'Taxis and rideshare cover the city; walking in the central core.',
-      climateNote: 'Hot desert climate with minimal rain. Warm year-round around 30°C, coolest in June-July.',
+      climateNote: 'Hot desert climate with minimal rain. Daily mean ~22°C year-round (19–25.5°C by month); 30°C is the daytime high.',
       workstyle: 'Good broadband in central areas; growing nomad presence with a few coworking options.',
       pace: 'Easygoing, traditional, and commercially vibrant.',
       airport: {
-        description: 'CIX (José María Corpancho) with connections to Lima and some coastal cities.',
+        description: 'CIX (Capitán FAP José Abelardo Quiñones Gonzáles International Airport) with connections to Lima and some coastal cities.',
         rideshareFromAirport: true,
       },
-      timeToNature: 'Huacas de Moche, Túmulo Huaca Rajada, and the Sechura Desert are all immediately nearby.'
+      timeToNature: 'Túmulo Huaca Rajada is nearby; the Sechura Desert is ~95 km / ~2 h south, and the Huacas de Moche are ~200 km south near Trujillo.'
     }
   },
   Piura: {
@@ -2444,16 +2462,16 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Peru',
     coordinates: [-80.6267, -5.1971],
     snapshot: {
-      populationMetro: '1.2M',
+      populationMetro: '0.6M',
       altitudeM: 50,
-      landscape: 'Desert city in Peru\'s northernmost region',
+      landscape: 'Desert city in Peru\'s north (Piura Region is south of Tumbes, Peru\'s northernmost region)',
       purchasingPowerRank: 52,
       internet: { downloadMbps: 130, uploadMbps: 60, latencyMs: 21 },
       ...climate.piuraDesert
     },
     details: {
       tagline: 'Peru\'s far north — hottest, driest, and most underrated coastal city.',
-      overview: 'Piura is Peru\'s second-largest northern metro and one of the oldest Spanish cities in South America (founded 1532). It\'s desert-hot year-round with virtually no rain. The city has a strong commercial character, reasonable infrastructure, and costs are very low. It\'s a base for exploring the Sechura Desert and accessing Ecuador quickly, but it receives few international visitors.',
+      overview: 'Piura is the 7th most populous city in Peru and one of the oldest Spanish cities in South America (founded 1532). It\'s desert-hot year-round with virtually no rain. The city has a strong commercial character, reasonable infrastructure, and costs are very low. It\'s a base for exploring the Sechura Desert and accessing Ecuador quickly, but it receives few international visitors.',
       foodAndDrink: cityFoodDrinkMetadata['piura'],
       bestFor: ['Ultra-dry desert climate', 'Northernmost Peru access', 'Very low cost living'],
       watchouts: ['Extreme heat (32°C+) January-March', 'Almost no green space or natural water', 'Remote from other major cities'],
@@ -2463,19 +2481,19 @@ const cityProfilesByName: Record<string, CityProfile> = {
       workstyle: 'Adequate broadband; minimal coworking but steady internet.',
       pace: 'Hot, fast-paced commercial city without tourism polish.',
       airport: {
-        description: 'PIU (Cap. Guillermo Concha Ibáñez) with links to Lima and Ecuador.',
+        description: 'PIU (Cap. FAP Guillermo Concha Iberico International Airport) with only one direct destination: Lima.',
         rideshareFromAirport: true,
       },
-      timeToNature: 'Sechura Desert, Ecuador border, and Máncora beach town (2 hours north).'
+      timeToNature: 'Sechura Desert, Ecuador border, and Máncora beach town (~3 hours north by bus; 2h25 by private car over 184 km).'
     }
   },
   Iquitos: {
     id: 'iquitos',
     name: 'Iquitos',
     country: 'Peru',
-    coordinates: [-73.2245, -3.7469],
+    coordinates: [-73.250, -3.750],
     snapshot: {
-      populationMetro: '0.6M',
+      populationMetro: '0.5M',
       altitudeM: 105,
       landscape: 'Jungle river city at the heart of the Amazon',
       purchasingPowerRank: 53,
@@ -2488,7 +2506,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       foodAndDrink: cityFoodDrinkMetadata['iquitos'],
       bestFor: ['Amazon immersion', 'Jungle lodge access', 'Ayahuasca retreat destination'],
       watchouts: ['Very high humidity and constant mosquitoes', 'Slower, less reliable internet', 'Remote supply chain issues', 'Health risks (dengue, malaria)'],
-      neighborhoods: ['Tourist: Belen', 'Residential: Punchana', 'Hip: Iquitos Proper'],
+      neighborhoods: ['Tourist: Iquitos District', 'Residential: Punchana'],
       mobility: 'Motocars (auto-rickshaws), boats, and colectivos; waterways during high water.',
       climateNote: 'Tropical rainforest climate — hot, humid, and wet year-round around 28-29°C with heavy rainfall.',
       workstyle: 'Internet is the major constraint; hotels and lodges offer adequate but sometimes unstable connectivity.',
@@ -2504,10 +2522,10 @@ const cityProfilesByName: Record<string, CityProfile> = {
     id: 'chimbote',
     name: 'Chimbote',
     country: 'Peru',
-    coordinates: [-78.5721, -9.0783],
+    coordinates: [-78.5936, -9.1412],
     snapshot: {
       populationMetro: '0.4M',
-      altitudeM: 15,
+      altitudeM: 4,
       landscape: 'Industrial fishing port city on the Peruvian coast',
       purchasingPowerRank: 54,
       internet: { downloadMbps: 110, uploadMbps: 50, latencyMs: 23 },
@@ -2525,8 +2543,9 @@ const cityProfilesByName: Record<string, CityProfile> = {
       workstyle: 'Solid broadband; authentic local cafés; minimal distractions.',
       pace: 'Industrial, purposeful, and unpretentious.',
       airport: {
-        description: 'CIX or flying into Lima; Chimbote is accessed via coast road or flights to nearby Trujillo.',
-        rideshareFromAirport: true,
+        description: 'Chimbote’s own airfield (CHM, Tnte. FAP Jaime Montreuil Morales) has had no regular scheduled passenger flights since at least Dec 2022. Nearest airports with scheduled flights: Huaraz/Anta (ATA, ~104 km) and Trujillo (TRU, ~135 km); Lima is ~420 km south.',
+        rideshareFromAirport: false,
+        rideshareNote: 'CHM has no scheduled commercial flights, so there is no airport pickup — inDrive operates in Chimbote city itself.',
       },
       timeToNature: 'Coastal cliffs, fish-rich waters, and desert landscape; Huaraz and the Cordillera Blanca are inland.'
     }
@@ -2538,7 +2557,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     coordinates: [-79.8711, -2.1894],
     snapshot: {
       populationMetro: '3.3M',
-      altitudeM: 7,
+      altitudeM: 4,
       landscape: 'Tropical riverside mega-city and Ecuador\'s economic powerhouse',
       purchasingPowerRank: 55,
       internet: { downloadMbps: 200, uploadMbps: 95, latencyMs: 15 },
@@ -2546,20 +2565,20 @@ const cityProfilesByName: Record<string, CityProfile> = {
     },
     details: {
       tagline: 'Ecuador\'s largest city and main economic engine — tropical, vibrant, and surprisingly cosmopolitan.',
-      overview: 'Guayaquil is Ecuador\'s largest city and the heart of the country\'s commerce and industry. Unlike quiet Quito, Guayaquil is fast-paced, warm (tropical), and very busy. It\'s a commercial hub with good infrastructure, strong broadband, and an expanding expat/digital nomad scene. The Malecón 2000 riverfront is beautiful. It\'s hurricane-adjacent but Ecuador hasn\'t directly hit in decades.',
+      overview: 'Guayaquil is Ecuador\'s largest city and the heart of the country\'s commerce and industry. Unlike quiet Quito, Guayaquil is fast-paced, warm (tropical), and very busy. It\'s a commercial hub with good infrastructure, strong broadband, and an expanding expat/digital nomad scene. The Malecón 2000 riverfront is beautiful. Ecuador essentially never experiences hurricanes.',
       foodAndDrink: cityFoodDrinkMetadata['guayaquil'],
       bestFor: ['Ecuador\'s main business hub', 'Tropical beach proximity', 'Best broadband in Ecuador'],
-      watchouts: ['Hot and humid year-round', 'Rainy season June-September can be intense', 'Traffic congestion is significant'],
+      watchouts: ['Hot and humid year-round', 'Rainy season January–April can be intense', 'Traffic congestion is significant'],
       neighborhoods: ['Tourist: Centro', 'Residential: Samborondón', 'Hip: Malecón'],
       mobility: 'Metro bus system, taxis, and rideshare; the city is large but mobile.',
-      climateNote: 'Tropical humid climate with a brief cool dry season December-April, then warm wet June-September.',
+      climateNote: 'Tropical humid climate, wet January–April, dry roughly May–December (driest June–October).',
       workstyle: 'Excellent broadband, many coworking spaces, and a vibrant café culture.',
       pace: 'Fast, commercial, and energetic.',
       airport: {
-        description: 'GYE (José Joaquín de Olmedo) is Ecuador\'s main international hub with direct flights across the Americas and to Miami/Europe.',
+        description: 'GYE (José Joaquín de Olmedo) is Ecuador\'s second-busiest airport (Quito\'s UIO is busiest) with direct flights across the Americas and to Miami/Europe.',
         rideshareFromAirport: true,
       },
-      timeToNature: 'Galápagos islands (flights depart from here), Otavalo markets 3 hours away, cloud forests nearby.'
+      timeToNature: 'Galápagos islands (flights depart from here), Otavalo markets ~7h 41m away (471 km), cloud forests nearby.'
     }
   },
   "Santo Domingo": {
@@ -2569,8 +2588,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
     coordinates: [-79.1721, -0.2482],
     snapshot: {
       populationMetro: '0.4M',
-      altitudeM: 280,
-      landscape: 'Humid subtropical valley city connecting coast and highlands',
+      altitudeM: 625,
+      landscape: 'Tropical rainforest city on the western Andean piedmont connecting coast and highlands',
       purchasingPowerRank: 56,
       internet: { downloadMbps: 95, uploadMbps: 45, latencyMs: 26 },
       ...climate.santoDomingoClimate
@@ -2580,27 +2599,18 @@ const cityProfilesByName: Record<string, CityProfile> = {
       overview: 'Santo Domingo de los Tsáchilas is a mid-sized city in the humid tropics that connects the coast to the highlands. It\'s not a major tourist destination but offers an authentic Ecuador experience with reasonable infrastructure, very affordable costs, and access to both ecosystems. The climate is warm and wet.',
       foodAndDrink: cityFoodDrinkMetadata['santo-domingo'],
       bestFor: ['Transitional coast-highland location', 'Authentic local Ecuador experience', 'Very affordable'],
-      watchouts: ['High humidity and frequent rain', 'Less cosmopolitan than Guayaquil or Quito', 'Smaller airport with limited flights'],
+      watchouts: ['High humidity and frequent rain', 'Less cosmopolitan than Guayaquil or Quito', 'No commercial airport — routing via Quito or Guayaquil required'],
       neighborhoods: ['Tourist: Centro', 'Residential: Bombolí', 'Hip: La Magdalena'],
       mobility: 'Local taxis, colectivos, and buses.',
-      climateNote: 'Humid subtropical with high rainfall year-round, especially in rainy season.',
+      climateNote: 'Tropical rainforest climate with high rainfall in the December–May rainy season; June–November is markedly drier.',
       workstyle: 'Adequate broadband in central areas; quieter than coastal cities.',
       pace: 'Relaxed, humid, and localized.',
       airport: {
-        description: 'Small regional airport; routing through Guayaquil or Quito is typical.',
-        rideshareFromAirport: true,
+        description: 'Santo Domingo de los Colorados Airport (SESD) has no scheduled commercial flights — general aviation/charter only. Routing via Quito (UIO, ~2.5 h) or Guayaquil (GYE, ~3 h) is the only option.',
+        rideshareFromAirport: false,
+        rideshareNote: 'There is no commercial airport to rideshare from (SESD has no scheduled flights). Uber operates in the city itself.',
       },
-      timeToNature: 'Cloud forests and indigenous reserves are close; rivers and waterfalls nearby.',
-      bars: [
-        { name: 'Acorde', note: 'Sumptuous, stylish lounge', link: 'https://www.theworlds50best.com/discovery/Establishments/Ecuador/Guayaquil/Acorde.html' },
-        { name: 'Juliana', note: 'Compelling love letter to Ecuador', link: 'https://www.theworlds50best.com/discovery/Establishments/Ecuador/Guayaquil/Juliana.html' },
-        { name: 'Nicanor', note: 'Golden hour guaranteed', link: 'https://www.theworlds50best.com/discovery/Establishments/Ecuador/Guayaquil/Nicanor.html' }
-      ],
-      restaurants: [
-        { name: 'Casa Julián', note: 'Stylishly executed Ecuadorean cuisine', link: 'https://www.theworlds50best.com/discovery/Establishments/Ecuador/Guayaquil/Casa-Juli%C3%A1n.html' },
-        { name: 'Marrecife', note: 'Homespun with heart and soul', link: 'https://www.theworlds50best.com/discovery/Establishments/Ecuador/Guayaquil/Marrecife.html' },
-        { name: 'Mikka', note: 'Swanky Nikkei feast', link: 'https://www.theworlds50best.com/discovery/Establishments/Ecuador/Guayaquil/Mikka.html' }
-      ],
+      timeToNature: 'Cloud forests and indigenous reserves are close; rivers and waterfalls nearby.'
     }
   },
   Manta: {
@@ -2610,21 +2620,21 @@ const cityProfilesByName: Record<string, CityProfile> = {
     coordinates: [-80.7321, -0.9535],
     snapshot: {
       populationMetro: '0.4M',
-      altitudeM: 4,
+      altitudeM: 6,
       landscape: 'Pacific beach city and Ecuador\'s second-largest port',
       purchasingPowerRank: 57,
       internet: { downloadMbps: 130, uploadMbps: 60, latencyMs: 19 },
       ...climate.mantaCoastal
     },
     details: {
-      tagline: 'Ecuador\'s Pacific beach escape — cool, coastal, and reliably pleasant.',
-      overview: 'Manta is Ecuador\'s primary Pacific port and a seaside city with a cool desert-like climate thanks to the cold Humboldt Current. It\'s less developed than Salinas or major tourist beaches but offers an authentic beach-city vibe with good seafood, reasonable costs, and a growing expat community.',
+      tagline: 'Ecuador\'s Pacific beach escape — hot, coastal, and reliably pleasant.',
+      overview: 'Manta is Ecuador\'s primary Pacific port and a seaside city with a hot desert climate (Köppen BWh, average highs ~28–30°C). It\'s less developed than Salinas or major tourist beaches but offers an authentic beach-city vibe with good seafood, reasonable costs, and a growing expat community.',
       foodAndDrink: cityFoodDrinkMetadata['manta'],
-      bestFor: ['Pacific beach living', 'Cool coastal climate', 'Authentic beach-city culture'],
+      bestFor: ['Pacific beach living', 'Hot coastal climate', 'Authentic beach-city culture'],
       watchouts: ['Sparse tourism infrastructure', 'Can be windy', 'Limited nightlife'],
       neighborhoods: ['Tourist: Centro', 'Residential: Tarqui', 'Hip: San Mateo'],
       mobility: 'Local taxis and buses; walking along the waterfront.',
-      climateNote: 'Cool coastal climate with minimal rain except in warm season January-March.',
+      climateNote: 'Hot coastal climate with minimal rain except in warm season January-March.',
       workstyle: 'Good broadband on the coast; relaxed beach town pace.',
       pace: 'Beach-town laid-back.',
       airport: {
@@ -2641,7 +2651,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     coordinates: [-72.5089, 7.8836],
     snapshot: {
       populationMetro: '1.0M',
-      altitudeM: 421,
+      altitudeM: 320,
       landscape: 'Border city in a warm valley on the Venezuela-Colombia line',
       purchasingPowerRank: 58,
       internet: { downloadMbps: 155, uploadMbps: 70, latencyMs: 17 },
@@ -2649,13 +2659,13 @@ const cityProfilesByName: Record<string, CityProfile> = {
     },
     details: {
       tagline: 'Colombia\'s hottest city — intense heat, border commerce, and direct Venezuela access.',
-      overview: 'Cúcuta is Colombia\'s northernmost major city and sits directly across the border from Venezuela. It\'s extremely hot, with intense border-town energy. It\'s not typically a destination for remote workers, but for anyone requiring direct Venezuela access or studying border dynamics, it offers that experience. Costs are very low.',
+      overview: 'Cúcuta sits directly across the border from Venezuela in Colombia\'s northeast. It\'s extremely hot, with intense border-town energy. It\'s not typically a destination for remote workers, but for anyone requiring direct Venezuela access or studying border dynamics, it offers that experience. Costs are very low.',
       foodAndDrink: cityFoodDrinkMetadata['cucuta'],
       bestFor: ['Venezuela-Colombia border experience', 'Extremely low cost of living', 'Hot-climate base'],
       watchouts: ['Extremely hot and intense heat stress', 'Border instability', 'Not a tourist destination'],
       neighborhoods: ['Tourist: Centro', 'Residential: Los Caobos', 'Hip: Antonia Santos'],
       mobility: 'Local taxis and colectivos.',
-      climateNote: 'Hot valley climate around 31-33°C year-round with bimodal rainfall.',
+      climateNote: 'Hot valley climate around 26-29°C year-round with bimodal rainfall.',
       workstyle: 'Adequate broadband; commercial city focus.',
       pace: 'Hot, fast, and commercially intense.',
       airport: {
@@ -2673,14 +2683,14 @@ const cityProfilesByName: Record<string, CityProfile> = {
     snapshot: {
       populationMetro: '0.5M',
       altitudeM: 2127,
-      landscape: 'Cool cloud-forest highland city at the edge of the Coffee Triangle',
+      landscape: 'Cool cloud-forest highland city in the Coffee Triangle',
       purchasingPowerRank: 59,
       internet: { downloadMbps: 175, uploadMbps: 80, latencyMs: 16 },
       ...climate.manizalesCloud
     },
     details: {
       tagline: 'Colombia\'s coffee-region capital — cool, misty, and exceptionally walkable.',
-      overview: 'Manizales sits at 2127m at the edge of the Coffee Triangle with a perpetually cool, cloudy climate (bring layers). The city is modern, clean, walkable, and has a strong university presence giving it a youthful vibe. It\'s a base for coffee plantation visits and hiking. Good broadband and coworking infrastructure.',
+      overview: 'Manizales sits at 2127m in the Coffee Triangle — one of its three anchor cities — with a perpetually cool, cloudy climate (bring layers). The city is modern, clean, walkable, and has a strong university presence giving it a youthful vibe. It\'s a base for coffee plantation visits and hiking. Good broadband and coworking infrastructure.',
       foodAndDrink: cityFoodDrinkMetadata['manizales'],
       bestFor: ['Coffee region access', 'Cool highland climate', 'University-town energy'],
       watchouts: ['Constant cloud cover and mist', 'Can feel cold coming from warmer cities', 'Budget coffee tourism'],
@@ -2711,17 +2721,17 @@ const cityProfilesByName: Record<string, CityProfile> = {
     },
     details: {
       tagline: 'Gateway to Colombia\'s eastern plains — warm, commercial, and authentic local life.',
-      overview: 'Villavicencio is the main city on the eastern side of the Andes, sitting at the edge of the vast Llanos plains. It\'s a warm (27°C), busy commercial hub with strong cattle ranching heritage. It\'s not a major tourist destination but offers authentic Colombian city life, very affordable costs, and access to unique eastern plains landscapes.',
+      overview: 'Villavicencio is the main city on the eastern side of the Andes, sitting at the edge of the vast Llanos plains. It\'s a warm (26°C), busy commercial hub with strong cattle ranching heritage. It\'s not a major tourist destination but offers authentic Colombian city life, very affordable costs, and access to unique eastern plains landscapes.',
       foodAndDrink: cityFoodDrinkMetadata['villavicencio'],
       bestFor: ['Llanos plains access', 'Authentic commercial city', 'Very low costs'],
-      watchouts: ['Warm year-round', 'Bimodal heavy rain seasons', 'Less polished than Medellín or Bogotá'],
+      watchouts: ['Warm year-round', 'Long heavy wet season (April–November)', 'Less polished than Medellín or Bogotá'],
       neighborhoods: ['Tourist: Centro Commercial', 'Residential: Lourdes', 'Hip: Los Libertadores'],
       mobility: 'Taxis, colectivos, and local buses.',
-      climateNote: 'Warm lowland climate around 27°C with bimodal heavy rainfall.',
+      climateNote: 'Warm lowland climate around 26°C with a long wet season from April to November; only January is near-dry.',
       workstyle: 'Good broadband; growing local economy.',
       pace: 'Warm, commercial, and wide-open.',
       airport: {
-        description: 'VVC (Apiay) with connections to Bogotá and other cities.',
+        description: 'VVC (La Vanguardia) with connections to Bogotá and other cities.',
         rideshareFromAirport: true,
       },
       timeToNature: 'Llanos landscape, Los Llanos wetlands, and eastern mountains.'
@@ -2733,7 +2743,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Colombia',
     coordinates: [-77.2767, 1.2136],
     snapshot: {
-      populationMetro: '0.5M',
+      populationMetro: '0.4M',
       altitudeM: 2527,
       landscape: 'High Andean valley close to the Ecuador border',
       purchasingPowerRank: 61,
@@ -2741,18 +2751,18 @@ const cityProfilesByName: Record<string, CityProfile> = {
       ...climate.pastoPotential
     },
     details: {
-      tagline: 'Colombia\'s southernmost city — high mountain, cool, and a base for Ecuador access.',
+      tagline: 'High mountain city in Colombia’s far south — cool, and a base for Ecuador access.',
       overview: 'Pasto sits at 2527m in a high Andean valley very close to Ecuador. It\'s known for its Carnival celebrations and has a genuine local indigenous presence. The city is cool year-round, modest by Colombian standards, and offers authentic highland life. Good broadband and affordable costs.',
       foodAndDrink: cityFoodDrinkMetadata['pasto'],
       bestFor: ['High-altitude cool climate', 'Ecuador border location', 'Authentic Andean culture'],
       watchouts: ['Cool and cloudy year-round', 'Smaller city options', 'Altitude adjustment needed'],
       neighborhoods: ['Tourist: Centro', 'Residential: Santiago', 'Hip: Botero'],
       mobility: 'Local buses and taxis; hilly terrain.',
-      climateNote: 'Cool highland climate around 16-17°C year-round with steady rainfall.',
+      climateNote: 'Cool highland climate around 13°C year-round with steady rainfall.',
       workstyle: 'Adequate broadband; local café culture.',
       pace: 'Cool, cultural, and community-oriented.',
       airport: {
-        description: 'PSO (Antonio Nariño Ripoll) with connections to Bogotá and Ecuador.',
+        description: 'PSO (Antonio Nariño) with domestic connections to Bogotá, Cali, and Medellín. Quito is reachable only via connecting flights through Bogotá.',
         rideshareFromAirport: true,
       },
       timeToNature: 'Laguna de la Cocha, volcanic landscapes, and Ecuador cloud forests nearby.'
@@ -2779,14 +2789,14 @@ const cityProfilesByName: Record<string, CityProfile> = {
       watchouts: ['Hot and very humid year-round', 'Rainy season intensity', 'Limited tourist infrastructure'],
       neighborhoods: ['Tourist: Centro', 'Residential: Circunvalar', 'Hip: La Castellana'],
       mobility: 'Local buses and colectivos.',
-      climateNote: 'Hot Caribbean climate around 31°C with high humidity and bimodal rainfall.',
+      climateNote: 'Hot Caribbean climate around 28°C with high humidity and heavy rain from April to September.',
       workstyle: 'Adequate broadband; local pace.',
       pace: 'Hot, informal, and community-spirited.',
       airport: {
-        description: 'MTR (Los Córdobas) with connections to major cities.',
+        description: 'MTR (Los Garzones) with connections to major cities.',
         rideshareFromAirport: true,
       },
-      timeToNature: 'Caño Cristales (liquid rainbow river), Caribbean coast 1-2 hours away.'
+      timeToNature: 'Caribbean coast 1-2 hours away.'
     }
   },
   Valledupar: {
@@ -2795,7 +2805,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Colombia',
     coordinates: [-73.2553, 10.4730],
     snapshot: {
-      populationMetro: '0.5M',
+      populationMetro: '0.8M',
       altitudeM: 158,
       landscape: 'Warm Caribbean valley city at the foot of the Sierra Nevada',
       purchasingPowerRank: 63,
@@ -2807,14 +2817,14 @@ const cityProfilesByName: Record<string, CityProfile> = {
       overview: 'Valledupar is the capital of vallenato music and Colombian tropical folk tradition. It sits in a warm valley with Sierra Nevada backdrop. It\'s less developed than Barranquilla or Cartagena but offers genuine music-and-culture immersion. Costs are very low and the musical heritage is unmistakable.',
       foodAndDrink: cityFoodDrinkMetadata['valledupar'],
       bestFor: ['Vallenato music culture', 'Caribbean valley warmth', 'Ultra-low cost'],
-      watchouts: ['Very hot and dry except rainy season', 'Limited other infrastructure', 'Music-focused tourism only'],
+      watchouts: ['Very hot; rainy season runs April–November', 'Limited other infrastructure', 'Music-focused tourism only'],
       neighborhoods: ['Tourist: Centro', 'Residential: Novalito', 'Hip: Plaza Alfonso López'],
       mobility: 'Local taxis and buses.',
-      climateNote: 'Caribbean valley climate — very hot and mostly dry except for May-October rains.',
+      climateNote: 'Caribbean valley climate — very hot, with a rainy season running April–November (~1,295 mm a year).',
       workstyle: 'Adequate broadband; laid-back pace.',
       pace: 'Hot, folkloric, and music-centric.',
       airport: {
-        description: 'VLD (Alfonso López Pumarejo) with connections to Bogotá and Caribbean cities.',
+        description: 'VUP (Alfonso López Pumarejo) with connections to Bogotá, Barranquilla, and Medellín.',
         rideshareFromAirport: true,
       },
       timeToNature: 'Sierra Nevada base for trekking, river valleys, and Caribbean mountain ecosystems.'
@@ -2826,7 +2836,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Colombia',
     coordinates: [-75.6867, 4.5345],
     snapshot: {
-      populationMetro: '0.6M',
+      populationMetro: '0.5M',
       altitudeM: 1483,
       landscape: 'Cloud-forest coffee-region city at the heart of the Eje Cafetero',
       purchasingPowerRank: 64,
@@ -2835,17 +2845,17 @@ const cityProfilesByName: Record<string, CityProfile> = {
     },
     details: {
       tagline: 'Heart of Colombia\'s Coffee Triangle — cool, vibrant, and coffee-perfect.',
-      overview: 'Armenia is the main city in the Eje Cafetero (Coffee Axis) and sits at 1483m in cloud forest. It\'s a clean, walkable city with excellent universities, strong café culture, abundant coworking, and a thriving digital nomad scene. Coffee plantation visits, hiking, and local markets are everywhere. It\'s one of Colombia\'s best remote work hubs.',
+      overview: 'Armenia is the smallest of the three Eje Cafetero capitals — Pereira and Manizales are both larger — and sits at 1483m in cloud forest. It\'s a clean, walkable city with excellent universities, strong café culture, abundant coworking, and a thriving digital nomad scene. Coffee plantation visits, hiking, and local markets are everywhere. It\'s one of Colombia\'s best remote work hubs.',
       foodAndDrink: cityFoodDrinkMetadata['armenia'],
       bestFor: ['Coffee region living', 'University-town energy', 'Best coffee-region infrastructure'],
       watchouts: ['Constant cloud cover', 'Cool weather year-round', 'Can feel monotonous after weeks'],
       neighborhoods: ['Tourist: Centro', 'Residential: Bolívar', 'Hip: La Patria'],
-      mobility: 'Hilly city; buses and cable cars; walkable centre.',
+      mobility: 'Hilly city; buses (Tinto system) and taxis; walkable centre. No metro, tram, or cable-car public transport.',
       climateNote: 'Cool cloud-forest climate around 21-22°C with high year-round rainfall.',
       workstyle: 'Excellent broadband, many coworking spaces, best café culture in the coffee region.',
       pace: 'Cool, vibrant, and coffee-lovers\' paradise.',
       airport: {
-        description: 'ARM (Pereira) or nearby airports; Armenia is the heart of the Triangle.',
+        description: 'AXM (El Edén International, ~15 km away in La Tebaida) with domestic connections. Pereira’s Matecaña (PEI) is ~45–50 km away.',
         rideshareFromAirport: true,
       },
       timeToNature: 'Coffee plantations, cloud forests, Nevados, and Valle de Cocora nearby.'
@@ -2855,7 +2865,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     id: 'oaxaca',
     name: 'Oaxaca',
     country: 'Mexico',
-    coordinates: [-96.7266, 17.0732],
+    coordinates: [-96.7253, 17.0606],
     snapshot: {
       populationMetro: '700K',
       altitudeM: 1555,
@@ -2871,15 +2881,16 @@ const cityProfilesByName: Record<string, CityProfile> = {
       bestFor: ['Food and mezcal culture', 'Creative long stays', 'Walkable colonial living'],
       watchouts: ['Summer rains are intense', 'Reliable workspace options are thinner than major Mexican cities', 'Tourist demand raises prices in the historic center'],
       neighborhoods: ['Tourist: Centro Histórico', 'Residential: Jalatlaco', 'Hip: Reforma'],
-      mobility: 'The central neighborhoods are walkable; rideshare and taxis are practical for longer trips.',
+      mobility: 'The central neighborhoods are walkable; taxis are practical for longer trips (yellow taxis, no meters — agree the fare first). Rideshare does not operate in Oaxaca.',
       climateNote: 'Warm, dry days dominate November through April; summer brings regular afternoon rain.',
       workstyle: 'Apartment-first with a growing café and coworking layer around Centro and Reforma.',
       pace: 'Creative, culinary, and deliberately unhurried.',
       airport: {
         description: 'OAX (Oaxaca International) has domestic links to Mexico City and other Mexican hubs, plus limited international service.',
-        rideshareFromAirport: true
+        rideshareFromAirport: false,
+        rideshareNote: 'Uber/DiDi do not operate at OAX, or in Oaxaca at all. Only authorized taxis and colectivos pick up, sold at the official counter inside arrivals.',
       },
-      timeToNature: 'Sierra Norte hiking, Hierve el Agua, and mezcal villages are easy day trips; the coast is a longer weekend transfer.'
+      timeToNature: 'Sierra Norte hiking, Hierve el Agua, and mezcal villages are easy day trips; the coast (Puerto Escondido) is now a 2.5–3 hour drive on the Barranca Larga–Ventanilla toll highway, so beach day trips are feasible.'
     }
   },
   Monterrey: {
@@ -2901,7 +2912,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       foodAndDrink: cityFoodDrinkMetadata['monterrey'],
       bestFor: ['Business infrastructure', 'Mountain access', 'Modern apartments'],
       watchouts: ['Summer heat is severe', 'Car dependence is higher than in central Mexican cities', 'Costs are high by Mexican standards'],
-      neighborhoods: ['Tourist: San Pedro', 'Residential: Valle Oriente', 'Hip: Barrio Antiguo'],
+      neighborhoods: ['Hip: Barrio Antiguo'],
       mobility: 'Rideshare is reliable, but distances and heat make many routines car-oriented.',
       climateNote: 'Hot semi-arid climate with very hot summers and milder winters.',
       workstyle: 'Strong apartment and office infrastructure, with reliable cafés and coworking in business districts.',
@@ -2919,12 +2930,12 @@ const cityProfilesByName: Record<string, CityProfile> = {
     country: 'Mexico',
     coordinates: [-105.2302, 20.6534],
     snapshot: {
-      populationMetro: '550K',
+      populationMetro: '479K',
       altitudeM: 7,
       landscape: 'Pacific bay backed by jungle mountains',
       purchasingPowerRank: 34,
       internet: { downloadMbps: 115, uploadMbps: 42, latencyMs: 24 },
-      ...climate.mexicanPacific
+      ...climate.puertoVallartaPacific
     },
     details: {
       tagline: 'A full-service Pacific beach base with walkable neighborhoods and strong visitor infrastructure.',
@@ -2939,7 +2950,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
       pace: 'Social, coastal, and visitor-friendly.',
       airport: {
         description: 'PVR has strong Mexico, US, and Canada service and sits close to town.',
-        rideshareFromAirport: true
+        rideshareFromAirport: false,
+        rideshareNote: 'No Uber/DiDi pickup at the terminal — there is no designated pickup point at PVR. Rideshare pickup is across the pedestrian bridge over Hwy 200, off airport property. The airport curb belongs to the licensed taxi/shuttle concession.',
       },
       timeToNature: 'Beaches, jungle trails, and bay trips are immediate; Sayulita and San Pancho are easy side trips.'
     }
@@ -2948,14 +2960,14 @@ const cityProfilesByName: Record<string, CityProfile> = {
     id: 'mazatlan',
     name: 'Mazatlan',
     country: 'Mexico',
-    coordinates: [-106.4245, 23.2494],
+    coordinates: [-106.417, 23.217],
     snapshot: {
-      populationMetro: '650K',
+      populationMetro: '501K',
       altitudeM: 10,
       landscape: 'Pacific port city with long malecón',
       purchasingPowerRank: 36,
       internet: { downloadMbps: 105, uploadMbps: 38, latencyMs: 25 },
-      ...climate.mexicanPacific
+      ...climate.mazatlanPacific
     },
     details: {
       tagline: 'A lower-key Pacific city with beaches, old-town character, and a more local rhythm than resort hubs.',
@@ -2970,7 +2982,8 @@ const cityProfilesByName: Record<string, CityProfile> = {
       pace: 'Local, coastal, and less polished than major resort cities.',
       airport: {
         description: 'MZT has domestic flights and seasonal international service.',
-        rideshareFromAirport: true
+        rideshareFromAirport: false,
+        rideshareNote: 'Rideshare cannot load at the terminal curb — the authorized taxi/colectivo concession holds pickup. Uber/DiDi work in the city and for drop-offs to the airport; some drivers meet across the highway (e.g. the Domino’s lot), but there is no confirmed designated pickup.',
       },
       timeToNature: 'Beaches, islands, and estuary trips are close; the Sierra Madre is reachable for longer outings.'
     }
@@ -2979,9 +2992,9 @@ const cityProfilesByName: Record<string, CityProfile> = {
     id: 'veracruz',
     name: 'Veracruz',
     country: 'Mexico',
-    coordinates: [-96.1342, 19.1738],
+    coordinates: [-96.15333, 19.19028],
     snapshot: {
-      populationMetro: '850K',
+      populationMetro: '882K',
       altitudeM: 10,
       landscape: 'Gulf port city with humid tropical coast',
       purchasingPowerRank: 35,
@@ -2994,7 +3007,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
       foodAndDrink: cityFoodDrinkMetadata['veracruz'],
       bestFor: ['Gulf coast culture', 'Seafood and music', 'Affordable coastal living'],
       watchouts: ['Humidity is high most of the year', 'Beach quality is less dramatic than the Pacific or Caribbean', 'Nomad and coworking scenes are limited'],
-      neighborhoods: ['Tourist: Centro Histórico', 'Residential: Boca del Río', 'Hip: Reforma'],
+      neighborhoods: ['Tourist: Centro Histórico', 'Hip: Reforma'],
       mobility: 'Rideshare and taxis are the easiest default; the waterfront is walkable in sections.',
       climateNote: 'Warm and humid year-round, with heavier rainfall from June through October.',
       workstyle: 'Apartment-first with adequate cafés and services around Boca del Río.',
@@ -3021,7 +3034,7 @@ const cityProfilesByName: Record<string, CityProfile> = {
     },
     details: {
       tagline: 'Bolivia\'s high-altitude mining capital — cold, cultural, and extreme altitude.',
-      overview: 'Oruro sits at 3706m on the Altiplano and is Bolivia\'s second-largest city. It\'s known for its Carnival celebrations (Diablada festival) and mining heritage. The altitude is extreme, the climate is cold and dry, and the infrastructure is modest. It\'s not for everyone, but for those seeking a true high-altitude Altiplano experience, Oruro is authentic and affordable.',
+      overview: 'Oruro sits at 3706m on the Altiplano and is Bolivia\'s fifth-largest city. It\'s known for its Carnival celebrations (Diablada festival) and mining heritage. The altitude is extreme, the climate is cold and dry, and the infrastructure is modest. It\'s not for everyone, but for those seeking a true high-altitude Altiplano experience, Oruro is authentic and affordable.',
       foodAndDrink: cityFoodDrinkMetadata['oruro'],
       bestFor: ['Extreme altitude experience', 'Carnival festivals', 'Authentic working-class mining city'],
       watchouts: ['Extreme altitude (3706m) — acclimatization essential', 'Very cold climate', 'Slower internet', 'Limited infrastructure'],
@@ -3031,10 +3044,10 @@ const cityProfilesByName: Record<string, CityProfile> = {
       workstyle: 'Slower internet; minimal coworking; local pace is slow.',
       pace: 'Slow, cold, traditional, and culturally rich.',
       airport: {
-        description: 'ORU (Capitán Eduardo Avaroa) with connections to La Paz and other Bolivian cities.',
+        description: 'ORU (Juan Mendoza Airport) with one scheduled nonstop: Cochabamba (BoA, ~daily, 35 min). No La Paz nonstop.',
         rideshareFromAirport: true,
       },
-      timeToNature: 'Altiplano landscape, mining areas, Salar de Uyuni 4 hours south.'
+      timeToNature: 'Altiplano landscape, mining areas, Salar de Uyuni ~5 hours south by car (6–8 hours by bus).'
     }
   }
 }
