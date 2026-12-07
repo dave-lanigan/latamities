@@ -204,6 +204,18 @@ const countryProfiles: Record<string, CountryProfile> = {
     gdpPerCapita: 2500,
     gdpPerCapitaPpp: 6400,
   },
+  'Panama': {
+    id: 'panama',
+    name: 'Panama',
+    flag: '🇵🇦',
+    capital: 'Panama City',
+    populationM: 4.5,
+    medianAge: 30,
+    gdpB: 84,
+    gdpPppB: 178,
+    gdpPerCapita: 18800,
+    gdpPerCapitaPpp: 39800,
+  },
 }
 
 export default countryProfiles

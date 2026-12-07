@@ -59,6 +59,7 @@ const initialCity = props.initialCitySlug
 const selectedCity = ref<CityProfile | null>(initialCity)
 const isPanelOpen = ref(Boolean(initialCity))
 const bubblePixelPos = ref<{ x: number; y: number } | null>(null)
+const stackedNeighbours = ref<CityProfile[]>([])
 const bubbleCardRef = ref<HTMLElement | null>(null)
 const hoveredTemp = ref<{ month: string; f: number } | null>(null)
 const hoveredRain = ref<{ month: string; mm: number } | null>(null)
@@ -69,10 +70,12 @@ const isMobile = ref(false)
 const isInfoOpen = ref(false)
 
 const unitSystem = ref<'imperial' | 'metric'>('imperial')
-const minNiceWeatherDays = ref(150)
-const preferredTempMinF = ref(65)
-const preferredTempMaxF = ref(80)
-const minPopulationM = ref(1)
+// Defaults show every city: no minimum nice-weather days, the full
+// temperature range and no population minimum. Filters narrow down from here.
+const minNiceWeatherDays = ref(0)
+const preferredTempMinF = ref(50)
+const preferredTempMaxF = ref(95)
+const minPopulationM = ref(0)
 const isFiltersOpen = ref(false)
 const flightOriginCode = ref('')
 const flightOriginLabel = ref('')
@@ -101,10 +104,13 @@ let _map: any = null
 const updateBubblePos = () => {
   if (!_map || !selectedCity.value) {
     bubblePixelPos.value = null
+    stackedNeighbours.value = []
     return
   }
-  const pt = _map.project(selectedCity.value.coordinates as [number, number])
+  const selected = selectedCity.value
+  const pt = _map.project(selected.coordinates as [number, number])
   bubblePixelPos.value = { x: pt.x, y: pt.y }
+  stackedNeighbours.value = stackedMarkerGroup(selected).filter(c => c.id !== selected.id)
 }
 
 const centerBubble = async () => {
@@ -212,6 +218,39 @@ const selectCity = (city: CityProfile) => {
   void centerBubble()
 }
 
+// Cities whose markers sit within a few pixels of each other at the current
+// zoom (e.g. Quito / Santo Domingo, the Colombian coffee cities). Groups are
+// computed from live screen positions, so they shrink as you zoom in.
+const STACKED_MARKER_RADIUS_PX = 32
+
+const stackedMarkerGroup = (city: CityProfile): CityProfile[] => {
+  if (!_map) return [city]
+  const origin = _map.project(city.coordinates as [number, number])
+  return cityProfiles
+    .filter((candidate) => {
+      const point = _map.project(candidate.coordinates as [number, number])
+      return Math.hypot(point.x - origin.x, point.y - origin.y) <= STACKED_MARKER_RADIUS_PX
+    })
+    .sort((a, b) => a.id.localeCompare(b.id))
+}
+
+// Clicking a stacked marker cycles through the cities at that spot instead of
+// only ever reaching the topmost one.
+const handleMarkerClick = (city: CityProfile) => {
+  const group = stackedMarkerGroup(city)
+  if (group.length <= 1) {
+    selectCity(city)
+    return
+  }
+  const currentIndex = group.findIndex(c => c.id === selectedCity.value?.id)
+  if (currentIndex >= 0) {
+    const next = group[(currentIndex + 1) % group.length]
+    if (next) selectCity(next)
+    return
+  }
+  selectCity(city)
+}
+
 const dismissBubble = () => { selectedCity.value = null }
 const openPanel = () => { isPanelOpen.value = true }
 const closePanel = () => { isPanelOpen.value = false }
@@ -220,7 +259,15 @@ const cityPerfectWeatherDays = (city: CityProfile) =>
   countWeatherDaysInBounds(city, weatherBounds.value.min, weatherBounds.value.max)
 
 const cityPopulationM = (city: CityProfile) => {
-  const parsed = parseFloat(city.snapshot.populationMetro.replace('M', ''))
+  // populationMetro is 'M' suffixed except for sub-million metros, which use
+  // 'K' (e.g. '700K'). parseFloat('700K') is 700, so the suffix must be
+  // handled or small cities pass any population minimum.
+  const raw = city.snapshot.populationMetro.trim()
+  if (raw.endsWith('K')) {
+    const parsed = parseFloat(raw.slice(0, -1))
+    return isNaN(parsed) ? 0 : parsed / 1000
+  }
+  const parsed = parseFloat(raw.replace('M', ''))
   return isNaN(parsed) ? 0 : parsed
 }
 
@@ -532,8 +579,8 @@ const selectedCityExchangeSummary = computed(() => {
 })
 
 const resetWeatherBounds = () => {
-  preferredTempMinF.value = 65
-  preferredTempMaxF.value = 80
+  preferredTempMinF.value = 50
+  preferredTempMaxF.value = 95
 }
 
 const rotateClimate = (direction: number) => {
@@ -674,8 +721,20 @@ watch(filteredCities, (cities) => {
 })
 
 const availableCountries = computed(() => {
-  const names = new Set(cityProfiles.map(c => c.country))
-  return [...names].sort().map(name => countryData[name]).filter((country): country is CountryProfile => Boolean(country))
+  // One entry per country in the city data, with its city count, so the menu
+  // is deterministic and complete on every load. A country with no profile
+  // in country-profiles.ts is left out rather than breaking the menu.
+  const cityCounts = new Map<string, number>()
+  for (const city of cityProfiles) {
+    cityCounts.set(city.country, (cityCounts.get(city.country) ?? 0) + 1)
+  }
+  return [...cityCounts.entries()]
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([name, cityCount]) => {
+      const profile = countryData[name]
+      return profile ? { ...profile, cityCount } : null
+    })
+    .filter((country): country is CountryProfile & { cityCount: number } => country !== null)
 })
 
 const toggleCountries = () => {
@@ -876,7 +935,7 @@ onMounted(() => {
             class="city-marker"
             :data-active="selectedCity?.id === city.id ? 'true' : 'false'"
             :aria-label="`Show ${city.name}`"
-            @click.prevent="selectCity(city)"
+            @click.prevent="handleMarkerClick(city)"
           >
             <span class="city-marker-dot" />
             <span class="city-marker-label">{{ city.name }}</span>
@@ -933,6 +992,9 @@ onMounted(() => {
                 <Badge v-if="cityIndicators(selectedCity).fastInternet" variant="secondary" class="bg-sky-50 text-sky-700">Fast internet</Badge>
                 <Badge v-if="cityIndicators(selectedCity).eliteDining" variant="secondary" class="bg-rose-50 text-rose-700">Elite dining</Badge>
               </div>
+              <p v-if="stackedNeighbours.length" class="text-[11px] leading-4 text-slate-500">
+                Also at this spot: {{ stackedNeighbours.map(c => c.name).join(', ') }}. Click the marker again to cycle through.
+              </p>
             </CardHeader>
             <CardContent class="space-y-3 pb-4">
               <div class="grid grid-cols-2 gap-1.5">
@@ -1789,6 +1851,7 @@ onMounted(() => {
               >
                 <span class="text-xl leading-none">{{ c.flag }}</span>
                 <span class="text-sm font-semibold text-slate-800">{{ c.name }}</span>
+                <span class="ml-auto text-xs font-semibold text-slate-400">{{ c.cityCount }} {{ c.cityCount === 1 ? 'city' : 'cities' }}</span>
               </button>
             </div>
           </div>
