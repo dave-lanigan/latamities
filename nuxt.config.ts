@@ -18,6 +18,9 @@ export default defineNuxtConfig({
     accessToken: process.env.NUXT_MAPBOX_TOKEN || ''
   },
   runtimeConfig: {
+    public: {
+      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'http://localhost:3000'
+    },
     mapboxToken: process.env.NUXT_MAPBOX_TOKEN || '',
     skyscannerApiKey: process.env.NUXT_SKYSCANNER_API_KEY || '',
     skyscannerMarket: process.env.NUXT_SKYSCANNER_MARKET || 'US',

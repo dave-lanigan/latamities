@@ -41,11 +41,11 @@ import cityProfiles, { type CityProfile, type MonthlyDatum } from '~~/data/city-
 import { countryFinanceProfiles } from '~~/data/country-finance'
 import countryData, { type CountryProfile } from '~~/data/country-profiles'
 import { cityStayGuides } from '~~/data/city-stay-guides'
-import { getHousingTiers, type AirbnbSnapshot } from '~~/data/housing-tiers'
+import { housingTiers } from '~~/data/housing-snapshots'
 import { resolveResourceGroups, type ResourceGroup, type ResolvedResourceLink } from '~~/data/resource-directory'
 
+const props = defineProps<{ initialCitySlug?: string }>()
 const MAP_ID = 'main'
-const housingTiers = getHousingTiers(import.meta.glob<AirbnbSnapshot>('../data/airbnb-snapshots/*.json', { eager: true, import: 'default' }))
 const formatHousingPrice = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format
 const mapOptions = {
   style: 'mapbox://styles/mapbox/light-v11',
@@ -53,8 +53,11 @@ const mapOptions = {
   zoom: 3
 }
 
-const selectedCity = ref<CityProfile | null>(null)
-const isPanelOpen = ref(false)
+const initialCity = props.initialCitySlug
+  ? cityProfiles.find((city) => city.id === props.initialCitySlug) ?? null
+  : null
+const selectedCity = ref<CityProfile | null>(initialCity)
+const isPanelOpen = ref(Boolean(initialCity))
 const bubblePixelPos = ref<{ x: number; y: number } | null>(null)
 const bubbleCardRef = ref<HTMLElement | null>(null)
 const hoveredTemp = ref<{ month: string; f: number } | null>(null)
@@ -684,14 +687,17 @@ const fmtGdp = (b: number) => b >= 1000 ? `$${(b / 1000).toFixed(1)}T` : `$${b}B
 const fmtPc = (n: number) => `$${n >= 1000 ? (n / 1000).toFixed(1) + 'k' : n}`
 const pppNominalRatio = (country: CountryProfile) => country.gdpPerCapitaPpp / country.gdpPerCapita
 
-useHead({
-  title: 'Latamities',
-  meta: [{ name: 'description', content: 'Map-first city profiles for remote workers in Latin America.' }],
-  link: [{ rel: 'icon', type: 'image/svg+xml', href: '/icon.svg' }]
-})
+if (!props.initialCitySlug) {
+  useHead({
+    title: 'Latamities',
+    meta: [{ name: 'description', content: 'Map-first city profiles for remote workers in Latin America.' }],
+    link: [{ rel: 'icon', type: 'image/svg+xml', href: '/icon.svg' }]
+  })
+}
 
 onMounted(() => {
   void resolveFlightOriginFromLocation()
+  if (initialCity) void loadCityMap()
 })
 </script>
 
@@ -864,17 +870,17 @@ onMounted(() => {
         :lnglat="city.coordinates"
       >
         <template #marker>
-          <button
+          <NuxtLink
             v-show="filteredCityIds.has(city.id)"
-            type="button"
+            :to="`/city/${city.id}`"
             class="city-marker"
             :data-active="selectedCity?.id === city.id ? 'true' : 'false'"
             :aria-label="`Show ${city.name}`"
-            @click="selectCity(city)"
+            @click.prevent="selectCity(city)"
           >
             <span class="city-marker-dot" />
             <span class="city-marker-label">{{ city.name }}</span>
-          </button>
+          </NuxtLink>
         </template>
       </MapboxDefaultMarker>
     </MapboxMap>
@@ -1023,10 +1029,13 @@ onMounted(() => {
                 </div>
               </div>
 
-              <Button class="w-full justify-center" size="sm" @click="openPanel">
+              <NuxtLink
+                :to="`/city/${selectedCity.id}`"
+                class="inline-flex h-9 w-full items-center justify-center gap-2 rounded-full bg-primary px-3.5 text-xs font-bold text-primary-foreground shadow-sm transition-colors hover:bg-lagoon-600"
+              >
                 Full profile
                 <ArrowRight class="h-3.5 w-3.5" />
-              </Button>
+              </NuxtLink>
             </CardContent>
           </Card>
           <div v-if="!isMobile" class="mx-auto h-3 w-3 rotate-45 border-b border-r border-white/50 bg-white shadow-[3px_3px_8px_rgba(15,23,42,0.08)]" />
