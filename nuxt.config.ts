@@ -2,6 +2,7 @@ import { resolve } from 'path'
 
 export default defineNuxtConfig({
   modules: [
+    '@vercel/analytics/nuxt',
     'nuxt-mapbox',
     '@nuxtjs/tailwindcss',
     (_options, nuxt) => {
