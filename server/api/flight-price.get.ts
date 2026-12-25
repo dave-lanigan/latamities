@@ -1,4 +1,5 @@
-// Cheapest cached one-way fare origin -> destination from the
+// Cheapest cached one-way fare origin -> destination departing two weeks
+// from today (defaultFlightDate), from the
 // Travelpayouts / Aviasales Data API (`prices_for_dates`): prices found by
 // Aviasales users in the last 48 hours, not a live quote. Docs:
 // https://support.travelpayouts.com/hc/en-us/articles/203956163-Aviasales-Data-API
@@ -9,6 +10,7 @@
 // `{ available: false, reason }` with HTTP 200 so the flight card degrades
 // cleanly (no price shown, affiliate link still works) instead of erroring.
 import {
+  defaultFlightDate,
   formatFlightPrice,
   isIataCode,
   normalizeIata,
@@ -18,12 +20,6 @@ import {
 const PRICES_FOR_DATES_ENDPOINT =
   'https://api.travelpayouts.com/aviasales/v3/prices_for_dates'
 
-/** Current month plus the next two, as YYYY-MM (UTC). */
-const upcomingMonths = (now = new Date()): string[] =>
-  [0, 1, 2].map((offset) => {
-    const date = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + offset, 1))
-    return `${date.getUTCFullYear()}-${String(date.getUTCMonth() + 1).padStart(2, '0')}`
-  })
 
 export default defineEventHandler(async (event) => {
   const query = getQuery(event)
@@ -41,19 +37,20 @@ export default defineEventHandler(async (event) => {
   const token = String(config.travelpayoutsApiToken || '').trim()
 
   if (!token) {
-    return { available: false, reason: 'not_configured', origin, destination, fare: null }
+    return { available: false, reason: 'not_configured', origin, destination, departureDate: defaultFlightDate(), fare: null }
   }
 
   if (origin === destination) {
-    return { available: false, reason: 'same_origin_destination', origin, destination, fare: null }
+    return { available: false, reason: 'same_origin_destination', origin, destination, departureDate: defaultFlightDate(), fare: null }
   }
 
+  const departureDate = defaultFlightDate()
   const payloads = await Promise.all(
-    upcomingMonths().map(async (month) => {
+    [departureDate].map(async (date) => {
       const url = new URL(PRICES_FOR_DATES_ENDPOINT)
       url.searchParams.set('origin', origin)
       url.searchParams.set('destination', destination)
-      url.searchParams.set('departure_at', month)
+      url.searchParams.set('departure_at', date)
       url.searchParams.set('one_way', 'true')
       url.searchParams.set('sorting', 'price')
       url.searchParams.set('currency', 'usd')
@@ -76,7 +73,7 @@ export default defineEventHandler(async (event) => {
     })
   )
 
-  const fare = parseCheapestCachedFare(payloads.filter(Boolean))
+  const fare = parseCheapestCachedFare(payloads.filter(Boolean), new Date(), departureDate)
 
   // Cached fares change slowly; let CDNs/browsers reuse this for an hour.
   setHeader(event, 'cache-control', 'public, max-age=3600')
@@ -89,6 +86,7 @@ export default defineEventHandler(async (event) => {
         : 'no_cached_fare',
       origin,
       destination,
+      departureDate,
       fare: null
     }
   }
@@ -98,6 +96,7 @@ export default defineEventHandler(async (event) => {
     reason: null,
     origin,
     destination,
+    departureDate,
     fare: {
       ...fare,
       formattedPrice: formatFlightPrice(fare.priceUsd)

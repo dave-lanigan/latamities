@@ -1,6 +1,7 @@
 import { describe, expect, test } from 'bun:test'
 import {
   buildAviasalesHref,
+  defaultFlightDate,
   flightOriginOptions,
   nearestFlightOrigin,
   parseCheapestCachedFare,
@@ -45,20 +46,35 @@ describe('resolveOriginInput', () => {
   })
 })
 
-describe('parseCheapestCachedFare', () => {
-  const now = new Date('2026-12-25T00:00:00Z')
+describe('defaultFlightDate', () => {
+  test('is 14 days out', () => {
+    expect(defaultFlightDate(new Date('2026-12-25T12:00:00Z'))).toBe('2027-01-08')
+    expect(defaultFlightDate(new Date('2026-01-30T23:59:00Z'))).toBe('2026-02-13')
+  })
+})
 
-  test('picks the cheapest future fare across payloads', () => {
+describe('parseCheapestCachedFare', () => {
+  const now = new Date('2026-12-25T00:00:00Z') // default date: 2027-01-08
+
+  test('picks the cheapest fare departing two weeks out, ignores other dates', () => {
     const fare = parseCheapestCachedFare(
       [
-        { success: true, data: [{ price: 320, departure_at: '2027-01-10T08:00:00Z', transfers: 1, airline: 'LA', link: '/search/JFK1001LIM1?t=x' }] },
-        { success: true, data: [{ price: 265, departure_at: '2027-02-03T08:00:00Z', transfers: 0, airline: 'AV' }] }
+        { success: true, data: [{ price: 320, departure_at: '2027-01-08T08:00:00Z', transfers: 1, airline: 'LA', link: '/search/JFK0801LIM1?t=x' }] },
+        { success: true, data: [{ price: 265, departure_at: '2027-02-03T08:00:00Z', transfers: 0, airline: 'AV' }] },
+        { success: true, data: [{ price: 290, departure_at: '2027-01-08T20:00:00Z', transfers: 0, airline: 'AV' }] }
       ],
       now
     )
-    expect(fare?.priceUsd).toBe(265)
-    expect(fare?.departureAt).toBe('2027-02-03T08:00:00Z')
+    expect(fare?.priceUsd).toBe(290)
+    expect(fare?.departureAt).toBe('2027-01-08T20:00:00Z')
     expect(fare?.ticketLink).toBeNull()
+  })
+
+  test('returns null when no fare departs on the default date', () => {
+    expect(parseCheapestCachedFare(
+      [{ success: true, data: [{ price: 199, departure_at: '2027-01-09T08:00:00Z' }] }],
+      now
+    )).toBeNull()
   })
 
   test('ignores departed fares, bad prices, and malformed payloads', () => {
@@ -68,7 +84,7 @@ describe('parseCheapestCachedFare', () => {
           { success: true, data: [{ price: 99, departure_at: '2026-12-01T08:00:00Z' }] },
           { success: false, data: {} },
           null,
-          { success: true, data: [{ price: 0, departure_at: '2027-01-10T08:00:00Z' }] }
+          { success: true, data: [{ price: 0, departure_at: '2027-01-08T08:00:00Z' }] }
         ],
         now
       )

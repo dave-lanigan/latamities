@@ -1,5 +1,6 @@
 import {
   buildAviasalesHref,
+  defaultFlightDate,
   nearestFlightOrigin,
   type CachedFare
 } from '~~/data/flight-cost'
@@ -45,7 +46,7 @@ export function useFlightQuote(
     buildAviasalesHref({
       origin: isAlreadyThere.value ? null : originCode.value || null,
       destination: destination.value?.iata ?? null,
-      departureAt: fare.value?.departureAt ?? null,
+      departureAt: fare.value?.departureAt ?? defaultFlightDate(),
       ticketLink: fare.value?.ticketLink ?? null
     })
   )
