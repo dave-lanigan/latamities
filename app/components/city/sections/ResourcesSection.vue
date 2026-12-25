@@ -14,7 +14,7 @@ defineProps<{ vm: CityViewModel }>()
         :key="group.id"
         :href="group.href"
         :title="group.title"
-        :subtitle="`${group.label}${group.isAffiliateReady ? ' affiliate' : ' placeholder'} ready from config`"
+        :subtitle="group.label"
         :tone="group.id === 'money-cash' ? 'wise' : 'slate'"
         :sponsored="group.isAffiliateReady"
         :city-id="vm.id"
