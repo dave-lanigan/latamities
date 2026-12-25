@@ -88,10 +88,12 @@ reports `isAffiliateReady: false`.
 
 ## 4. Wise — money transfer (direct)
 
-David's decision Dec 24, 2026: Wise direct, not via a network. The link
-comes from his Wise account Earn page (in-app tracking link). The slot
-already exists in code in the Partner links config (PR #11,
-`NUXT_PUBLIC_WISE_AFFILIATE_URL`); link still pending David. (Wise also
+David's decision Dec 24, 2026: Wise direct, not via a network. He supplied
+the link from his Wise account Earn page (in-app tracking link) Dec 24,
+2026 — $25 per qualifying friend, $125 per qualifying business per his
+invite page — and it is set in Vercel as `NUXT_PUBLIC_WISE_AFFILIATE_URL`
+(production+preview+development). The slot already exists in code in the
+Partner links config (PR #11); it renders once PR #11 merges. (Wise also
 has network routes — not the chosen route.)
 
 ## What is NOT implemented here

@@ -24,12 +24,16 @@ What is real today, and what still has to be done. Original plan follows below.
       programs are there too and it's easier. Link still pending from his
       Travelpayouts dashboard — paste it and set the env var. Until then
       Airalo links are untracked. (Airalo also has a direct route; David
-      chose Travelpayouts.)
+      chose Travelpayouts.) Note: David cannot move forward in
+      Travelpayouts until the Drive script is deployed, so merging PR #8
+      unblocks the Airalo link.
 - [ ] Insurance affiliate link (e.g. SafetyWing): not yet supplied.
-- [ ] Wise / money-transfer link: slot already exists in code (Partner links
-      config in PR #11, `NUXT_PUBLIC_WISE_AFFILIATE_URL`). David's decision
-      Dec 24, 2026: Wise direct, not via a network — link pending from his
-      Wise account Earn page (in-app tracking link).
+- [x] Wise / money-transfer link: supplied by David Dec 24, 2026 and set in
+      Vercel as `NUXT_PUBLIC_WISE_AFFILIATE_URL` (production+preview+
+      development). Direct in-app Earn tracking link, not via a network —
+      $25 per qualifying friend, $125 per qualifying business per his invite
+      page. Slot already exists in code (Partner links config in PR #11);
+      it renders once PR #11 merges.
 
 ### Held off / planned
 
