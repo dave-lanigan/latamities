@@ -35,6 +35,7 @@ export default defineNuxtConfig({
       stay22Id: process.env.NUXT_PUBLIC_STAY22_ID || '',
       stay22ScriptUrl: process.env.NUXT_PUBLIC_STAY22_SCRIPT_URL || '',
       airaloAffiliateUrl: process.env.NUXT_PUBLIC_AIRALO_AFFILIATE_URL || '',
+      wiseAffiliateUrl: process.env.NUXT_PUBLIC_WISE_AFFILIATE_URL || '',
       travelpayoutsDriveScriptUrl: process.env.NUXT_PUBLIC_TRAVELPAYOUTS_DRIVE_SCRIPT_URL || ''
     },
     mapboxToken: process.env.NUXT_MAPBOX_TOKEN || '',

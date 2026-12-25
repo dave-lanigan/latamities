@@ -61,4 +61,25 @@ describe('city sections & view model', () => {
     expect(fallbackCity.stays.blurb).toContain('easiest starting points')
     expect(fallbackCity.amenities).toBeNull()
   })
+
+  test('primary resource cards exclude connectivity and unconfigured Wise', () => {
+    const vm = buildCityViewModel('lima')!
+    const ids = vm.primaryResourceCards.map((card) => card.id)
+    // eSIM links render in "Working Here", not Resources.
+    expect(ids).not.toContain('connectivity')
+    // No Wise affiliate link configured = no money placeholder card.
+    expect(ids).not.toContain('money-cash')
+  })
+
+  test('Wise card renders only when an affiliate link is configured', () => {
+    const vm = buildCityViewModel('lima', undefined, {
+      wise: 'https://wise.com/invite/example'
+    })!
+    const money = vm.primaryResourceCards.find((card) => card.id === 'money-cash')
+    expect(money).toMatchObject({
+      label: 'Wise',
+      href: 'https://wise.com/invite/example',
+      isAffiliateReady: true
+    })
+  })
 })

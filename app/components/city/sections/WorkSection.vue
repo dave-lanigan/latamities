@@ -1,14 +1,38 @@
 <script setup lang="ts">
-import { Wifi } from 'lucide-vue-next'
+import { ArrowRight, Wifi } from 'lucide-vue-next'
 import ContextualAffiliateCta from '~/components/city/shared/ContextualAffiliateCta.vue'
-import { getAffiliateConfig, isAiraloReady, resolveAiraloHref } from '~~/data/affiliates'
 import type { CityViewModel } from '~~/data/city-view-model'
+import {
+  buildAiraloEsimHref,
+  buildSailyEsimHref,
+  getCountryEsim,
+  type EsimProviderInfo
+} from '~~/data/esim'
 
-defineProps<{ vm: CityViewModel }>()
+const props = defineProps<{ vm: CityViewModel }>()
 
-const affiliates = computed(() => getAffiliateConfig(useRuntimeConfig().public))
-const airaloHref = computed(() => resolveAiraloHref(affiliates.value))
-const airaloIsAffiliateReady = computed(() => isAiraloReady(affiliates.value))
+const esim = computed(() => getCountryEsim(props.vm.city.country))
+
+const esimProviders = computed(() => {
+  if (!esim.value) return []
+  const rows: Array<{ id: string, label: string, href: string, info: EsimProviderInfo }> = [
+    {
+      id: 'airalo',
+      label: 'Airalo',
+      href: buildAiraloEsimHref(esim.value, props.vm.id),
+      info: esim.value.airalo
+    },
+    {
+      id: 'saily',
+      label: 'Saily',
+      href: buildSailyEsimHref(esim.value, props.vm.id),
+      info: esim.value.saily
+    }
+  ]
+  return rows
+})
+
+const formatPrice = (info: EsimProviderInfo) => `from $${info.startingPriceUsd.toFixed(2)}`
 </script>
 
 <template>
@@ -33,12 +57,42 @@ const airaloIsAffiliateReady = computed(() => isAiraloReady(affiliates.value))
 
     <p class="text-sm leading-7 text-slate-600">{{ vm.city.details.workstyle }}</p>
 
-    <a
-      :href="airaloHref"
-      target="_blank"
-      :rel="airaloIsAffiliateReady ? 'noopener noreferrer sponsored' : 'noopener noreferrer'"
-      class="inline-block text-xs font-bold text-lagoon-500 hover:underline"
-    >Get an eSIM for {{ vm.city.name }} →</a>
+    <div v-if="esim" class="rounded-2xl border border-slate-100 p-3">
+      <p class="mb-1 text-xs font-bold uppercase tracking-[0.18em] text-slate-400">
+        eSIM data for {{ esim.country }}
+      </p>
+      <p class="mb-2 text-xs leading-5 text-slate-500">
+        Get data before landing — no physical SIM to swap. Carrier and
+        starting price as listed by each provider; check the provider page
+        for current plans.
+      </p>
+      <div class="space-y-2">
+        <a
+          v-for="provider in esimProviders"
+          :key="provider.id"
+          :href="provider.href"
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+          :data-affiliate-city="vm.id"
+          :data-affiliate-placement="`work-esim-${provider.id}`"
+          class="group flex items-center justify-between rounded-xl bg-slate-50 px-4 py-3 transition hover:bg-slate-100"
+        >
+          <div>
+            <p class="text-sm font-bold text-slate-900">
+              {{ provider.label }}
+              <span class="font-semibold text-slate-500">· {{ formatPrice(provider.info) }}</span>
+            </p>
+            <p class="text-xs text-slate-500">
+              Carrier: {{ provider.info.carrier }} · Network: {{ provider.info.network }}
+            </p>
+          </div>
+          <ArrowRight class="h-4 w-4 shrink-0 text-slate-400 transition group-hover:translate-x-0.5" />
+        </a>
+      </div>
+      <p class="mt-2 text-[10px] leading-4 text-slate-400">
+        Affiliate links — we may earn a commission at no extra cost to you.
+      </p>
+    </div>
 
     <ContextualAffiliateCta
       :href="`https://www.coworker.com/search?q=${encodeURIComponent(vm.city.name)}`"
