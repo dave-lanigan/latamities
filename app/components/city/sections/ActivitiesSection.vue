@@ -8,10 +8,10 @@ const subsections = computed(() => {
   const a = props.vm.activities
   if (!a) return []
   return [
-    { id: 'running', title: 'Running', ...a.running },
-    { id: 'surfing', title: 'Surfing', ...a.surfing },
-    { id: 'golfing', title: 'Golfing', ...a.golfing },
-    { id: 'trekking', title: 'Trekking', ...a.trekking }
+    { id: 'running', title: '🏃 Running', ...a.running },
+    { id: 'surfing', title: '🏄 Surfing', ...a.surfing },
+    { id: 'golfing', title: '⛳ Golfing', ...a.golfing },
+    { id: 'trekking', title: '🥾 Trekking', ...a.trekking }
   ].filter((s) => s.blurb && s.available !== false).map((s) => ({ ...s, segments: blurbSegments(s.blurb as string, s.sourceUrl) }))
 })
 
