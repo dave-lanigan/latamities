@@ -1,0 +1,1178 @@
+{
+  "guadalajara": {
+    "foods": [
+      "birria",
+      "torta ahogada",
+      "carne en su jugo"
+    ],
+    "coffee": "Mexico has a strong coffee culture and produces arabica, notably in southern states.",
+    "wine": "Mexico has a growing wine industry, led by Baja California.",
+    "spirits": [
+      "tequila",
+      "raicilla"
+    ],
+    "cocktails": [
+      "cantarito",
+      "paloma"
+    ]
+  },
+  "buenos-aires": {
+    "foods": [
+      "asado",
+      "empanadas",
+      "milanesa napolitana"
+    ],
+    "coffee": "Historic café culture; Argentina grows limited coffee.",
+    "wine": "Major wine producer; Malbec is the signature.",
+    "spirits": [
+      "fernet",
+      "grappa",
+      "gin"
+    ],
+    "cocktails": [
+      "claricó",
+      "fernet con cola"
+    ]
+  },
+  "santiago": {
+    "foods": [
+      "pastel de choclo",
+      "completo",
+      "empanada de pino"
+    ],
+    "coffee": "Strong urban specialty-coffee culture; Chile is not a major grower.",
+    "wine": "Major wine producer, especially Cabernet Sauvignon, Carménère, and Sauvignon Blanc.",
+    "spirits": [
+      "pisco"
+    ],
+    "cocktails": [
+      "pisco sour",
+      "terremoto"
+    ]
+  },
+  "lima": {
+    "foods": [
+      "ceviche",
+      "lomo saltado",
+      "ají de gallina"
+    ],
+    "coffee": "Peru produces high-quality arabica, including Andean and Amazonian coffees.",
+    "wine": "Peru produces wine, though pisco is more internationally prominent.",
+    "spirits": [
+      "pisco",
+      "Peruvian rum"
+    ],
+    "cocktails": [
+      "pisco sour",
+      "chilcano"
+    ]
+  },
+  "bogota": {
+    "foods": [
+      "ajiaco santafereño",
+      "tamal bogotano",
+      "chocolate santafereño"
+    ],
+    "coffee": "Colombia is a major arabica producer; Bogotá has a deep café culture.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo",
+      "refajo"
+    ]
+  },
+  "mexico-city": {
+    "foods": [
+      "tacos al pastor",
+      "tlacoyos",
+      "chiles en nogada"
+    ],
+    "coffee": "Mexico has a strong coffee culture and produces arabica, notably in southern states.",
+    "wine": "Mexico has a growing wine industry, led by Baja California.",
+    "spirits": [
+      "tequila",
+      "mezcal",
+      "pulque"
+    ],
+    "cocktails": [
+      "paloma",
+      "margarita"
+    ]
+  },
+  "medellin": {
+    "foods": [
+      "bandeja paisa",
+      "arepa antioqueña",
+      "buñuelos"
+    ],
+    "coffee": "Colombia is a major arabica producer; Antioquia is a key coffee region.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente antioqueño",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo",
+      "refajo"
+    ]
+  },
+  "cali": {
+    "foods": [
+      "sancocho de gallina",
+      "chuleta valluna",
+      "abórrajado"
+    ],
+    "coffee": "Colombia is a major arabica producer with an established coffee culture.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "viche"
+    ],
+    "cocktails": [
+      "refajo"
+    ]
+  },
+  "rio-de-janeiro": {
+    "foods": [
+      "feijoada",
+      "biscoito Globo",
+      "bolinho de bacalhau"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer and has a strong café culture.",
+    "wine": "Brazil produces wine, chiefly in the south.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha",
+      "batida"
+    ]
+  },
+  "barranquilla": {
+    "foods": [
+      "arepa de huevo",
+      "butifarra soledeña",
+      "arroz de lisa"
+    ],
+    "coffee": "Colombia is a major arabica producer with an established coffee culture.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "refajo"
+    ]
+  },
+  "sao-paulo": {
+    "foods": [
+      "virado à paulista",
+      "mortadella sandwich",
+      "coxinha"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer; São Paulo is central to its coffee culture.",
+    "wine": "Brazil produces wine, chiefly in the south.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha",
+      "batida"
+    ]
+  },
+  "curitiba": {
+    "foods": [
+      "barreado",
+      "pierogi",
+      "carne de onça"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer and has a strong café culture.",
+    "wine": "Brazil produces wine, chiefly in the south.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha"
+    ]
+  },
+  "caracas": {
+    "foods": [
+      "arepas",
+      "pabellón criollo",
+      "cachapas"
+    ],
+    "coffee": "Venezuela has a long coffee-growing tradition and café culture.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "Venezuelan rum",
+      "cocuy"
+    ],
+    "cocktails": [
+      "cuba libre"
+    ]
+  },
+  "quito": {
+    "foods": [
+      "locro de papa",
+      "llapingachos",
+      "hornado"
+    ],
+    "coffee": "Ecuador produces specialty coffee, especially arabica from the Andes and coast.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "pájaro azul"
+    ],
+    "cocktails": [
+      "canelazo"
+    ]
+  },
+  "montevideo": {
+    "foods": [
+      "chivito",
+      "asado",
+      "torta frita"
+    ],
+    "coffee": "Strong café and mate culture; Uruguay is not a significant coffee producer.",
+    "wine": "Established wine producer, especially Tannat.",
+    "spirits": [
+      "grappa",
+      "caña"
+    ],
+    "cocktails": [
+      "medio y medio"
+    ]
+  },
+  "asuncion": {
+    "foods": [
+      "sopa paraguaya",
+      "chipa",
+      "mbejú"
+    ],
+    "coffee": "Coffee is consumed widely but Paraguay is not a major producer.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "caña paraguaya"
+    ],
+    "cocktails": [
+      "tereré ruso"
+    ]
+  },
+  "la-paz": {
+    "foods": [
+      "salteñas",
+      "plato paceño",
+      "anticuchos"
+    ],
+    "coffee": "Bolivia produces specialty coffee in the Yungas and other highland foothills.",
+    "wine": "Bolivia produces wine, principally in the Tarija region.",
+    "spirits": [
+      "singani"
+    ],
+    "cocktails": [
+      "chuflay",
+      "yungueñito"
+    ]
+  },
+  "santa-cruz-de-la-sierra": {
+    "foods": [
+      "majadito",
+      "locro carretero",
+      "cuñapé"
+    ],
+    "coffee": "Bolivia produces specialty coffee in the Yungas and other highland foothills.",
+    "wine": "Bolivia produces wine, principally in the Tarija region.",
+    "spirits": [
+      "singani"
+    ],
+    "cocktails": [
+      "chuflay"
+    ]
+  },
+  "cochabamba": {
+    "foods": [
+      "pique macho",
+      "silpancho",
+      "chicharrón cochabambino"
+    ],
+    "coffee": "Bolivia produces specialty coffee in the Yungas and other highland foothills.",
+    "wine": "Bolivia produces wine, principally in the Tarija region.",
+    "spirits": [
+      "singani"
+    ],
+    "cocktails": [
+      "chuflay"
+    ]
+  },
+  "san-salvador": {
+    "foods": [
+      "pupusas",
+      "yuca frita con chicharrón",
+      "panes con pollo"
+    ],
+    "coffee": "El Salvador is a notable arabica producer with a strong coffee culture.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "chaparro",
+      "tic tac",
+      "rum"
+    ],
+    "cocktails": []
+  },
+  "cuenca": {
+    "foods": [
+      "mote pillo",
+      "cuy asado",
+      "cascaritas"
+    ],
+    "coffee": "Ecuador produces specialty coffee, especially arabica from the Andes and coast.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "pájaro azul"
+    ],
+    "cocktails": [
+      "canelazo"
+    ]
+  },
+  "arequipa": {
+    "foods": [
+      "rocoto relleno",
+      "adobo arequipeño",
+      "ocopa"
+    ],
+    "coffee": "Peru produces high-quality arabica, including Andean and Amazonian coffees.",
+    "wine": "Peru produces wine, though pisco is more internationally prominent.",
+    "spirits": [
+      "pisco"
+    ],
+    "cocktails": [
+      "pisco sour",
+      "chilcano"
+    ]
+  },
+  "puebla": {
+    "foods": [
+      "mole poblano",
+      "cemitas",
+      "chalupas"
+    ],
+    "coffee": "Mexico has a strong coffee culture and produces arabica, notably in southern states.",
+    "wine": "Mexico has a growing wine industry, led by Baja California.",
+    "spirits": [
+      "tequila",
+      "mezcal"
+    ],
+    "cocktails": [
+      "margarita",
+      "paloma"
+    ]
+  },
+  "salvador": {
+    "foods": [
+      "acarajé",
+      "moqueca baiana",
+      "vatapá"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer and has a strong café culture.",
+    "wine": "Brazil produces wine, chiefly in the south.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha",
+      "batida"
+    ]
+  },
+  "cartagena": {
+    "foods": [
+      "arepa de huevo",
+      "posta negra cartagenera",
+      "cazuela de mariscos"
+    ],
+    "coffee": "Colombia is a major arabica producer with an established coffee culture.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "Colombian rum"
+    ],
+    "cocktails": [
+      "refajo"
+    ]
+  },
+  "cusco": {
+    "foods": [
+      "cuy al horno",
+      "chiri uchu",
+      "alpaca steak"
+    ],
+    "coffee": "Peru produces high-quality arabica, including Andean and Amazonian coffees.",
+    "wine": "Peru produces wine, though pisco is more internationally prominent.",
+    "spirits": [
+      "pisco"
+    ],
+    "cocktails": [
+      "pisco sour",
+      "chilcano"
+    ]
+  },
+  "trujillo": {
+    "foods": [
+      "ceviche norteño",
+      "shambar",
+      "cabrito a la norteña"
+    ],
+    "coffee": "Peru produces high-quality arabica, including Andean and Amazonian coffees.",
+    "wine": "Peru produces wine, though pisco is more internationally prominent.",
+    "spirits": [
+      "pisco"
+    ],
+    "cocktails": [
+      "pisco sour",
+      "chilcano"
+    ]
+  },
+  "bucaramanga": {
+    "foods": [
+      "hormigas culonas",
+      "carne oreada",
+      "arepa santandereana"
+    ],
+    "coffee": "Colombia is a major arabica producer with an established coffee culture.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo",
+      "refajo"
+    ]
+  },
+  "pereira": {
+    "foods": [
+      "bandeja paisa",
+      "arepa de chócolo",
+      "sancocho"
+    ],
+    "coffee": "In the Coffee Axis; Colombia is a major arabica producer.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo",
+      "refajo"
+    ]
+  },
+  "san-jose": {
+    "foods": [
+      "gallo pinto",
+      "casado",
+      "olla de carne"
+    ],
+    "coffee": "Costa Rica is a renowned high-quality arabica producer.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "guaro"
+    ],
+    "cocktails": [
+      "chiliguaro"
+    ]
+  },
+  "cordoba": {
+    "foods": [
+      "lomito cordobés",
+      "choripán",
+      "empanadas cordobesas"
+    ],
+    "coffee": "Strong café culture; Argentina grows limited coffee.",
+    "wine": "Major wine producer; Córdoba also has emerging vineyards.",
+    "spirits": [
+      "fernet",
+      "grappa"
+    ],
+    "cocktails": [
+      "fernet con cola"
+    ]
+  },
+  "manaus": {
+    "foods": [
+      "tacacá",
+      "tambaqui assado",
+      "pirarucu"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer and has a strong café culture.",
+    "wine": "Brazil produces wine, chiefly in the south.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha"
+    ]
+  },
+  "belo-horizonte": {
+    "foods": [
+      "pão de queijo",
+      "feijão tropeiro",
+      "frango com quiabo"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer; Minas Gerais is a major producing state.",
+    "wine": "Brazil produces wine, chiefly in the south.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha"
+    ]
+  },
+  "florianopolis": {
+    "foods": [
+      "sequência de camarão",
+      "oysters",
+      "pirão de peixe"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer and has a strong café culture.",
+    "wine": "Brazil produces wine, chiefly in the south.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha"
+    ]
+  },
+  "fortaleza": {
+    "foods": [
+      "carne de sol",
+      "baião de dois",
+      "peixada cearense"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer and has a strong café culture.",
+    "wine": "Brazil produces wine, chiefly in the south.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha"
+    ]
+  },
+  "recife": {
+    "foods": [
+      "bolo de rolo",
+      "caldinho de sururu",
+      "carne de sol"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer and has a strong café culture.",
+    "wine": "Brazil produces wine, chiefly in the south.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha"
+    ]
+  },
+  "merida": {
+    "foods": [
+      "cochinita pibil",
+      "papadzules",
+      "sopa de lima"
+    ],
+    "coffee": "Mexico has a strong coffee culture and produces arabica, notably in southern states.",
+    "wine": "Mexico has a growing wine industry, led by Baja California.",
+    "spirits": [
+      "xtabentún",
+      "balché"
+    ],
+    "cocktails": [
+      "margarita",
+      "paloma"
+    ]
+  },
+  "leon": {
+    "foods": [
+      "guacamayas",
+      "enchiladas mineras",
+      "cecina"
+    ],
+    "coffee": "Mexico has a strong coffee culture and produces arabica, notably in southern states.",
+    "wine": "Mexico has a growing wine industry, led by Baja California.",
+    "spirits": [
+      "tequila",
+      "mezcal"
+    ],
+    "cocktails": [
+      "margarita",
+      "paloma"
+    ]
+  },
+  "tegucigalpa": {
+    "foods": [
+      "baleadas",
+      "sopa de caracol",
+      "montucas"
+    ],
+    "coffee": "Honduras is a major Central American arabica producer.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "guaro",
+      "rum"
+    ],
+    "cocktails": [
+      "guifiti"
+    ]
+  },
+  "guatemala-city": {
+    "foods": [
+      "pepián",
+      "kak’ik",
+      "chuchitos"
+    ],
+    "coffee": "Guatemala is a major specialty arabica producer.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "Guatemalan rum",
+      "cusha"
+    ],
+    "cocktails": [
+      "mojito guatemalteco"
+    ]
+  },
+  "managua": {
+    "foods": [
+      "nacatamal",
+      "vigorón",
+      "gallo pinto"
+    ],
+    "coffee": "Nicaragua is a notable arabica producer.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "rum",
+      "guaro"
+    ],
+    "cocktails": [
+      "macuá"
+    ]
+  },
+  "san-pedro-sula": {
+    "foods": [
+      "baleadas",
+      "carne asada",
+      "sopa de caracol"
+    ],
+    "coffee": "Honduras is a major Central American arabica producer.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "guaro",
+      "rum"
+    ],
+    "cocktails": [
+      "guifiti"
+    ]
+  },
+  "valparaiso": {
+    "foods": [
+      "chorrillana",
+      "seafood empanadas",
+      "congrio frito"
+    ],
+    "coffee": "Strong urban specialty-coffee culture; Chile is not a major grower.",
+    "wine": "Major wine producer, especially Cabernet Sauvignon, Carménère, and Sauvignon Blanc.",
+    "spirits": [
+      "pisco"
+    ],
+    "cocktails": [
+      "pisco sour",
+      "terremoto"
+    ]
+  },
+  "concepcion": {
+    "foods": [
+      "humitas",
+      "curanto",
+      "empanada de pino"
+    ],
+    "coffee": "Strong urban specialty-coffee culture; Chile is not a major grower.",
+    "wine": "Major wine producer; the nearby Biobío region makes cool-climate wines.",
+    "spirits": [
+      "pisco"
+    ],
+    "cocktails": [
+      "pisco sour",
+      "terremoto"
+    ]
+  },
+  "mendoza": {
+    "foods": [
+      "asado",
+      "empanadas mendocinas",
+      "chivito"
+    ],
+    "coffee": "Strong café culture; Argentina grows limited coffee.",
+    "wine": "Argentina’s principal wine region, renowned for Malbec.",
+    "spirits": [
+      "grappa",
+      "gin"
+    ],
+    "cocktails": [
+      "claricó",
+      "fernet con cola"
+    ]
+  },
+  "porto-alegre": {
+    "foods": [
+      "churrasco gaúcho",
+      "arroz de carreteiro",
+      "xis"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer and has a strong café culture.",
+    "wine": "Brazil produces wine; Rio Grande do Sul is its principal wine region.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha"
+    ]
+  },
+  "panama-city": {
+    "foods": [
+      "sancocho panameño",
+      "arroz con pollo",
+      "carimañolas"
+    ],
+    "coffee": "Panama produces exceptional specialty coffee, notably Geisha from Boquete.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "seco herrerano",
+      "rum"
+    ],
+    "cocktails": [
+      "chichita panameña"
+    ]
+  },
+  "sucre": {
+    "foods": [
+      "chorizo chuquisaqueño",
+      "mondongo chuquisaqueño",
+      "salteñas"
+    ],
+    "coffee": "Bolivia produces specialty coffee in the Yungas and other highland foothills.",
+    "wine": "Bolivia produces wine, principally in the Tarija region.",
+    "spirits": [
+      "singani"
+    ],
+    "cocktails": [
+      "chuflay"
+    ]
+  },
+  "ibague": {
+    "foods": [
+      "lechona tolimense",
+      "tamal tolimense",
+      "viudo de pescado"
+    ],
+    "coffee": "Colombia is a major arabica producer with an established coffee culture.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo",
+      "refajo"
+    ]
+  },
+  "santa-marta": {
+    "foods": [
+      "cayeye",
+      "fried fish with coconut rice",
+      "arepa de huevo"
+    ],
+    "coffee": "Colombia is a major arabica producer; the Sierra Nevada also grows coffee.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "Colombian rum"
+    ],
+    "cocktails": [
+      "canelazo",
+      "refajo"
+    ]
+  },
+  "chiclayo": {
+    "foods": [
+      "arroz con pato",
+      "seco de cabrito",
+      "tortilla de raya"
+    ],
+    "coffee": "Peru produces high-quality arabica, including Andean and Amazonian coffees.",
+    "wine": "Peru produces wine, though pisco is more internationally prominent.",
+    "spirits": [
+      "pisco"
+    ],
+    "cocktails": [
+      "pisco sour",
+      "chilcano"
+    ]
+  },
+  "piura": {
+    "foods": [
+      "seco de chavelo",
+      "malarrabia",
+      "ceviche piurano"
+    ],
+    "coffee": "Peru produces high-quality arabica, including Andean and Amazonian coffees.",
+    "wine": "Peru produces wine, though pisco is more internationally prominent.",
+    "spirits": [
+      "pisco"
+    ],
+    "cocktails": [
+      "pisco sour",
+      "chilcano"
+    ]
+  },
+  "iquitos": {
+    "foods": [
+      "juanes",
+      "tacacho con cecina",
+      "patarashca"
+    ],
+    "coffee": "Peru produces high-quality arabica, including Andean and Amazonian coffees.",
+    "wine": "Peru produces wine, though pisco is more internationally prominent.",
+    "spirits": [
+      "pisco",
+      "aguardiente de caña"
+    ],
+    "cocktails": [
+      "pisco sour",
+      "chilcano"
+    ]
+  },
+  "chimbote": {
+    "foods": [
+      "ceviche",
+      "jalea",
+      "sudado de pescado"
+    ],
+    "coffee": "Peru produces high-quality arabica, including Andean and Amazonian coffees.",
+    "wine": "Peru produces wine, though pisco is more internationally prominent.",
+    "spirits": [
+      "pisco"
+    ],
+    "cocktails": [
+      "pisco sour",
+      "chilcano"
+    ]
+  },
+  "guayaquil": {
+    "foods": [
+      "encebollado",
+      "bolón de verde",
+      "seco de pollo"
+    ],
+    "coffee": "Ecuador produces specialty coffee, especially arabica from the Andes and coast.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo"
+    ]
+  },
+  "santo-domingo": {
+    "foods": [
+      "tilapia asada",
+      "bolón de verde"
+    ],
+    "coffee": "Ecuador produces specialty coffee, especially arabica from the Andes and coast.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo"
+    ]
+  },
+  "manta": {
+    "foods": [
+      "ceviche manabita",
+      "corviche",
+      "viche manabita"
+    ],
+    "coffee": "Ecuador produces specialty coffee, especially arabica from the Andes and coast.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo"
+    ]
+  },
+  "cucuta": {
+    "foods": [
+      "mute santandereano",
+      "pastel de garbanzo",
+      "arepa ocañera"
+    ],
+    "coffee": "Colombia is a major arabica producer with an established coffee culture.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo",
+      "refajo"
+    ]
+  },
+  "manizales": {
+    "foods": [
+      "bandeja paisa",
+      "arepa de chócolo",
+      "sancocho"
+    ],
+    "coffee": "In the Coffee Axis; Colombia is a major arabica producer.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo",
+      "refajo"
+    ]
+  },
+  "villavicencio": {
+    "foods": [
+      "mamona",
+      "hayacas",
+      "arroz llanero"
+    ],
+    "coffee": "Colombia is a major arabica producer with an established coffee culture.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo",
+      "refajo"
+    ]
+  },
+  "pasto": {
+    "foods": [
+      "cuy asado",
+      "empanadas de añejo",
+      "helado de paila"
+    ],
+    "coffee": "Colombia is a major arabica producer; Nariño is a celebrated coffee origin.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "chapil",
+      "aguardiente"
+    ],
+    "cocktails": [
+      "canelazo"
+    ]
+  },
+  "monteria": {
+    "foods": [
+      "mote de queso",
+      "bocachico frito",
+      "suero costeño"
+    ],
+    "coffee": "Colombia is a major arabica producer with an established coffee culture.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo",
+      "refajo"
+    ]
+  },
+  "valledupar": {
+    "foods": [
+      "sancocho vallenato",
+      "arepa de queso"
+    ],
+    "coffee": "Colombia is a major arabica producer with an established coffee culture.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo",
+      "refajo"
+    ]
+  },
+  "armenia": {
+    "foods": [
+      "bandeja paisa",
+      "sancocho",
+      "arepa de chócolo"
+    ],
+    "coffee": "In the Coffee Axis; Colombia is a major arabica producer.",
+    "wine": "Not a wine-producing country at scale.",
+    "spirits": [
+      "aguardiente",
+      "rum"
+    ],
+    "cocktails": [
+      "canelazo",
+      "refajo"
+    ]
+  },
+  "oaxaca": {
+    "foods": [
+      "tlayudas",
+      "mole negro",
+      "memelas"
+    ],
+    "coffee": "Oaxaca is an important Mexican specialty-coffee region.",
+    "wine": "Mexico has a growing wine industry, led by Baja California.",
+    "spirits": [
+      "mezcal"
+    ],
+    "cocktails": [
+      "mezcal negroni",
+      "margarita"
+    ]
+  },
+  "monterrey": {
+    "foods": [
+      "cabrito",
+      "machacado con huevo",
+      "carne asada"
+    ],
+    "coffee": "Mexico has a strong coffee culture and produces arabica, notably in southern states.",
+    "wine": "Mexico has a growing wine industry, led by Baja California.",
+    "spirits": [
+      "tequila",
+      "mezcal"
+    ],
+    "cocktails": [
+      "margarita",
+      "paloma"
+    ]
+  },
+  "puerto-vallarta": {
+    "foods": [
+      "pescado zarandeado",
+      "ceviche",
+      "birria"
+    ],
+    "coffee": "Mexico has a strong coffee culture and produces arabica, notably in southern states.",
+    "wine": "Mexico has a growing wine industry, led by Baja California.",
+    "spirits": [
+      "tequila",
+      "raicilla"
+    ],
+    "cocktails": [
+      "cantarito",
+      "paloma"
+    ]
+  },
+  "mazatlan": {
+    "foods": [
+      "aguachile",
+      "tacos gobernador",
+      "pescado zarandeado"
+    ],
+    "coffee": "Mexico has a strong coffee culture and produces arabica, notably in southern states.",
+    "wine": "Mexico has a growing wine industry, led by Baja California.",
+    "spirits": [
+      "tequila",
+      "mezcal"
+    ],
+    "cocktails": [
+      "margarita",
+      "paloma"
+    ]
+  },
+  "veracruz": {
+    "foods": [
+      "huachinango a la veracruzana",
+      "arroz a la tumbada",
+      "picadas"
+    ],
+    "coffee": "Veracruz is a major Mexican coffee-growing state with a strong café tradition.",
+    "wine": "Mexico has a growing wine industry, led by Baja California.",
+    "spirits": [
+      "tequila",
+      "mezcal"
+    ],
+    "cocktails": [
+      "margarita",
+      "paloma"
+    ]
+  },
+  "belem": {
+    "foods": [
+      "tacacá",
+      "pato no tucupi",
+      "maniçoba"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer and has a strong café culture.",
+    "wine": "Brazil produces wine, chiefly in the south.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha"
+    ]
+  },
+  "vitoria": {
+    "foods": [
+      "moqueca capixaba",
+      "torta capixaba",
+      "caranguejada"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer; Espírito Santo is a major robusta producer.",
+    "wine": "Brazil produces wine, chiefly in the south.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha"
+    ]
+  },
+  "joao-pessoa": {
+    "foods": [
+      "tapioca",
+      "carne de sol",
+      "rubacão"
+    ],
+    "coffee": "Brazil is the world’s largest coffee producer and has a strong café culture.",
+    "wine": "Brazil produces wine, chiefly in the south.",
+    "spirits": [
+      "cachaça"
+    ],
+    "cocktails": [
+      "caipirinha"
+    ]
+  },
+  "oruro": {
+    "foods": [
+      "charquekan",
+      "sopa de maní",
+      "api con pastel"
+    ],
+    "coffee": "Bolivia produces specialty coffee in the Yungas and other highland foothills.",
+    "wine": "Bolivia produces wine, principally in the Tarija region.",
+    "spirits": [
+      "singani"
+    ],
+    "cocktails": [
+      "chuflay"
+    ]
+  }
+}

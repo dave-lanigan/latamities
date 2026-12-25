@@ -3,12 +3,15 @@ import { fileURLToPath } from 'node:url'
 import { dirname, resolve } from 'node:path'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const profilesPath = resolve(root, 'data/city-profiles.ts')
-const source = await readFile(profilesPath, 'utf8')
+const corePath = resolve(root, 'data/sections/core.json')
+const placesPath = resolve(root, 'data/sections/places.json')
+const coreCities = JSON.parse(await readFile(corePath, 'utf8'))
+const existingPlaces = JSON.parse(await readFile(placesPath, 'utf8'))
 const shouldWrite = process.argv.includes('--write')
-const cities = [...source.matchAll(/name: '([^']+)',\n\s+country: '([^']+)'/g)].map(([, name, country]) => ({ name, country }))
 const selectedCity = process.argv.includes('--city') ? process.argv[process.argv.indexOf('--city') + 1] : null
-const selected = selectedCity ? cities.filter((city) => city.name.toLowerCase() === selectedCity.toLowerCase()) : cities
+const selected = selectedCity
+  ? coreCities.filter((city) => city.name.toLowerCase() === selectedCity.toLowerCase() || city.id === selectedCity.toLowerCase())
+  : coreCities
 
 if (!selected.length) throw new Error('No matching cities found')
 
@@ -28,7 +31,10 @@ for (const city of selected) {
   await wait(300)
 }
 
-if (shouldWrite) await writeFile(profilesPath, applyUpdates(source, updates))
+if (shouldWrite) {
+  const nextPlaces = applyUpdates(existingPlaces, updates)
+  await writeFile(placesPath, `${JSON.stringify(nextPlaces, null, 2)}\n`)
+}
 
 async function fetchPlaces(city) {
   const path = `/discovery/sitemap/${slug(city.country)}/${slug(city.name)}`
@@ -80,32 +86,30 @@ async function fetchPage(path, offset, resultsPerPage) {
   return { places, total: Number(totalText) || places.length }
 }
 
-function applyUpdates(currentSource, updates) {
-  let nextSource = currentSource
+function applyUpdates(currentPlaces, updates) {
+  const nextPlaces = structuredClone(currentPlaces)
 
   for (const update of updates) {
-    const cityPattern = new RegExp(`(  (?:'${escapeRegExp(update.name)}'|${escapeRegExp(update.name)}): \\{[\\s\\S]*?\\n  \\},)(?=\\n  (?:'|[A-Z])|\\n\\nconst orderedProfiles)`) 
-    const cityMatch = nextSource.match(cityPattern)
-    if (!cityMatch) continue
-
-    let cityBlock = cityMatch[1]
-    cityBlock = updatePlaceList(cityBlock, 'restaurants', update.restaurants)
-    cityBlock = updatePlaceList(cityBlock, 'bars', update.bars)
-    nextSource = nextSource.replace(cityMatch[1], cityBlock)
+    const entry = { ...(nextPlaces[update.id] ?? {}) }
+    if (update.restaurants.length) {
+      entry.restaurants = update.restaurants.map(toPlaceEntry)
+    }
+    if (update.bars.length) {
+      entry.bars = update.bars.map(toPlaceEntry)
+    }
+    if (Object.keys(entry).length) {
+      nextPlaces[update.id] = entry
+    }
   }
 
-  return nextSource
+  return nextPlaces
 }
 
-function updatePlaceList(cityBlock, key, places) {
-  if (!places.length) return cityBlock
-
-  const property = `      ${key}: [\n${places.map(formatPlace).join(',\n')}\n      ],\n`
-  const existing = new RegExp(`      ${key}: \\[[\\s\\S]*?\\n      \\],\\n`)
-
-  if (existing.test(cityBlock)) return cityBlock.replace(existing, property)
-
-  return cityBlock.replace(/(      timeToNature: [^\n,]+),?\n/, `$1,\n${property}`)
+function toPlaceEntry(place) {
+  const entry = { name: place.name }
+  if (place.note) entry.note = place.note
+  entry.link = place.link
+  return entry
 }
 
 function uniquePlaces(places) {
@@ -118,27 +122,12 @@ function uniquePlaces(places) {
   })
 }
 
-function formatPlace(place) {
-  const fields = [`name: '${escapeString(place.name)}'`]
-  if (place.note) fields.push(`note: '${escapeString(place.note)}'`)
-  fields.push(`link: '${escapeString(place.link)}'`)
-  return `        { ${fields.join(', ')} }`
-}
-
 function slug(value) {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 }
 
 function decodeHtml(value) {
   return value.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#39;', "'")
-}
-
-function escapeString(value) {
-  return value.replaceAll('\\', '\\\\').replaceAll("'", "\\'")
-}
-
-function escapeRegExp(value) {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 }
 
 function wait(ms) {

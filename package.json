@@ -8,6 +8,7 @@
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
+    "cities:validate": "bun scripts/validate-cities.mjs",
     "airbnb:averages": "bun scripts/update-airbnb-averages.mjs",
     "50-best:update": "bun scripts/update-50-best.mjs --write",
     "neighborhoods:update": "bun scripts/update-neighborhood-boundaries.mjs --write"

@@ -1,0 +1,367 @@
+{
+  "guadalajara": {
+    "downloadMbps": 128,
+    "uploadMbps": 46,
+    "latencyMs": 18
+  },
+  "buenos-aires": {
+    "downloadMbps": 182,
+    "uploadMbps": 79,
+    "latencyMs": 14
+  },
+  "santiago": {
+    "downloadMbps": 240,
+    "uploadMbps": 140,
+    "latencyMs": 12
+  },
+  "lima": {
+    "downloadMbps": 156,
+    "uploadMbps": 72,
+    "latencyMs": 20
+  },
+  "bogota": {
+    "downloadMbps": 143,
+    "uploadMbps": 64,
+    "latencyMs": 19
+  },
+  "mexico-city": {
+    "downloadMbps": 178,
+    "uploadMbps": 78,
+    "latencyMs": 16
+  },
+  "medellin": {
+    "downloadMbps": 170,
+    "uploadMbps": 78,
+    "latencyMs": 17
+  },
+  "cali": {
+    "downloadMbps": 207,
+    "uploadMbps": 44,
+    "latencyMs": 24
+  },
+  "rio-de-janeiro": {
+    "downloadMbps": 153,
+    "uploadMbps": 98,
+    "latencyMs": 15
+  },
+  "barranquilla": {
+    "downloadMbps": 214,
+    "uploadMbps": 35,
+    "latencyMs": 27
+  },
+  "sao-paulo": {
+    "downloadMbps": 184,
+    "uploadMbps": 116,
+    "latencyMs": 11
+  },
+  "curitiba": {
+    "downloadMbps": 205,
+    "uploadMbps": 92,
+    "latencyMs": 12
+  },
+  "caracas": {
+    "downloadMbps": 62,
+    "uploadMbps": 24,
+    "latencyMs": 38
+  },
+  "quito": {
+    "downloadMbps": 118,
+    "uploadMbps": 51,
+    "latencyMs": 23
+  },
+  "montevideo": {
+    "downloadMbps": 230,
+    "uploadMbps": 127,
+    "latencyMs": 10
+  },
+  "asuncion": {
+    "downloadMbps": 102,
+    "uploadMbps": 37,
+    "latencyMs": 28
+  },
+  "la-paz": {
+    "downloadMbps": 78,
+    "uploadMbps": 29,
+    "latencyMs": 31
+  },
+  "santa-cruz-de-la-sierra": {
+    "downloadMbps": 88,
+    "uploadMbps": 33,
+    "latencyMs": 29
+  },
+  "cochabamba": {
+    "downloadMbps": 86,
+    "uploadMbps": 31,
+    "latencyMs": 30
+  },
+  "san-salvador": {
+    "downloadMbps": 188,
+    "uploadMbps": 91,
+    "latencyMs": 14
+  },
+  "cuenca": {
+    "downloadMbps": 82,
+    "uploadMbps": 30,
+    "latencyMs": 28
+  },
+  "arequipa": {
+    "downloadMbps": 95,
+    "uploadMbps": 36,
+    "latencyMs": 26
+  },
+  "puebla": {
+    "downloadMbps": 135,
+    "uploadMbps": 52,
+    "latencyMs": 19
+  },
+  "salvador": {
+    "downloadMbps": 148,
+    "uploadMbps": 62,
+    "latencyMs": 22
+  },
+  "cartagena": {
+    "downloadMbps": 98,
+    "uploadMbps": 38,
+    "latencyMs": 25
+  },
+  "cusco": {
+    "downloadMbps": 72,
+    "uploadMbps": 26,
+    "latencyMs": 32
+  },
+  "trujillo": {
+    "downloadMbps": 88,
+    "uploadMbps": 32,
+    "latencyMs": 29
+  },
+  "bucaramanga": {
+    "downloadMbps": 118,
+    "uploadMbps": 45,
+    "latencyMs": 22
+  },
+  "pereira": {
+    "downloadMbps": 105,
+    "uploadMbps": 40,
+    "latencyMs": 23
+  },
+  "san-jose": {
+    "downloadMbps": 162,
+    "uploadMbps": 74,
+    "latencyMs": 18
+  },
+  "cordoba": {
+    "downloadMbps": 155,
+    "uploadMbps": 68,
+    "latencyMs": 16
+  },
+  "manaus": {
+    "downloadMbps": 132,
+    "uploadMbps": 55,
+    "latencyMs": 24
+  },
+  "belo-horizonte": {
+    "downloadMbps": 182,
+    "uploadMbps": 102,
+    "latencyMs": 13
+  },
+  "florianopolis": {
+    "downloadMbps": 195,
+    "uploadMbps": 88,
+    "latencyMs": 14
+  },
+  "fortaleza": {
+    "downloadMbps": 158,
+    "uploadMbps": 68,
+    "latencyMs": 20
+  },
+  "recife": {
+    "downloadMbps": 152,
+    "uploadMbps": 64,
+    "latencyMs": 21
+  },
+  "merida": {
+    "downloadMbps": 120,
+    "uploadMbps": 48,
+    "latencyMs": 20
+  },
+  "leon": {
+    "downloadMbps": 125,
+    "uploadMbps": 48,
+    "latencyMs": 19
+  },
+  "tegucigalpa": {
+    "downloadMbps": 72,
+    "uploadMbps": 28,
+    "latencyMs": 34
+  },
+  "guatemala-city": {
+    "downloadMbps": 92,
+    "uploadMbps": 35,
+    "latencyMs": 30
+  },
+  "managua": {
+    "downloadMbps": 65,
+    "uploadMbps": 24,
+    "latencyMs": 38
+  },
+  "san-pedro-sula": {
+    "downloadMbps": 78,
+    "uploadMbps": 30,
+    "latencyMs": 33
+  },
+  "valparaiso": {
+    "downloadMbps": 195,
+    "uploadMbps": 105,
+    "latencyMs": 13
+  },
+  "concepcion": {
+    "downloadMbps": 185,
+    "uploadMbps": 95,
+    "latencyMs": 14
+  },
+  "mendoza": {
+    "downloadMbps": 148,
+    "uploadMbps": 62,
+    "latencyMs": 17
+  },
+  "porto-alegre": {
+    "downloadMbps": 183,
+    "uploadMbps": 105,
+    "latencyMs": 13
+  },
+  "panama-city": {
+    "downloadMbps": 195,
+    "uploadMbps": 90,
+    "latencyMs": 16
+  },
+  "sucre": {
+    "downloadMbps": 55,
+    "uploadMbps": 28,
+    "latencyMs": 28
+  },
+  "ibague": {
+    "downloadMbps": 165,
+    "uploadMbps": 80,
+    "latencyMs": 18
+  },
+  "santa-marta": {
+    "downloadMbps": 145,
+    "uploadMbps": 70,
+    "latencyMs": 20
+  },
+  "chiclayo": {
+    "downloadMbps": 120,
+    "uploadMbps": 55,
+    "latencyMs": 22
+  },
+  "piura": {
+    "downloadMbps": 130,
+    "uploadMbps": 60,
+    "latencyMs": 21
+  },
+  "iquitos": {
+    "downloadMbps": 85,
+    "uploadMbps": 35,
+    "latencyMs": 45
+  },
+  "chimbote": {
+    "downloadMbps": 110,
+    "uploadMbps": 50,
+    "latencyMs": 23
+  },
+  "guayaquil": {
+    "downloadMbps": 200,
+    "uploadMbps": 95,
+    "latencyMs": 15
+  },
+  "santo-domingo": {
+    "downloadMbps": 95,
+    "uploadMbps": 45,
+    "latencyMs": 26
+  },
+  "manta": {
+    "downloadMbps": 130,
+    "uploadMbps": 60,
+    "latencyMs": 19
+  },
+  "cucuta": {
+    "downloadMbps": 155,
+    "uploadMbps": 70,
+    "latencyMs": 17
+  },
+  "manizales": {
+    "downloadMbps": 175,
+    "uploadMbps": 80,
+    "latencyMs": 16
+  },
+  "villavicencio": {
+    "downloadMbps": 160,
+    "uploadMbps": 75,
+    "latencyMs": 18
+  },
+  "pasto": {
+    "downloadMbps": 130,
+    "uploadMbps": 60,
+    "latencyMs": 20
+  },
+  "monteria": {
+    "downloadMbps": 140,
+    "uploadMbps": 65,
+    "latencyMs": 19
+  },
+  "valledupar": {
+    "downloadMbps": 135,
+    "uploadMbps": 62,
+    "latencyMs": 21
+  },
+  "armenia": {
+    "downloadMbps": 170,
+    "uploadMbps": 78,
+    "latencyMs": 17
+  },
+  "oaxaca": {
+    "downloadMbps": 92,
+    "uploadMbps": 36,
+    "latencyMs": 27
+  },
+  "monterrey": {
+    "downloadMbps": 170,
+    "uploadMbps": 72,
+    "latencyMs": 17
+  },
+  "puerto-vallarta": {
+    "downloadMbps": 115,
+    "uploadMbps": 42,
+    "latencyMs": 24
+  },
+  "mazatlan": {
+    "downloadMbps": 105,
+    "uploadMbps": 38,
+    "latencyMs": 25
+  },
+  "veracruz": {
+    "downloadMbps": 110,
+    "uploadMbps": 40,
+    "latencyMs": 24
+  },
+  "belem": {
+    "downloadMbps": 125,
+    "uploadMbps": 48,
+    "latencyMs": 25
+  },
+  "vitoria": {
+    "downloadMbps": 165,
+    "uploadMbps": 72,
+    "latencyMs": 18
+  },
+  "joao-pessoa": {
+    "downloadMbps": 140,
+    "uploadMbps": 58,
+    "latencyMs": 22
+  },
+  "oruro": {
+    "downloadMbps": 60,
+    "uploadMbps": 30,
+    "latencyMs": 32
+  }
+}

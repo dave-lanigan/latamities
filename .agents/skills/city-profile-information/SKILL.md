@@ -1,54 +1,200 @@
 ---
 name: city-profile-information
-description: This skill is meant to assist an agent in adding or updating a city to the application. It will take in a city name and return a confirmation message once the city has been added successfully.
+description: Add a new city to LatAmities, update an existing city, or batch-update a single city section across cities. Guides research requirements, exact section JSON schemas under data/sections/, sourced service coverage, OSM neighborhood boundaries, 50 Best dining updates, template section changes, and mandatory validation. Use whenever the user asks to add a city, update city data, refresh a section (internet, climate, stays, restaurants, airports, coworking, outdoors), or modify the city page template.
 ---
 
-## About section
+# LatAmities City Management Skill
 
-When gathering information be sure to search for information about the following:
+Use this skill whenever adding a new city, updating an existing city, updating a single section across multiple cities, or modifying a city template section.
 
-- top local foods its known for
-- if the country is a coffee producer
-- if the country is a wine producer
-- any local types of liquor or spirits that are produced
-- any well know cocktails that originate in the city
+## Architecture Map (Section-First Layout)
 
-## Internet speed.
+Every city is identified by a **unique lowercase kebab-case slug** (`cityId`, e.g., `buenos-aires`, `mexico-city`, `santa-cruz-de-la-sierra`). All data files under `data/sections/` are keyed by this slug and assembled automatically by `data/city-profiles.ts` and `data/city-view-model.ts`.
 
-When adding internet speed the first place to check is speedtest.net. If the city can be found there use the data from that site.
+| Section | Data File | Required? | UI Component |
+| --- | --- | --- | --- |
+| Identity & Map Pin | `data/sections/core.json` (ordered array) | Yes | `app/components/CityExplorer.vue` |
+| About | `data/sections/about.json` | Yes | `app/components/city/sections/AboutSection.vue` |
+| Food & Drink Identity | `data/sections/food-and-drink.json` | Recommended | `app/components/city/sections/AboutSection.vue` |
+| Neighborhoods & Stays | `data/sections/stays.json` | Yes | `app/components/city/sections/StaysSection.vue` |
+| Flights & Airport | `data/sections/airports.json` | Yes | `app/components/city/sections/FlightsSection.vue` |
+| Internet Speed | `data/sections/internet.json` | Yes | `app/components/city/sections/WorkSection.vue` |
+| Work, Coworking & Gyms | `data/sections/work.json` | Yes (`coworking`/`gyms` optional) | `WorkSection.vue`, `AmenitiesSection.vue` |
+| Ride Sharing & Delivery | `data/city-services.ts` | Yes (verified HTTPS source) | `app/components/city/sections/ServicesSection.vue` |
+| Restaurants, Cafes, Bars, Attractions | `data/sections/places.json` | Optional | `PlaceListSection.vue`, `AttractionsSection.vue` |
+| Climate & Nature | `data/sections/climate.json` | Yes | `app/components/city/sections/ClimateSection.vue` |
+| Outdoor Activities | `data/sections/outdoors.json` | Optional | `app/components/city/sections/ClimateSection.vue` |
+| Money & Exchange | `data/country-finance.ts` | Country-level (optional) | `app/components/city/sections/MoneySection.vue` |
+| Housing Prices (Airbnb) | `data/airbnb-snapshots/*.json` | Script-generated | `StaysSection.vue`, `CityPreviewBubble.vue` |
+| Neighborhood Polygons | `data/neighborhood-boundaries/<slug>.geojson` + `index.json` | When exact OSM polygon exists | `AboutSection.vue` via `/api/city-map` |
+| Fallback Neighborhood Pins | `data/neighborhood-markers.ts` | When OSM polygon unavailable | `AboutSection.vue` via `/api/city-map` |
 
-## Neighborhoods and stays
+The city template blueprint lives in `app/components/city/section-registry.ts` and is rendered by `app/components/city/CityProfileTemplate.vue`.
 
-There are (3) neighborhoods we define:
-(1) turist area (2) residential area (3) hip area
+---
 
-Try to identifying these areas you do not have to include all 3 if they dont exist.
+## Research Rules (Mandatory Before Writing Data)
 
-For examaple for Quito:
+### 1. About & Food/Drink Identity (`about.json`, `food-and-drink.json`)
+Research and include accurate, city-specific details for:
+- Top local dishes/foods the city is known for (`foods`)
+- Whether the country is a coffee producer and how coffee culture shows up locally (`coffee`)
+- Whether the country is a wine producer and local wine context (`wine`)
+- Local types of liquor or spirits produced (`spirits`)
+- Well-known cocktails originating in the city or region (`cocktails`)
 
-tourist area is: Centro Historico
-hip area is: La Floresta
-residential area is: La Carolina
+### 2. Internet Speed (`internet.json`)
+- Check **speedtest.net** first (Speedtest Global Index / city benchmarks). If the city is listed there, use Speedtest data for `downloadMbps`, `uploadMbps`, and `latencyMs`.
 
-For Lima:
- tourist area is: Miraflores
- hip area is: Barranco
- residential area is: San Isidro
+### 3. Neighborhoods & Stays (`stays.json` + OSM Boundaries)
+Define up to **3 labeled neighborhood categories** (omit a category if it genuinely does not exist):
+- `Tourist: <Name>` (e.g., Quito → `Tourist: Centro Histórico`, Lima → `Tourist: Miraflores`)
+- `Residential: <Name>` (e.g., Quito → `Residential: La Carolina`, Lima → `Residential: San Isidro`)
+- `Hip: <Name>` (e.g., Quito → `Hip: La Floresta`, Lima → `Hip: Barranco`)
 
-For every listed neighborhood, check OpenStreetMap for an exact boundary polygon. If one exists, fetch it, save it as GeoJSON in `data/neighborhood-boundaries/`, and render it on the city profile map. Use a distinct color for each neighborhood boundary and match that color on the neighborhood label. If no exact OSM polygon exists, state that explicitly and do not draw a fake boundary.
+For every listed neighborhood:
+1. Check OpenStreetMap for an exact boundary polygon (you can use `scripts/update-neighborhood-boundaries.mjs` or `scripts/fetch-osm-neighborhood-boundary.mjs`).
+2. Save valid polygons to `data/neighborhood-boundaries/<slug>.geojson` and register them in `data/neighborhood-boundaries/index.json` using the category colors (`Tourist: #f59e0b`, `Residential: #0f766e`, `Hip: #f43f5e`).
+3. **Never draw fake polygons.** If no exact OSM boundary polygon exists, omit the polygon and add fallback marker coordinates via `scripts/fetch-neighborhood-markers.mjs` / `data/neighborhood-markers.ts`; the UI automatically states that verified boundaries are unavailable.
 
-## Ride sharing services
+Optional monetization fields in `stays.json`:
+- `blurb`: custom editorial stay summary (falls back automatically if omitted)
+- `buildings`: recommended long-stay apartment buildings
+- `airbnbStays`: affiliate-tracked stay recommendations (`[{ label, url, note }]`)
 
-When adding ride sharing services, check which ride sharing services are available.
+### 4. Airport & Rideshare From Airport (`airports.json`)
+- Always verify via search whether **Uber / rideshare pickup is allowed at the airport**—many Latin American airports restrict or ban rideshare pickups.
+- Set `rideshareFromAirport` (`true` or `false`), explain pickup rules in `rideshareNote` when relevant, and include the 3-letter `iata` airport code + `flightLabel`.
 
-## Food delivery services
+### 5. Ride Sharing & Food Delivery (`data/city-services.ts`)
+- Verify which providers operate in the **specific city** (do not assume country-wide availability):
+  - Ride sharing: `uber`, `didi`, `indrive`, `yango`
+  - Food delivery: `rappi`, `pedidosya`, `ubereats`
+- Add the city's slug to each verified provider's `cityIds` array in `data/city-services.ts` backed by a real HTTPS `sourceUrl`. (Tests in `data/resource-directory.test.ts` assert every city has at least one sourced service and no duplicate `cityId:providerId` pairs.)
 
-When adding food delivery services, check which food delivery services are available.
+### 6. Restaurants & Bars (`places.json`)
+- Run the 50 Best script to populate verified World's 50 Best restaurants and bars directly into `data/sections/places.json`:
+  ```bash
+  bun scripts/update-50-best.mjs --city <slug> --write
+  ```
+- You may also add curated `cafes` or `attractions` under `data/sections/places.json`.
 
-## Uber from the airport
+---
 
-Do a google search and find out whether you can take uber from the airport. Many cities do not allow this so it must be checked.
+## Workflow 1: Adding a New City
 
-## Restaurants & Bars
+1. **Choose the slug**: lowercase ASCII kebab-case (e.g., `Bariloche` → `bariloche`, `San Miguel de Allende` → `san-miguel-de-allende`).
+2. **Verify country profile**: Ensure the `country` string exists in `data/country-profiles.ts` (add it there if introducing a new country).
+3. **Add required entries** (keyed by `<slug>`) to all 6 required section files:
+   - `data/sections/core.json` (append object to array):
+     ```json
+     {
+       "id": "bariloche",
+       "name": "Bariloche",
+       "country": "Argentina",
+       "coordinates": [-71.3103, -41.1335],
+       "populationMetro": "150K",
+       "altitudeM": 893,
+       "landscape": "Andean lake and mountain town in Patagonia",
+       "purchasingPowerRank": 40
+     }
+     ```
+   - `data/sections/about.json`:
+     ```json
+     "bariloche": {
+       "tagline": "Patagonian lake town with trails, lakes, and winter ski access.",
+       "overview": "2-4 sentence overview...",
+       "bestFor": ["Mountain outdoors", "Cool summers"],
+       "watchouts": ["Seasonal peak pricing", "Windy winters"],
+       "pace": "Relaxed mountain town pace."
+     }
+     ```
+   - `data/sections/internet.json`:
+     ```json
+     "bariloche": { "downloadMbps": 95, "uploadMbps": 45, "latencyMs": 22 }
+     ```
+   - `data/sections/climate.json` (12 numbers for Jan–Dec in °C and mm):
+     ```json
+     "bariloche": {
+       "temperatureByMonth": [15, 14.5, 11.5, 8, 5, 2.5, 2, 3, 5.5, 8.5, 11.5, 13.5],
+       "rainfallByMonth": [25, 22, 35, 65, 145, 165, 135, 115, 65, 45, 30, 28],
+       "climateNote": "Dry, mild summers and wet, snowy Andean winters.",
+       "timeToNature": "Lakes and trailheads start 10–25 minutes from town."
+     }
+     ```
+   - `data/sections/stays.json`:
+     ```json
+     "bariloche": {
+       "neighborhoods": ["Tourist: Centro Cívico", "Residential: Melipal", "Hip: Belgrano"],
+       "mobility": "Compact center; buses and rideshare cover lakefront routes.",
+       "blurb": "Optional custom stay guide...",
+       "buildings": [],
+       "airbnbStays": []
+     }
+     ```
+   - `data/sections/airports.json`:
+     ```json
+     "bariloche": {
+       "description": "BRC connects regularly to Buenos Aires and seasonal regional hubs.",
+       "rideshareFromAirport": true,
+       "rideshareNote": "Verify local taxi/rideshare pickup rules at arrivals.",
+       "iata": "BRC",
+       "flightLabel": "Bariloche"
+     }
+     ```
+   - `data/sections/work.json`:
+     ```json
+     "bariloche": {
+       "workstyle": "Quiet cafe workdays with reliable fiber in central neighborhoods."
+     }
+     ```
+4. **Add recommended / optional sections**:
+   - `data/sections/food-and-drink.json`
+   - `data/sections/outdoors.json` (if outdoor guide is researched)
+   - `data/sections/places.json` via `bun scripts/update-50-best.mjs --city <slug> --write`
+5. **Add sourced services** in `data/city-services.ts` (at least one verified ride-sharing or delivery provider).
+6. **Fetch OSM neighborhood boundaries / markers**:
+   - Run `bun scripts/update-neighborhood-boundaries.mjs --city <slug> --write` (or fetch via `scripts/fetch-osm-neighborhood-boundary.mjs`) and `bun scripts/fetch-neighborhood-markers.mjs` as needed.
+7. **Validate and test** (see Verification below).
 
-Use the scripts/update-50-best.mjs to fetch the 50 best restaurants and bars in the city. This will be used to populate the database with the best places to eat and drink.
+---
+
+## Workflow 2: Updating a Single Section (One City or Many Cities)
+
+Because each section lives in its own slug-keyed file, **only edit the relevant file**:
+- Internet speeds → `data/sections/internet.json`
+- Neighborhoods / buildings / Airbnb affiliate links → `data/sections/stays.json`
+- Airports / rideshare rules / IATA codes → `data/sections/airports.json`
+- Coworking & gyms → `data/sections/work.json`
+- Food & drink identity → `data/sections/food-and-drink.json`
+- Climate / nature notes → `data/sections/climate.json`
+- Outdoor guides → `data/sections/outdoors.json`
+- Restaurants / cafes / bars / attractions → `data/sections/places.json` (or run `bun scripts/update-50-best.mjs --write`)
+- Ride sharing / delivery coverage → `data/city-services.ts`
+- Affiliate partner links → `data/resource-directory.ts`
+
+---
+
+## Workflow 3: Updating the City Page Template UI
+
+- **Change how one section looks**: edit its single component in `app/components/city/sections/`.
+- **Add, remove, or reorder a section across all cities**: update `CITY_SECTIONS` in `app/components/city/section-registry.ts`.
+- **Add a contextual affiliate CTA** inside any section: use `app/components/city/shared/ContextualAffiliateCta.vue` so links stay consistent, sponsored-tagged, and trackable via `data-affiliate-city` / `data-affiliate-placement`.
+
+---
+
+## Mandatory Verification Before Finishing
+
+Always run all three checks after adding or updating any city or section:
+
+```bash
+bun run cities:validate
+bun test
+bun run build
+```
+
+Once all checks pass, return a concise confirmation listing:
+- City name, country, and route (`/city/<slug>`)
+- Which section files were created or updated
+- Whether exact OSM neighborhood boundaries were found (or which neighborhoods fell back to markers)
+- Confirmation that `cities:validate`, `bun test`, and `bun run build` passed.

@@ -1,0 +1,395 @@
+{
+  "guadalajara": {
+    "workstyle": "Coworking supply is solid and coffee shops are laptop-friendly without being overly polished."
+  },
+  "buenos-aires": {
+    "workstyle": "Rich café culture and reliable apartment internet make home-and-café work common.",
+    "coworking": {
+      "summary": "Best density is in Palermo, Recoleta, and Belgrano. Day-pass friendly options are common.",
+      "dayPassUSD": 10,
+      "monthlyUSD": 110,
+      "examples": [
+        {
+          "name": "Huerta Coworking",
+          "note": "Popular with founders and small teams"
+        },
+        {
+          "name": "La Maquinita",
+          "note": "Multiple locations across the city"
+        }
+      ]
+    },
+    "gyms": {
+      "summary": "Neighborhood gyms are easy to find; premium chains cluster in the north.",
+      "monthlyUSD": 35,
+      "examples": [
+        {
+          "name": "Megatlon",
+          "note": "Most visible premium chain"
+        },
+        {
+          "name": "SportClub",
+          "note": "Broad footprint and class-heavy options"
+        }
+      ]
+    }
+  },
+  "santiago": {
+    "workstyle": "Strong broadband and orderly daily routines suit people who value predictability."
+  },
+  "lima": {
+    "workstyle": "A good apartment base city with enough cafés and some stronger hotel-lobby workspaces."
+  },
+  "bogota": {
+    "workstyle": "Strong coworking market and many polished cafés in the north.",
+    "coworking": {
+      "summary": "Chapinero, Zona T, and Usaquen have the strongest desk and meeting-room selection.",
+      "dayPassUSD": 12,
+      "monthlyUSD": 140,
+      "examples": [
+        {
+          "name": "WeWork",
+          "note": "Reliable fallback for meetings"
+        },
+        {
+          "name": "Atomhouse",
+          "note": "Smaller community feel"
+        }
+      ]
+    },
+    "gyms": {
+      "summary": "Most residential districts have chain gyms plus smaller local studios.",
+      "monthlyUSD": 32,
+      "examples": [
+        {
+          "name": "Bodytech",
+          "note": "Dominant national chain"
+        },
+        {
+          "name": "Smart Fit",
+          "note": "Budget-friendly and widespread"
+        }
+      ]
+    }
+  },
+  "mexico-city": {
+    "workstyle": "Huge café and coworking selection with strong event density for networking.",
+    "coworking": {
+      "summary": "Roma, Condesa, and Polanco remain the easiest neighborhoods for productive drop-ins.",
+      "dayPassUSD": 14,
+      "monthlyUSD": 155,
+      "examples": [
+        {
+          "name": "WeWork",
+          "note": "Most predictable for short stays"
+        },
+        {
+          "name": "Homework",
+          "note": "Local brand with polished spaces"
+        }
+      ]
+    },
+    "gyms": {
+      "summary": "Premium chains and boutique studios are dense in central neighborhoods.",
+      "monthlyUSD": 45,
+      "examples": [
+        {
+          "name": "Sports World",
+          "note": "Higher-end chain with many clubs"
+        },
+        {
+          "name": "Smart Fit",
+          "note": "Cheaper option across the city"
+        }
+      ]
+    }
+  },
+  "medellin": {
+    "workstyle": "Good coworking density and abundant furnished rentals.",
+    "coworking": {
+      "summary": "Laureles and El Poblado still carry most of the mature coworking supply.",
+      "dayPassUSD": 10,
+      "monthlyUSD": 125,
+      "examples": [
+        {
+          "name": "Selina",
+          "note": "Useful social fallback for short stays"
+        },
+        {
+          "name": "Tinkko",
+          "note": "Common option for private-office needs"
+        }
+      ]
+    },
+    "gyms": {
+      "summary": "Chain gyms are easy to access; classes and lifting gyms both exist in nomad-heavy areas.",
+      "monthlyUSD": 28,
+      "examples": [
+        {
+          "name": "Smart Fit",
+          "note": "Most common budget chain"
+        },
+        {
+          "name": "Action Black",
+          "note": "Premium training-focused option"
+        }
+      ]
+    }
+  },
+  "cali": {
+    "workstyle": "Better for apartment-first routines than all-day café hopping."
+  },
+  "rio-de-janeiro": {
+    "workstyle": "Best if you work from home or from a few known cafés rather than constant roaming."
+  },
+  "barranquilla": {
+    "workstyle": "Better from apartments or hotels than from café circuits."
+  },
+  "sao-paulo": {
+    "workstyle": "Excellent coworking, specialty coffee, and meeting-friendly venues."
+  },
+  "curitiba": {
+    "workstyle": "Strong apartment city with a steady café layer rather than a flashy scene."
+  },
+  "caracas": {
+    "workstyle": "Best approached with strong local hosting rather than independent setup."
+  },
+  "quito": {
+    "workstyle": "Good fit for apartment routines and a smaller café rotation."
+  },
+  "montevideo": {
+    "workstyle": "Excellent home-office city with steady services."
+  },
+  "asuncion": {
+    "workstyle": "Fine for apartment work with selective café use."
+  },
+  "la-paz": {
+    "workstyle": "Best for shorter focused stays or travelers with flexible meeting loads.",
+    "coworking": {
+      "summary": "Smaller scene overall, but central and south-zone spots are viable for focused work weeks.",
+      "dayPassUSD": 8,
+      "monthlyUSD": 90,
+      "examples": [
+        {
+          "name": "Nexocowork",
+          "note": "Business-oriented setup"
+        },
+        {
+          "name": "Comunidad Cowork",
+          "note": "Smaller local option"
+        }
+      ]
+    },
+    "gyms": {
+      "summary": "Month-to-month gyms are available, though quality varies more by neighborhood than in larger capitals.",
+      "monthlyUSD": 24,
+      "examples": [
+        {
+          "name": "Premier Fitness",
+          "note": "Well-equipped by local standards"
+        },
+        {
+          "name": "Smart Gym",
+          "note": "Useful lower-cost fallback"
+        }
+      ]
+    }
+  },
+  "santa-cruz-de-la-sierra": {
+    "workstyle": "Comfortable from apartments, hotels, and modern commercial zones."
+  },
+  "cochabamba": {
+    "workstyle": "Best as an apartment city with a calm routine.",
+    "coworking": {
+      "summary": "Small but growing; apartment-first living still matters more than all-day cafe hopping.",
+      "dayPassUSD": 7,
+      "monthlyUSD": 80,
+      "examples": [
+        {
+          "name": "Co-Work Bolivia",
+          "note": "Flexible for short stays"
+        },
+        {
+          "name": "Tu Espacio",
+          "note": "Local desk-first setup"
+        }
+      ]
+    },
+    "gyms": {
+      "summary": "Affordable gyms are easy to find near residential zones with mid-range apartment stock.",
+      "monthlyUSD": 22,
+      "examples": [
+        {
+          "name": "Olympic Gym",
+          "note": "Straightforward local option"
+        },
+        {
+          "name": "Premier Fitness",
+          "note": "Better-equipped chain-style environment"
+        }
+      ]
+    }
+  },
+  "san-salvador": {
+    "workstyle": "Strong apartment internet and a growing premium café scene."
+  },
+  "cuenca": {
+    "workstyle": "Great for focused apartment work with a good café rotation in the historic district."
+  },
+  "arequipa": {
+    "workstyle": "Solid apartment-first city with a growing café scene in the historic center."
+  },
+  "puebla": {
+    "workstyle": "Strong home-office and café culture, especially near the university zones."
+  },
+  "salvador": {
+    "workstyle": "Better as an apartment city than a café-hopping base; coworking is growing but limited."
+  },
+  "cartagena": {
+    "workstyle": "Best from apartments with strong AC; café culture is limited by the heat."
+  },
+  "cusco": {
+    "workstyle": "Small café scene works for shorter stays; apartment internet is adequate."
+  },
+  "trujillo": {
+    "workstyle": "Apartment-first with selective café use; the scene is limited but functional."
+  },
+  "bucaramanga": {
+    "workstyle": "Good apartment internet; growing café scene but thinner than bigger cities."
+  },
+  "pereira": {
+    "workstyle": "Best from apartments or hotel bases with occasional café use."
+  },
+  "san-jose": {
+    "workstyle": "Good coworking and café options especially in the west side suburbs."
+  },
+  "cordoba": {
+    "workstyle": "Excellent café culture driven by the student population."
+  },
+  "manaus": {
+    "workstyle": "Apartment-first with reliable broadband; the coworking scene is limited."
+  },
+  "belo-horizonte": {
+    "workstyle": "Strong broadband, growing coworking scene, and excellent café density in Savassi."
+  },
+  "florianopolis": {
+    "workstyle": "Strong coworking and café scene concentrated in Trindade and near UFSC."
+  },
+  "fortaleza": {
+    "workstyle": "Decent broadband and a growing coworking base, especially in Aldeota."
+  },
+  "recife": {
+    "workstyle": "Strong broadband in Boa Viagem; coworking is growing but thinner than southern cities."
+  },
+  "merida": {
+    "workstyle": "Growing digital nomad scene with coworking near Paseo de Montejo."
+  },
+  "leon": {
+    "workstyle": "Apartment-first with selective café use; coworking is limited but growing."
+  },
+  "tegucigalpa": {
+    "workstyle": "Best from apartments with reliable home internet; coworking is sparse."
+  },
+  "guatemala-city": {
+    "workstyle": "Solid coworking options in Zona 10; good café density in the modern zones."
+  },
+  "managua": {
+    "workstyle": "Apartment-first; internet is usable but not elite."
+  },
+  "san-pedro-sula": {
+    "workstyle": "Best from hotels or apartments with reliable internet; coworking is minimal."
+  },
+  "valparaiso": {
+    "workstyle": "Good café density on the tourist cerros; home internet is reliable."
+  },
+  "concepcion": {
+    "workstyle": "Solid broadband and a genuine café culture driven by the student population."
+  },
+  "mendoza": {
+    "workstyle": "Good broadband and a relaxed café scene; wineries double as productive work retreats."
+  },
+  "porto-alegre": {
+    "workstyle": "Strong broadband, growing coworking scene, and productive café culture in upscale neighborhoods."
+  },
+  "panama-city": {
+    "workstyle": "Excellent broadband, many coworking spaces, and a business-oriented café culture."
+  },
+  "sucre": {
+    "workstyle": "Quiet and focused; a handful of cafés and small coworking spots with decent fibre lines in the centre."
+  },
+  "ibague": {
+    "workstyle": "Good fibre broadband in built-up areas; café culture is developing but less dense than Medellín."
+  },
+  "santa-marta": {
+    "workstyle": "Adequate broadband in main residential zones; coworking is limited but growing with the nomad scene."
+  },
+  "chiclayo": {
+    "workstyle": "Good broadband in central areas; growing nomad presence with a few coworking options."
+  },
+  "piura": {
+    "workstyle": "Adequate broadband; minimal coworking but steady internet."
+  },
+  "iquitos": {
+    "workstyle": "Internet is the major constraint; hotels and lodges offer adequate but sometimes unstable connectivity."
+  },
+  "chimbote": {
+    "workstyle": "Solid broadband; authentic local cafés; minimal distractions."
+  },
+  "guayaquil": {
+    "workstyle": "Excellent broadband, many coworking spaces, and a vibrant café culture."
+  },
+  "santo-domingo": {
+    "workstyle": "Adequate broadband in central areas; quieter than coastal cities."
+  },
+  "manta": {
+    "workstyle": "Good broadband on the coast; relaxed beach town pace."
+  },
+  "cucuta": {
+    "workstyle": "Adequate broadband; commercial city focus."
+  },
+  "manizales": {
+    "workstyle": "Excellent broadband, many coworking spaces, strong café culture."
+  },
+  "villavicencio": {
+    "workstyle": "Good broadband; growing local economy."
+  },
+  "pasto": {
+    "workstyle": "Adequate broadband; local café culture."
+  },
+  "monteria": {
+    "workstyle": "Adequate broadband; local pace."
+  },
+  "valledupar": {
+    "workstyle": "Adequate broadband; laid-back pace."
+  },
+  "armenia": {
+    "workstyle": "Excellent broadband, many coworking spaces, best café culture in the coffee region."
+  },
+  "oaxaca": {
+    "workstyle": "Apartment-first with a growing café and coworking layer around Centro and Reforma."
+  },
+  "monterrey": {
+    "workstyle": "Strong apartment and office infrastructure, with reliable cafés and coworking in business districts."
+  },
+  "puerto-vallarta": {
+    "workstyle": "Good apartment internet and a useful café layer, though backup workspace matters in rainy season."
+  },
+  "mazatlan": {
+    "workstyle": "Best as an apartment-first city with cafés as occasional work spots."
+  },
+  "veracruz": {
+    "workstyle": "Apartment-first with adequate cafés and services around Boca del Río."
+  },
+  "belem": {
+    "workstyle": "Apartment-first with reliable service in central districts; coworking options are limited."
+  },
+  "vitoria": {
+    "workstyle": "Reliable apartment internet and a modest but practical café and coworking scene."
+  },
+  "joao-pessoa": {
+    "workstyle": "Good apartment internet and enough cafés for light work; better for a calm home-office rhythm."
+  },
+  "oruro": {
+    "workstyle": "Slower internet; minimal coworking; local pace is slow."
+  }
+}

@@ -2,7 +2,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import cityProfiles from '../data/city-profiles.ts'
 
-const profilesPath = resolve('data/city-profiles.ts')
+const staysPath = resolve('data/sections/stays.json')
 const boundaryDir = resolve('data/neighborhood-boundaries')
 const shouldWrite = process.argv.includes('--write')
 const selectedCity = process.argv.includes('--city') ? process.argv[process.argv.indexOf('--city') + 1]?.toLowerCase() : null
@@ -13,14 +13,20 @@ const colors = {
 }
 
 const profiles = selectedCity ? cityProfiles.filter((city) => city.name.toLowerCase() === selectedCity || city.id === selectedCity) : cityProfiles
-let source = await readFile(profilesPath, 'utf8')
+const staysData = JSON.parse(await readFile(staysPath, 'utf8'))
 const boundaryIndex = {}
 
 await mkdir(boundaryDir, { recursive: true })
 
 for (const city of profiles) {
   const categories = categorize(city)
-  source = updateNeighborhoods(source, city.name, categories)
+  if (staysData[city.id]) {
+    staysData[city.id].neighborhoods = [
+      `Tourist: ${categories.Tourist}`,
+      `Residential: ${categories.Residential}`,
+      `Hip: ${categories.Hip}`
+    ]
+  }
   const features = []
 
   for (const [category, neighborhood] of Object.entries(categories)) {
@@ -39,7 +45,7 @@ for (const city of profiles) {
 }
 
 if (shouldWrite) {
-  await writeFile(profilesPath, source)
+  await writeFile(staysPath, `${JSON.stringify(staysData, null, 2)}\n`)
   await writeFile(resolve(boundaryDir, 'index.json'), `${JSON.stringify(boundaryIndex, null, 2)}\n`)
 }
 
@@ -159,20 +165,6 @@ function perpendicularDistance(point, start, end) {
   if (!lengthSquared) return Math.hypot(x - x1, y - y1)
   const projection = Math.max(0, Math.min(1, ((x - x1) * (x2 - x1) + (y - y1) * (y2 - y1)) / lengthSquared))
   return Math.hypot(x - (x1 + projection * (x2 - x1)), y - (y1 + projection * (y2 - y1)))
-}
-
-function updateNeighborhoods(currentSource, cityName, categories) {
-  const values = [`Tourist: ${categories.Tourist}`, `Residential: ${categories.Residential}`, `Hip: ${categories.Hip}`]
-  const pattern = new RegExp(`(name: '${escapeRegExp(cityName)}',[\\s\\S]*?neighborhoods: )\\[[^\\]]*\\]`)
-  return currentSource.replace(pattern, `$1[${values.map((value) => `'${escapeString(value)}'`).join(', ')}]`)
-}
-
-function escapeString(value) {
-  return value.replaceAll('\\', '\\\\').replaceAll("'", "\\'")
-}
-
-function escapeRegExp(value) {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 }
 
 function wait(ms) {

@@ -15,7 +15,7 @@ export interface AirbnbSnapshot {
   }[]
 }
 
-interface HousingTierResult {
+export interface HousingTierResult {
   tier: HousingTier
   medianMonthlyUSD: number
   sampleSize: number

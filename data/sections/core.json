@@ -1,0 +1,951 @@
+[
+  {
+    "id": "guadalajara",
+    "name": "Guadalajara",
+    "country": "Mexico",
+    "coordinates": [
+      -103.3475,
+      20.6767
+    ],
+    "populationMetro": "5.3M",
+    "altitudeM": 1566,
+    "landscape": "Highland basin with nearby mountains",
+    "purchasingPowerRank": 7
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "coordinates": [
+      -58.3816,
+      -34.6037
+    ],
+    "populationMetro": "16.4M",
+    "altitudeM": 25,
+    "landscape": "Flat river plain",
+    "purchasingPowerRank": 10
+  },
+  {
+    "id": "santiago",
+    "name": "Santiago",
+    "country": "Chile",
+    "coordinates": [
+      -70.6693,
+      -33.4489
+    ],
+    "populationMetro": "6.9M",
+    "altitudeM": 570,
+    "landscape": "Valley ringed by the Andes",
+    "purchasingPowerRank": 5
+  },
+  {
+    "id": "lima",
+    "name": "Lima",
+    "country": "Peru",
+    "coordinates": [
+      -77.0428,
+      -12.0464
+    ],
+    "populationMetro": "11.2M",
+    "altitudeM": 154,
+    "landscape": "Coastal cliffs and urban lowlands",
+    "purchasingPowerRank": 12
+  },
+  {
+    "id": "bogota",
+    "name": "Bogotá",
+    "country": "Colombia",
+    "coordinates": [
+      -74.0721,
+      4.711
+    ],
+    "populationMetro": "11.7M",
+    "altitudeM": 2640,
+    "landscape": "High plateau with eastern mountains",
+    "purchasingPowerRank": 11
+  },
+  {
+    "id": "mexico-city",
+    "name": "Mexico City",
+    "country": "Mexico",
+    "coordinates": [
+      -99.1332,
+      19.4326
+    ],
+    "populationMetro": "22.75M",
+    "altitudeM": 2240,
+    "landscape": "Highland basin with surrounding volcanoes",
+    "purchasingPowerRank": 4
+  },
+  {
+    "id": "medellin",
+    "name": "Medellín",
+    "country": "Colombia",
+    "coordinates": [
+      -75.59056,
+      6.23083
+    ],
+    "populationMetro": "4.1M",
+    "altitudeM": 1495,
+    "landscape": "Mountain valley",
+    "purchasingPowerRank": 8
+  },
+  {
+    "id": "cali",
+    "name": "Cali",
+    "country": "Colombia",
+    "coordinates": [
+      -76.52222,
+      3.42056
+    ],
+    "populationMetro": "3.4M",
+    "altitudeM": 1018,
+    "landscape": "Valley with western cordillera backdrop",
+    "purchasingPowerRank": 16
+  },
+  {
+    "id": "rio-de-janeiro",
+    "name": "Rio de Janeiro",
+    "country": "Brazil",
+    "coordinates": [
+      -43.2056,
+      -22.9111
+    ],
+    "populationMetro": "13.7M",
+    "altitudeM": 2,
+    "landscape": "Coastal mountains and beaches",
+    "purchasingPowerRank": 9
+  },
+  {
+    "id": "barranquilla",
+    "name": "Barranquilla",
+    "country": "Colombia",
+    "coordinates": [
+      -74.8069,
+      10.9685
+    ],
+    "populationMetro": "2.4M",
+    "altitudeM": 18,
+    "landscape": "Caribbean lowlands near the Magdalena River",
+    "purchasingPowerRank": 18
+  },
+  {
+    "id": "sao-paulo",
+    "name": "São Paulo",
+    "country": "Brazil",
+    "coordinates": [
+      -46.6333,
+      -23.5505
+    ],
+    "populationMetro": "21.5M",
+    "altitudeM": 760,
+    "landscape": "Plateau metropolis",
+    "purchasingPowerRank": 3
+  },
+  {
+    "id": "curitiba",
+    "name": "Curitiba",
+    "country": "Brazil",
+    "coordinates": [
+      -49.2733,
+      -25.4284
+    ],
+    "populationMetro": "3.56M",
+    "altitudeM": 934,
+    "landscape": "High plateau with abundant parks",
+    "purchasingPowerRank": 6
+  },
+  {
+    "id": "caracas",
+    "name": "Caracas",
+    "country": "Venezuela",
+    "coordinates": [
+      -66.91444,
+      10.50611
+    ],
+    "populationMetro": "5.3M",
+    "altitudeM": 900,
+    "landscape": "Mountain valley near the Caribbean coast",
+    "purchasingPowerRank": 20
+  },
+  {
+    "id": "quito",
+    "name": "Quito",
+    "country": "Ecuador",
+    "coordinates": [
+      -78.5125,
+      -0.22
+    ],
+    "populationMetro": "2.8M",
+    "altitudeM": 2850,
+    "landscape": "Andean valley with volcanic skyline",
+    "purchasingPowerRank": 14
+  },
+  {
+    "id": "montevideo",
+    "name": "Montevideo",
+    "country": "Uruguay",
+    "coordinates": [
+      -56.1645,
+      -34.9011
+    ],
+    "populationMetro": "1.9M",
+    "altitudeM": 43,
+    "landscape": "Coastal plains on the Río de la Plata",
+    "purchasingPowerRank": 2
+  },
+  {
+    "id": "asuncion",
+    "name": "Asunción",
+    "country": "Paraguay",
+    "coordinates": [
+      -57.6344,
+      -25.28
+    ],
+    "populationMetro": "2.4M",
+    "altitudeM": 120,
+    "landscape": "River plain and low rolling terrain",
+    "purchasingPowerRank": 15
+  },
+  {
+    "id": "la-paz",
+    "name": "La Paz",
+    "country": "Bolivia",
+    "coordinates": [
+      -68.1193,
+      -16.4897
+    ],
+    "populationMetro": "2.2M",
+    "altitudeM": 3640,
+    "landscape": "High-altitude canyon city",
+    "purchasingPowerRank": 19
+  },
+  {
+    "id": "santa-cruz-de-la-sierra",
+    "name": "Santa Cruz de la Sierra",
+    "country": "Bolivia",
+    "coordinates": [
+      -63.1812,
+      -17.7833
+    ],
+    "populationMetro": "1.9M",
+    "altitudeM": 400,
+    "landscape": "Tropical lowlands",
+    "purchasingPowerRank": 17
+  },
+  {
+    "id": "cochabamba",
+    "name": "Cochabamba",
+    "country": "Bolivia",
+    "coordinates": [
+      -66.1568,
+      -17.3895
+    ],
+    "populationMetro": "1.1M",
+    "altitudeM": 2570,
+    "landscape": "Fertile Andean valley",
+    "purchasingPowerRank": 13
+  },
+  {
+    "id": "san-salvador",
+    "name": "San Salvador",
+    "country": "El Salvador",
+    "coordinates": [
+      -89.2182,
+      13.6929
+    ],
+    "populationMetro": "2.4M",
+    "altitudeM": 658,
+    "landscape": "Volcanic foothills and lowlands",
+    "purchasingPowerRank": 1
+  },
+  {
+    "id": "cuenca",
+    "name": "Cuenca",
+    "country": "Ecuador",
+    "coordinates": [
+      -79.0045,
+      -2.8974
+    ],
+    "populationMetro": "0.7M",
+    "altitudeM": 2550,
+    "landscape": "Andean basin with four rivers",
+    "purchasingPowerRank": 21
+  },
+  {
+    "id": "arequipa",
+    "name": "Arequipa",
+    "country": "Peru",
+    "coordinates": [
+      -71.5375,
+      -16.3988
+    ],
+    "populationMetro": "1.2M",
+    "altitudeM": 2336,
+    "landscape": "Volcanic highland valley",
+    "purchasingPowerRank": 22
+  },
+  {
+    "id": "puebla",
+    "name": "Puebla",
+    "country": "Mexico",
+    "coordinates": [
+      -98.183,
+      19.033
+    ],
+    "populationMetro": "3.3M",
+    "altitudeM": 2135,
+    "landscape": "Highland valley near Popocatépetl",
+    "purchasingPowerRank": 23
+  },
+  {
+    "id": "salvador",
+    "name": "Salvador",
+    "country": "Brazil",
+    "coordinates": [
+      -38.5014,
+      -12.9714
+    ],
+    "populationMetro": "4.0M",
+    "altitudeM": 8,
+    "landscape": "Coastal peninsula with bays and cliffs",
+    "purchasingPowerRank": 24
+  },
+  {
+    "id": "cartagena",
+    "name": "Cartagena",
+    "country": "Colombia",
+    "coordinates": [
+      -75.5136,
+      10.3997
+    ],
+    "populationMetro": "1.0M",
+    "altitudeM": 2,
+    "landscape": "Caribbean coast and historic walled city",
+    "purchasingPowerRank": 25
+  },
+  {
+    "id": "cusco",
+    "name": "Cusco",
+    "country": "Peru",
+    "coordinates": [
+      -71.9675,
+      -13.5266
+    ],
+    "populationMetro": "0.43M",
+    "altitudeM": 3399,
+    "landscape": "High Andean valley, gateway to Machu Picchu",
+    "purchasingPowerRank": 26
+  },
+  {
+    "id": "trujillo",
+    "name": "Trujillo",
+    "country": "Peru",
+    "coordinates": [
+      -79.0291,
+      -8.112
+    ],
+    "populationMetro": "1.1M",
+    "altitudeM": 34,
+    "landscape": "Coastal desert plain near the Pacific",
+    "purchasingPowerRank": 27
+  },
+  {
+    "id": "bucaramanga",
+    "name": "Bucaramanga",
+    "country": "Colombia",
+    "coordinates": [
+      -73.1198,
+      7.1194
+    ],
+    "populationMetro": "1.2M",
+    "altitudeM": 959,
+    "landscape": "Highland mesa above a canyon",
+    "purchasingPowerRank": 28
+  },
+  {
+    "id": "pereira",
+    "name": "Pereira",
+    "country": "Colombia",
+    "coordinates": [
+      -75.6921,
+      4.8133
+    ],
+    "populationMetro": "0.7M",
+    "altitudeM": 1411,
+    "landscape": "Coffee region valley",
+    "purchasingPowerRank": 29
+  },
+  {
+    "id": "san-jose",
+    "name": "San José",
+    "country": "Costa Rica",
+    "coordinates": [
+      -84.0907,
+      9.9281
+    ],
+    "populationMetro": "2.4M",
+    "altitudeM": 1172,
+    "landscape": "Central Valley highland basin",
+    "purchasingPowerRank": 30
+  },
+  {
+    "id": "cordoba",
+    "name": "Córdoba",
+    "country": "Argentina",
+    "coordinates": [
+      -64.1888,
+      -31.4201
+    ],
+    "populationMetro": "2.16M",
+    "altitudeM": 423,
+    "landscape": "Pampa hills and river plains",
+    "purchasingPowerRank": 31
+  },
+  {
+    "id": "manaus",
+    "name": "Manaus",
+    "country": "Brazil",
+    "coordinates": [
+      -60.0212,
+      -3.1019
+    ],
+    "populationMetro": "2.8M",
+    "altitudeM": 92,
+    "landscape": "Amazon basin at the confluence of the Negro and Solimões rivers",
+    "purchasingPowerRank": 32
+  },
+  {
+    "id": "belo-horizonte",
+    "name": "Belo Horizonte",
+    "country": "Brazil",
+    "coordinates": [
+      -43.9378,
+      -19.9208
+    ],
+    "populationMetro": "6.35M",
+    "altitudeM": 858,
+    "landscape": "Highland plateau ringed by hills",
+    "purchasingPowerRank": 33
+  },
+  {
+    "id": "florianopolis",
+    "name": "Florianópolis",
+    "country": "Brazil",
+    "coordinates": [
+      -48.5482,
+      -27.5954
+    ],
+    "populationMetro": "1.1M",
+    "altitudeM": 3,
+    "landscape": "Atlantic island with beaches and lagoons",
+    "purchasingPowerRank": 34
+  },
+  {
+    "id": "fortaleza",
+    "name": "Fortaleza",
+    "country": "Brazil",
+    "coordinates": [
+      -38.5247,
+      -3.7172
+    ],
+    "populationMetro": "4.1M",
+    "altitudeM": 21,
+    "landscape": "Northeast coastal city on the Atlantic",
+    "purchasingPowerRank": 35
+  },
+  {
+    "id": "recife",
+    "name": "Recife",
+    "country": "Brazil",
+    "coordinates": [
+      -34.8811,
+      -8.0539
+    ],
+    "populationMetro": "4.3M",
+    "altitudeM": 10,
+    "landscape": "Coastal delta city with reefs and mangroves",
+    "purchasingPowerRank": 36
+  },
+  {
+    "id": "merida",
+    "name": "Mérida",
+    "country": "Mexico",
+    "coordinates": [
+      -89.6228,
+      20.9674
+    ],
+    "populationMetro": "1.3M",
+    "altitudeM": 10,
+    "landscape": "Flat Yucatán Peninsula lowlands",
+    "purchasingPowerRank": 37
+  },
+  {
+    "id": "leon",
+    "name": "León",
+    "country": "Mexico",
+    "coordinates": [
+      -101.6832,
+      21.1167
+    ],
+    "populationMetro": "2.1M",
+    "altitudeM": 1815,
+    "landscape": "Highland basin in the Bajío region",
+    "purchasingPowerRank": 38
+  },
+  {
+    "id": "tegucigalpa",
+    "name": "Tegucigalpa",
+    "country": "Honduras",
+    "coordinates": [
+      -87.2068,
+      14.0818
+    ],
+    "populationMetro": "1.5M",
+    "altitudeM": 994,
+    "landscape": "Hilly highland basin",
+    "purchasingPowerRank": 39
+  },
+  {
+    "id": "guatemala-city",
+    "name": "Guatemala City",
+    "country": "Guatemala",
+    "coordinates": [
+      -90.5133,
+      14.6349
+    ],
+    "populationMetro": "3.0M",
+    "altitudeM": 1502,
+    "landscape": "Highland plateau with volcanic horizon",
+    "purchasingPowerRank": 40
+  },
+  {
+    "id": "managua",
+    "name": "Managua",
+    "country": "Nicaragua",
+    "coordinates": [
+      -86.2906,
+      12.1364
+    ],
+    "populationMetro": "1.4M",
+    "altitudeM": 83,
+    "landscape": "Lakeside lowland capital",
+    "purchasingPowerRank": 41
+  },
+  {
+    "id": "san-pedro-sula",
+    "name": "San Pedro Sula",
+    "country": "Honduras",
+    "coordinates": [
+      -88.0251,
+      15.504
+    ],
+    "populationMetro": "1.4M",
+    "altitudeM": 83,
+    "landscape": "Lowland valley near the Caribbean coast",
+    "purchasingPowerRank": 42
+  },
+  {
+    "id": "valparaiso",
+    "name": "Valparaíso",
+    "country": "Chile",
+    "coordinates": [
+      -71.6273,
+      -33.0472
+    ],
+    "populationMetro": "1.0M",
+    "altitudeM": 10,
+    "landscape": "Pacific port city of stacked hillside neighborhoods",
+    "purchasingPowerRank": 43
+  },
+  {
+    "id": "concepcion",
+    "name": "Concepción",
+    "country": "Chile",
+    "coordinates": [
+      -73.0498,
+      -36.827
+    ],
+    "populationMetro": "1.0M",
+    "altitudeM": 12,
+    "landscape": "River delta city between the Andes and Pacific",
+    "purchasingPowerRank": 44
+  },
+  {
+    "id": "mendoza",
+    "name": "Mendoza",
+    "country": "Argentina",
+    "coordinates": [
+      -68.8458,
+      -32.8895
+    ],
+    "populationMetro": "1.03M",
+    "altitudeM": 827,
+    "landscape": "Andean foothills at the base of Aconcagua",
+    "purchasingPowerRank": 45
+  },
+  {
+    "id": "porto-alegre",
+    "name": "Porto Alegre",
+    "country": "Brazil",
+    "coordinates": [
+      -51.2177,
+      -30.0346
+    ],
+    "populationMetro": "4.3M",
+    "altitudeM": 10,
+    "landscape": "Lakeside subtropical city at the tip of Guaíba lake",
+    "purchasingPowerRank": 46
+  },
+  {
+    "id": "panama-city",
+    "name": "Panama City",
+    "country": "Panama",
+    "coordinates": [
+      -79.5197,
+      8.9936
+    ],
+    "populationMetro": "2.1M",
+    "altitudeM": 5,
+    "landscape": "Tropical skyscraper city between two oceans at the Canal",
+    "purchasingPowerRank": 47
+  },
+  {
+    "id": "sucre",
+    "name": "Sucre",
+    "country": "Bolivia",
+    "coordinates": [
+      -65.2627,
+      -19.0196
+    ],
+    "populationMetro": "0.4M",
+    "altitudeM": 2790,
+    "landscape": "Whitewashed colonial capital in a highland valley",
+    "purchasingPowerRank": 48
+  },
+  {
+    "id": "ibague",
+    "name": "Ibagué",
+    "country": "Colombia",
+    "coordinates": [
+      -75.2321,
+      4.4389
+    ],
+    "populationMetro": "0.5M",
+    "altitudeM": 1285,
+    "landscape": "Andean valley city at the foot of the Central Cordillera",
+    "purchasingPowerRank": 49
+  },
+  {
+    "id": "santa-marta",
+    "name": "Santa Marta",
+    "country": "Colombia",
+    "coordinates": [
+      -74.1994,
+      11.2408
+    ],
+    "populationMetro": "0.6M",
+    "altitudeM": 15,
+    "landscape": "Caribbean beach city beneath the Sierra Nevada",
+    "purchasingPowerRank": 50
+  },
+  {
+    "id": "chiclayo",
+    "name": "Chiclayo",
+    "country": "Peru",
+    "coordinates": [
+      -79.8387,
+      -6.7716
+    ],
+    "populationMetro": "0.8M",
+    "altitudeM": 29,
+    "landscape": "Coastal city in Lambayeque region, gateway to Moche archaeology",
+    "purchasingPowerRank": 51
+  },
+  {
+    "id": "piura",
+    "name": "Piura",
+    "country": "Peru",
+    "coordinates": [
+      -80.6267,
+      -5.1971
+    ],
+    "populationMetro": "0.6M",
+    "altitudeM": 50,
+    "landscape": "Desert city in Peru's north (Piura Region is south of Tumbes, Peru's northernmost region)",
+    "purchasingPowerRank": 52
+  },
+  {
+    "id": "iquitos",
+    "name": "Iquitos",
+    "country": "Peru",
+    "coordinates": [
+      -73.25,
+      -3.75
+    ],
+    "populationMetro": "0.5M",
+    "altitudeM": 105,
+    "landscape": "Jungle river city at the heart of the Amazon",
+    "purchasingPowerRank": 53
+  },
+  {
+    "id": "chimbote",
+    "name": "Chimbote",
+    "country": "Peru",
+    "coordinates": [
+      -78.5936,
+      -9.1412
+    ],
+    "populationMetro": "0.4M",
+    "altitudeM": 4,
+    "landscape": "Industrial fishing port city on the Peruvian coast",
+    "purchasingPowerRank": 54
+  },
+  {
+    "id": "guayaquil",
+    "name": "Guayaquil",
+    "country": "Ecuador",
+    "coordinates": [
+      -79.8711,
+      -2.1894
+    ],
+    "populationMetro": "3.3M",
+    "altitudeM": 4,
+    "landscape": "Tropical riverside mega-city and Ecuador's economic powerhouse",
+    "purchasingPowerRank": 55
+  },
+  {
+    "id": "santo-domingo",
+    "name": "Santo Domingo",
+    "country": "Ecuador",
+    "coordinates": [
+      -79.1721,
+      -0.2482
+    ],
+    "populationMetro": "0.4M",
+    "altitudeM": 625,
+    "landscape": "Tropical rainforest city on the western Andean piedmont connecting coast and highlands",
+    "purchasingPowerRank": 56
+  },
+  {
+    "id": "manta",
+    "name": "Manta",
+    "country": "Ecuador",
+    "coordinates": [
+      -80.7321,
+      -0.9535
+    ],
+    "populationMetro": "0.4M",
+    "altitudeM": 6,
+    "landscape": "Pacific beach city and Ecuador's second-largest port",
+    "purchasingPowerRank": 57
+  },
+  {
+    "id": "cucuta",
+    "name": "Cúcuta",
+    "country": "Colombia",
+    "coordinates": [
+      -72.5089,
+      7.8836
+    ],
+    "populationMetro": "1.0M",
+    "altitudeM": 320,
+    "landscape": "Border city in a warm valley on the Venezuela-Colombia line",
+    "purchasingPowerRank": 58
+  },
+  {
+    "id": "manizales",
+    "name": "Manizales",
+    "country": "Colombia",
+    "coordinates": [
+      -75.4973,
+      5.0688
+    ],
+    "populationMetro": "0.5M",
+    "altitudeM": 2127,
+    "landscape": "Cool cloud-forest highland city in the Coffee Triangle",
+    "purchasingPowerRank": 59
+  },
+  {
+    "id": "villavicencio",
+    "name": "Villavicencio",
+    "country": "Colombia",
+    "coordinates": [
+      -73.6347,
+      4.1431
+    ],
+    "populationMetro": "0.5M",
+    "altitudeM": 467,
+    "landscape": "Gateway to the Llanos plains, warm valley city",
+    "purchasingPowerRank": 60
+  },
+  {
+    "id": "pasto",
+    "name": "Pasto",
+    "country": "Colombia",
+    "coordinates": [
+      -77.2767,
+      1.2136
+    ],
+    "populationMetro": "0.4M",
+    "altitudeM": 2527,
+    "landscape": "High Andean valley close to the Ecuador border",
+    "purchasingPowerRank": 61
+  },
+  {
+    "id": "monteria",
+    "name": "Montería",
+    "country": "Colombia",
+    "coordinates": [
+      -75.8863,
+      8.759
+    ],
+    "populationMetro": "0.5M",
+    "altitudeM": 25,
+    "landscape": "Lush Caribbean river-valley city in Colombia's north",
+    "purchasingPowerRank": 62
+  },
+  {
+    "id": "valledupar",
+    "name": "Valledupar",
+    "country": "Colombia",
+    "coordinates": [
+      -73.2553,
+      10.473
+    ],
+    "populationMetro": "0.8M",
+    "altitudeM": 158,
+    "landscape": "Warm Caribbean valley city at the foot of the Sierra Nevada",
+    "purchasingPowerRank": 63
+  },
+  {
+    "id": "armenia",
+    "name": "Armenia",
+    "country": "Colombia",
+    "coordinates": [
+      -75.6867,
+      4.5345
+    ],
+    "populationMetro": "0.5M",
+    "altitudeM": 1483,
+    "landscape": "Cloud-forest coffee-region city at the heart of the Eje Cafetero",
+    "purchasingPowerRank": 64
+  },
+  {
+    "id": "oaxaca",
+    "name": "Oaxaca",
+    "country": "Mexico",
+    "coordinates": [
+      -96.7253,
+      17.0606
+    ],
+    "populationMetro": "700K",
+    "altitudeM": 1555,
+    "landscape": "Mountain-ringed colonial valley",
+    "purchasingPowerRank": 28
+  },
+  {
+    "id": "monterrey",
+    "name": "Monterrey",
+    "country": "Mexico",
+    "coordinates": [
+      -100.3161,
+      25.6866
+    ],
+    "populationMetro": "5.3M",
+    "altitudeM": 540,
+    "landscape": "Industrial mountain basin",
+    "purchasingPowerRank": 18
+  },
+  {
+    "id": "puerto-vallarta",
+    "name": "Puerto Vallarta",
+    "country": "Mexico",
+    "coordinates": [
+      -105.2302,
+      20.6534
+    ],
+    "populationMetro": "479K",
+    "altitudeM": 7,
+    "landscape": "Pacific bay backed by jungle mountains",
+    "purchasingPowerRank": 34
+  },
+  {
+    "id": "mazatlan",
+    "name": "Mazatlan",
+    "country": "Mexico",
+    "coordinates": [
+      -106.417,
+      23.217
+    ],
+    "populationMetro": "501K",
+    "altitudeM": 10,
+    "landscape": "Pacific port city with long malecón",
+    "purchasingPowerRank": 36
+  },
+  {
+    "id": "veracruz",
+    "name": "Veracruz",
+    "country": "Mexico",
+    "coordinates": [
+      -96.15333,
+      19.19028
+    ],
+    "populationMetro": "882K",
+    "altitudeM": 10,
+    "landscape": "Gulf port city with humid tropical coast",
+    "purchasingPowerRank": 35
+  },
+  {
+    "id": "belem",
+    "name": "Belém",
+    "country": "Brazil",
+    "coordinates": [
+      -48.4902,
+      -1.4558
+    ],
+    "populationMetro": "2.25M",
+    "altitudeM": 10,
+    "landscape": "Amazon river estuary city",
+    "purchasingPowerRank": 37
+  },
+  {
+    "id": "vitoria",
+    "name": "Vitória",
+    "country": "Brazil",
+    "coordinates": [
+      -40.3378,
+      -20.3155
+    ],
+    "populationMetro": "2.0M",
+    "altitudeM": 4,
+    "landscape": "Island-and-bay city beneath granite peaks",
+    "purchasingPowerRank": 38
+  },
+  {
+    "id": "joao-pessoa",
+    "name": "João Pessoa",
+    "country": "Brazil",
+    "coordinates": [
+      -34.877,
+      -7.115
+    ],
+    "populationMetro": "1.39M",
+    "altitudeM": 40,
+    "landscape": "Low-rise Atlantic coast with reefs and palms",
+    "purchasingPowerRank": 39
+  },
+  {
+    "id": "oruro",
+    "name": "Oruro",
+    "country": "Bolivia",
+    "coordinates": [
+      -67.1278,
+      -17.9829
+    ],
+    "populationMetro": "0.3M",
+    "altitudeM": 3706,
+    "landscape": "High-altitude mining city on the Altiplano",
+    "purchasingPowerRank": 65
+  }
+]

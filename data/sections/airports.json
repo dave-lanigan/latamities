@@ -1,0 +1,455 @@
+{
+  "guadalajara": {
+    "description": "GDL with strong domestic links and good US connections.",
+    "rideshareFromAirport": true,
+    "rideshareNote": "Pickup is from the dedicated off-terminal rideshare lot (Patio para Vehículos de Plataforma, under 1 km away; free C-01 shuttle from international arrivals), not the terminal curb.",
+    "iata": "GDL",
+    "flightLabel": "Guadalajara"
+  },
+  "buenos-aires": {
+    "description": "EZE for long-haul and AEP for regional hops.",
+    "rideshareFromAirport": true,
+    "iata": "BUE",
+    "flightLabel": "Buenos Aires"
+  },
+  "santiago": {
+    "description": "SCL with strong South America coverage and many long-haul options.",
+    "rideshareFromAirport": true,
+    "rideshareNote": "Rideshare works from designated pickup points, not the Arrivals kerb — Cabify runs the official airport van service, and Uber/Cabify/DiDi pick up at designated zones (Departures / “Transporte Privado” / parking structure).",
+    "iata": "SCL",
+    "flightLabel": "Santiago"
+  },
+  "lima": {
+    "description": "LIM is the region’s major connecting hub.",
+    "rideshareFromAirport": true,
+    "iata": "LIM",
+    "flightLabel": "Lima"
+  },
+  "bogota": {
+    "description": "BOG is one of the best-connected hubs in Latin America.",
+    "rideshareFromAirport": true,
+    "iata": "BOG",
+    "flightLabel": "Bogota"
+  },
+  "mexico-city": {
+    "description": "MEX with a vast domestic network plus AIFA overflow.",
+    "rideshareFromAirport": false,
+    "rideshareNote": "Uber/DiDi pickup is banned inside the terminal federal zone (enforced since March 2026); walk roughly 500 m–1.2 km outside the airport perimeter to meet a driver. Drop-offs to the airport still work.",
+    "iata": "MEX",
+    "flightLabel": "Mexico City"
+  },
+  "medellin": {
+    "description": "MDE with strong domestic connectivity.",
+    "rideshareFromAirport": true,
+    "iata": "MDE",
+    "flightLabel": "Medellin"
+  },
+  "cali": {
+    "description": "CLO with solid domestic links.",
+    "rideshareFromAirport": true,
+    "iata": "CLO",
+    "flightLabel": "Cali"
+  },
+  "rio-de-janeiro": {
+    "description": "GIG for international and SDU for domestic convenience.",
+    "rideshareFromAirport": true,
+    "iata": "RIO",
+    "flightLabel": "Rio de Janeiro"
+  },
+  "barranquilla": {
+    "description": "BAQ with easy domestic access.",
+    "rideshareFromAirport": true,
+    "iata": "BAQ",
+    "flightLabel": "Barranquilla"
+  },
+  "sao-paulo": {
+    "description": "GRU for global links and CGH for domestic speed.",
+    "rideshareFromAirport": true,
+    "iata": "SAO",
+    "flightLabel": "Sao Paulo"
+  },
+  "curitiba": {
+    "description": "CWB with good domestic service.",
+    "rideshareFromAirport": true,
+    "iata": "CWB",
+    "flightLabel": "Curitiba"
+  },
+  "caracas": {
+    "description": "CCS for regional access, subject to operational variability.",
+    "rideshareFromAirport": true,
+    "iata": "CCS",
+    "flightLabel": "Caracas"
+  },
+  "quito": {
+    "description": "UIO with decent regional access.",
+    "rideshareFromAirport": true,
+    "rideshareNote": "Rideshare apps are legal at UIO — pickups happen from the designated area at ground level. Some drivers may ask you to walk to a different pickup spot to avoid disputes with the taxi queue.",
+    "iata": "UIO",
+    "flightLabel": "Quito"
+  },
+  "montevideo": {
+    "description": "MVD with regional service and easy Buenos Aires links.",
+    "rideshareFromAirport": true,
+    "iata": "MVD",
+    "flightLabel": "Montevideo"
+  },
+  "asuncion": {
+    "description": "ASU handles regional connectivity well enough.",
+    "rideshareFromAirport": true,
+    "iata": "ASU",
+    "flightLabel": "Asuncion"
+  },
+  "la-paz": {
+    "description": "LPB (El Alto International Airport, in El Alto ~13 km from central La Paz) with domestic reach.",
+    "rideshareFromAirport": true,
+    "iata": "LPB",
+    "flightLabel": "La Paz"
+  },
+  "santa-cruz-de-la-sierra": {
+    "description": "VVI is an important Bolivian aviation hub.",
+    "rideshareFromAirport": true,
+    "iata": "VVI",
+    "flightLabel": "Santa Cruz de la Sierra"
+  },
+  "cochabamba": {
+    "description": "CBB provides domestic links with some limits.",
+    "rideshareFromAirport": true,
+    "iata": "CBB",
+    "flightLabel": "Cochabamba"
+  },
+  "san-salvador": {
+    "description": "SAL is one of Central America’s more useful regional hubs.",
+    "rideshareFromAirport": true,
+    "iata": "SAL",
+    "flightLabel": "San Salvador"
+  },
+  "cuenca": {
+    "description": "CUE with regional connections to Quito and Guayaquil.",
+    "rideshareFromAirport": true,
+    "rideshareNote": "Uber began operating in Cuenca in Nov 2025 but is still missing from Uber’s Ecuador directory, and local enforcement against unpermitted app drivers continued into Jul 2026. inDrive also available.",
+    "iata": "CUE",
+    "flightLabel": "Cuenca"
+  },
+  "arequipa": {
+    "description": "AQP with connections to Lima and Cusco.",
+    "rideshareFromAirport": true,
+    "iata": "AQP",
+    "flightLabel": "Arequipa"
+  },
+  "puebla": {
+    "description": "PBC is small; most travelers use MEX or the Puebla-CDMX express highway.",
+    "rideshareFromAirport": true,
+    "rideshareNote": "Pickup is in the parking area outside the terminal, not curbside.",
+    "iata": "PBC",
+    "flightLabel": "Puebla"
+  },
+  "salvador": {
+    "description": "SSA with good domestic coverage and some international routes.",
+    "rideshareFromAirport": true,
+    "iata": "SSA",
+    "flightLabel": "Salvador"
+  },
+  "cartagena": {
+    "description": "CTG with solid domestic links and growing Caribbean routes.",
+    "rideshareFromAirport": true,
+    "iata": "CTG",
+    "flightLabel": "Cartagena"
+  },
+  "cusco": {
+    "description": "CUZ with good Lima connections and some direct international routes.",
+    "rideshareFromAirport": true,
+    "iata": "CUZ",
+    "flightLabel": "Cusco"
+  },
+  "trujillo": {
+    "description": "TRU with domestic connections to Lima, plus a direct international route to Santiago (JetSMART, Mon/Fri/Sat). No direct Cusco flight — 1 stop via Lima (~2h50).",
+    "rideshareFromAirport": true,
+    "iata": "TRU",
+    "flightLabel": "Trujillo"
+  },
+  "bucaramanga": {
+    "description": "BGA with domestic links but limited direct international services.",
+    "rideshareFromAirport": true,
+    "iata": "BGA",
+    "flightLabel": "Bucaramanga"
+  },
+  "pereira": {
+    "description": "PEI with growing domestic and some international connections.",
+    "rideshareFromAirport": true,
+    "iata": "PEI",
+    "flightLabel": "Pereira"
+  },
+  "san-jose": {
+    "description": "SJO is the major regional hub with strong US and European connections.",
+    "rideshareFromAirport": true,
+    "rideshareNote": "Uber serves SJO, but drivers cannot pick up at the arrivals curb — expect a ~5-minute walk with bags to meet the driver. Ridesharing is in a legal grey area; official orange airport taxis have been bookable inside the Uber app since June 2026.",
+    "iata": "SJO",
+    "flightLabel": "San Jose"
+  },
+  "cordoba": {
+    "description": "COR with domestic links and some direct international routes.",
+    "rideshareFromAirport": true,
+    "iata": "COR",
+    "flightLabel": "Cordoba"
+  },
+  "manaus": {
+    "description": "MAO is one of the most important airports in the Amazon region.",
+    "rideshareFromAirport": true,
+    "iata": "MAO",
+    "flightLabel": "Manaus"
+  },
+  "belo-horizonte": {
+    "description": "CNF (Confins) for major routes; PLU (Pampulha) for select domestic hops.",
+    "rideshareFromAirport": true,
+    "iata": "BHZ",
+    "flightLabel": "Belo Horizonte"
+  },
+  "florianopolis": {
+    "description": "FLN with solid domestic connections.",
+    "rideshareFromAirport": true,
+    "iata": "FLN",
+    "flightLabel": "Florianopolis"
+  },
+  "fortaleza": {
+    "description": "FOR with domestic coverage and some international routes.",
+    "rideshareFromAirport": true,
+    "iata": "FOR",
+    "flightLabel": "Fortaleza"
+  },
+  "recife": {
+    "description": "REC with solid domestic coverage and some international routes.",
+    "rideshareFromAirport": true,
+    "iata": "REC",
+    "flightLabel": "Recife"
+  },
+  "merida": {
+    "description": "MID with good domestic links and some US connections.",
+    "rideshareFromAirport": false,
+    "rideshareNote": "Rideshare apps are not permitted to pick up inside MID; walk about 1 km to Av. Aviación (5–7 min, with luggage) to meet a driver. Only authorized taxis pick up at the curb.",
+    "iata": "MID",
+    "flightLabel": "Merida"
+  },
+  "leon": {
+    "description": "BJX (Del Bajío) serving León and Guanajuato with strong US and domestic links.",
+    "rideshareFromAirport": false,
+    "rideshareNote": "No rideshare pickup is authorized inside BJX; drivers cancel or ask you to walk out onto the Silao–León highway shoulder. Drop-off only — leave via authorized taxi, UNEBUS bus, rental car, or a pre-booked transfer.",
+    "iata": "BJX",
+    "flightLabel": "Leon"
+  },
+  "tegucigalpa": {
+    "description": "XPL / Palmerola is now the main international airport for Tegucigalpa, about 70 km from the city; the old TGU/Toncontín airport mainly handles limited domestic or special operations.",
+    "rideshareFromAirport": true,
+    "rideshareNote": "Uber operates in Tegucigalpa, but for Palmerola arrivals a pre-arranged shuttle, hotel transfer, or trusted taxi is still the safer default for the long airport-to-city ride.",
+    "iata": "XPL",
+    "flightLabel": "Palmerola / Tegucigalpa"
+  },
+  "guatemala-city": {
+    "description": "GUA is Guatemala’s main airport — the fourth-busiest in Central America — with strong US and regional connections.",
+    "rideshareFromAirport": true,
+    "iata": "GUA",
+    "flightLabel": "Guatemala City"
+  },
+  "managua": {
+    "description": "MGA with regional Central American connections plus direct US flights (Miami, Houston, Fort Lauderdale) and Mexico City.",
+    "rideshareFromAirport": false,
+    "rideshareNote": "Uber does not operate in Nicaragua. Local ride-hailing apps inDrive, Ray and Aventón serve MGA.",
+    "iata": "MGA",
+    "flightLabel": "Managua"
+  },
+  "san-pedro-sula": {
+    "description": "SAP is the busiest airport in Honduras with US and regional connections.",
+    "rideshareFromAirport": true,
+    "iata": "SAP",
+    "flightLabel": "San Pedro Sula"
+  },
+  "valparaiso": {
+    "description": "No commercial airport; SCL (Santiago) is 90 minutes away.",
+    "rideshareFromAirport": false,
+    "rideshareNote": "The nearest commercial airport is SCL in Santiago (~90 min away) — rideshare is available there from designated pickup points (Cabify official vans since May 2025; Uber/Cabify/DiDi at designated zones), not the Arrivals kerb.",
+    "iata": "VAP",
+    "flightLabel": "Valparaiso"
+  },
+  "concepcion": {
+    "description": "CCP with domestic links to Santiago and some southern destinations.",
+    "rideshareFromAirport": true,
+    "iata": "CCP",
+    "flightLabel": "Concepcion"
+  },
+  "mendoza": {
+    "description": "MDZ with domestic links and some direct international routes.",
+    "rideshareFromAirport": true,
+    "iata": "MDZ",
+    "flightLabel": "Mendoza"
+  },
+  "porto-alegre": {
+    "description": "POA with wide domestic coverage and direct international routes to Buenos Aires and Santiago.",
+    "rideshareFromAirport": true,
+    "iata": "POA",
+    "flightLabel": "Porto Alegre"
+  },
+  "panama-city": {
+    "description": "PTY (Tocumen) is the major hub of Central America with extensive direct connections across the Americas.",
+    "rideshareFromAirport": true,
+    "iata": "PTY",
+    "flightLabel": "Panama City"
+  },
+  "sucre": {
+    "description": "SRE with connections to La Paz, Cochabamba, and Santa Cruz.",
+    "rideshareFromAirport": true,
+    "iata": "SRE",
+    "flightLabel": "Sucre"
+  },
+  "ibague": {
+    "description": "IBE (Perales) with connections to Bogotá and Medellín (Clic Air, seasonal). The new Perales terminal opened in 2018; current work is upgrades and international projection at Perales, not a new airport.",
+    "rideshareFromAirport": true,
+    "iata": "IBE",
+    "flightLabel": "Ibague"
+  },
+  "santa-marta": {
+    "description": "SMR (Simón Bolívar) with flights to Bogotá, Medellín, Cali, Pereira, and Bucaramanga, plus Copa to Panama City–Tocumen — its only international route.",
+    "rideshareFromAirport": true,
+    "iata": "SMR",
+    "flightLabel": "Santa Marta"
+  },
+  "chiclayo": {
+    "description": "CIX (Capitán FAP José Abelardo Quiñones Gonzáles International Airport) with connections to Lima and some coastal cities.",
+    "rideshareFromAirport": true,
+    "iata": "CIX",
+    "flightLabel": "Chiclayo"
+  },
+  "piura": {
+    "description": "PIU (Cap. FAP Guillermo Concha Iberico International Airport) with only one direct destination: Lima.",
+    "rideshareFromAirport": true,
+    "iata": "PIU",
+    "flightLabel": "Piura"
+  },
+  "iquitos": {
+    "description": "IQT (Coronel FAP Francisco Secada Vignetta) with flights to Lima and some other jungle cities.",
+    "rideshareFromAirport": true,
+    "iata": "IQT",
+    "flightLabel": "Iquitos"
+  },
+  "chimbote": {
+    "description": "Chimbote’s own airfield (CHM, Tnte. FAP Jaime Montreuil Morales) has had no regular scheduled passenger flights since at least Dec 2022. Nearest airports with scheduled flights: Huaraz/Anta (ATA, ~104 km) and Trujillo (TRU, ~135 km); Lima is ~420 km south.",
+    "rideshareFromAirport": false,
+    "rideshareNote": "CHM has no scheduled commercial flights, so there is no airport pickup — inDrive operates in Chimbote city itself.",
+    "iata": "CHM",
+    "flightLabel": "Chimbote"
+  },
+  "guayaquil": {
+    "description": "GYE (José Joaquín de Olmedo) is Ecuador's second-busiest airport (Quito's UIO is busiest) with direct flights across the Americas and to Miami/Europe.",
+    "rideshareFromAirport": true,
+    "iata": "GYE",
+    "flightLabel": "Guayaquil"
+  },
+  "santo-domingo": {
+    "description": "Santo Domingo de los Colorados Airport (SESD) has no scheduled commercial flights — general aviation/charter only. Routing via Quito (UIO, ~2.5 h) or Guayaquil (GYE, ~3 h) is the only option.",
+    "rideshareFromAirport": false,
+    "rideshareNote": "There is no commercial airport to rideshare from (SESD has no scheduled flights). Uber operates in the city itself."
+  },
+  "manta": {
+    "description": "Small regional airport; routing through Guayaquil typical.",
+    "rideshareFromAirport": true,
+    "iata": "MEC",
+    "flightLabel": "Manta"
+  },
+  "cucuta": {
+    "description": "CUC (Camilo Daza) with connections to major Colombian cities.",
+    "rideshareFromAirport": true,
+    "iata": "CUC",
+    "flightLabel": "Cucuta"
+  },
+  "manizales": {
+    "description": "MZL (La Nubia) with connections to major cities; often access via Medellín.",
+    "rideshareFromAirport": true,
+    "iata": "MZL",
+    "flightLabel": "Manizales"
+  },
+  "villavicencio": {
+    "description": "VVC (La Vanguardia) with connections to Bogotá and other cities.",
+    "rideshareFromAirport": true,
+    "iata": "VVC",
+    "flightLabel": "Villavicencio"
+  },
+  "pasto": {
+    "description": "PSO (Antonio Nariño) with domestic connections to Bogotá, Cali, and Medellín. Quito is reachable only via connecting flights through Bogotá.",
+    "rideshareFromAirport": true,
+    "iata": "PSO",
+    "flightLabel": "Pasto"
+  },
+  "monteria": {
+    "description": "MTR (Los Garzones) with connections to major cities.",
+    "rideshareFromAirport": true,
+    "iata": "MTR",
+    "flightLabel": "Monteria"
+  },
+  "valledupar": {
+    "description": "VUP (Alfonso López Pumarejo) with connections to Bogotá, Barranquilla, and Medellín.",
+    "rideshareFromAirport": true,
+    "iata": "VUP",
+    "flightLabel": "Valledupar"
+  },
+  "armenia": {
+    "description": "AXM (El Edén International, ~15 km away in La Tebaida) with domestic connections. Pereira’s Matecaña (PEI) is ~45–50 km away.",
+    "rideshareFromAirport": true,
+    "iata": "AXM",
+    "flightLabel": "Armenia"
+  },
+  "oaxaca": {
+    "description": "OAX (Oaxaca International) has domestic links to Mexico City and other Mexican hubs, plus limited international service.",
+    "rideshareFromAirport": false,
+    "rideshareNote": "Uber/DiDi do not operate at OAX, or in Oaxaca at all. Only authorized taxis and colectivos pick up, sold at the official counter inside arrivals.",
+    "iata": "OAX",
+    "flightLabel": "Oaxaca"
+  },
+  "monterrey": {
+    "description": "MTY is a major northern hub with strong domestic and US connectivity.",
+    "rideshareFromAirport": true,
+    "iata": "MTY",
+    "flightLabel": "Monterrey"
+  },
+  "puerto-vallarta": {
+    "description": "PVR has strong Mexico, US, and Canada service and sits close to town.",
+    "rideshareFromAirport": false,
+    "rideshareNote": "No Uber/DiDi pickup at the terminal — there is no designated pickup point at PVR. Rideshare pickup is across the pedestrian bridge over Hwy 200, off airport property. The airport curb belongs to the licensed taxi/shuttle concession.",
+    "iata": "PVR",
+    "flightLabel": "Puerto Vallarta"
+  },
+  "mazatlan": {
+    "description": "MZT has domestic flights and seasonal international service.",
+    "rideshareFromAirport": false,
+    "rideshareNote": "Rideshare cannot load at the terminal curb — the authorized taxi/colectivo concession holds pickup. Uber/DiDi work in the city and for drop-offs to the airport; some drivers meet across the highway (e.g. the Domino’s lot), but there is no confirmed designated pickup.",
+    "iata": "MZT",
+    "flightLabel": "Mazatlan"
+  },
+  "veracruz": {
+    "description": "VER connects mainly through Mexico City and regional Mexican routes.",
+    "rideshareFromAirport": true,
+    "iata": "VER",
+    "flightLabel": "Veracruz"
+  },
+  "belem": {
+    "description": "BEL has extensive domestic service and some international links.",
+    "rideshareFromAirport": true,
+    "iata": "BEL",
+    "flightLabel": "Belém"
+  },
+  "vitoria": {
+    "description": "VIX has domestic connections through Brazil’s larger hubs.",
+    "rideshareFromAirport": true,
+    "iata": "VIX",
+    "flightLabel": "Vitória"
+  },
+  "joao-pessoa": {
+    "description": "JPA provides domestic links, mainly through São Paulo, Rio, Recife, and Brasília.",
+    "rideshareFromAirport": true,
+    "iata": "JPA",
+    "flightLabel": "João Pessoa"
+  },
+  "oruro": {
+    "description": "ORU (Juan Mendoza Airport) with one scheduled nonstop: Cochabamba (BoA, ~daily, 35 min). No La Paz nonstop.",
+    "rideshareFromAirport": true,
+    "iata": "ORU",
+    "flightLabel": "Oruro"
+  }
+}
