@@ -47,7 +47,8 @@ const allSectionMaps = [
   ...requiredSections,
   ['food-and-drink.json', citySections.foodAndDrink],
   ['places.json', citySections.places],
-  ['outdoors.json', citySections.outdoors]
+  ['outdoors.json', citySections.outdoors],
+  ['activities.json', citySections.activities]
 ]
 
 for (const [file, section] of allSectionMaps) {
@@ -90,6 +91,7 @@ console.log(`  foodAndDrink: ${Object.keys(citySections.foodAndDrink).length}/${
 console.log(`  airport IATA: ${Object.values(citySections.airports).filter((a) => a.iata).length}/${coreIds.size}`)
 console.log(`  places:       ${Object.keys(citySections.places).length}/${coreIds.size}`)
 console.log(`  outdoors:     ${Object.keys(citySections.outdoors).length}/${coreIds.size}`)
+console.log(`  activities:   ${Object.keys(citySections.activities).length}/${coreIds.size}`)
 
 if (warnings.length) {
   console.warn(`\nWarnings (${warnings.length}):`)

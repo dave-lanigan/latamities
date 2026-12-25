@@ -1,0 +1,1722 @@
+{
+  "guadalajara": {
+    "running": {
+      "blurb": "Bosque Los Colomos has three jogging trails: one of 5 km and two of 3 km, per Jalisco's official tourism site.",
+      "sourceUrl": "https://visitjalisco.mx/blog/bosque-los-colomos-en-guadalajara-un-refugio-natural-por-descubrir?lang=en"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Guadalajara; the nearest notable surf town is Sayulita, approx. 300 km away by road, where the main beach is used for surf lessons.",
+      "sourceUrl": "https://www.visitanayarit.com/en/sayulita-a-guide-to-discovering-the-surf-pueblo-magico/"
+    },
+    "golfing": {
+      "blurb": "Atlas Country Club in El Salto, on the Guadalajara-Chapala road, is an 18-hole, par-72 course; check the club site for visitor access.",
+      "sourceUrl": "https://country.atlas.com.mx/",
+      "links": [
+        {
+          "label": "Atlas Country Club",
+          "url": "https://country.atlas.com.mx/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Barranca de Huentitán, on Guadalajara's northern edge, has a mapped network of 38 trails graded by distance and difficulty, per the city government.",
+      "sourceUrl": "https://guadalajara.gob.mx/noticia/sectoriza-proteccin-civil-y-bomberos-de-guadalajara-la-barranca-de-huentitn-"
+    }
+  },
+  "buenos-aires": {
+    "running": {
+      "blurb": "Reserva Ecológica Costanera Sur has six freely usable trails in four circuits, with more than 10 km of paths through woods, lagoons and grasslands to river viewpoints.",
+      "sourceUrl": "https://cdn2.buenosaires.gob.ar/turismo/guia-reserva-ecologica.pdf"
+    },
+    "surfing": {
+      "blurb": "No ocean surf in Buenos Aires, which sits on the Río de la Plata. The nearest notable surf is Mar del Plata (Playa Grande is its surfing area), approx. 400 km south.",
+      "sourceUrl": "https://www.turismomardelplata.gob.ar/ASP/EN/detalles-playas.asp?Cod_Lugar=58146&desc_lugar=Accesos+P%FAblicos+a+Playas+de+Punta+Mogotes&desc_calle=Ver%20Observaciones&numero=&zona=Punta%20Mogotes,%20Playa"
+    },
+    "golfing": {
+      "blurb": "The public Campo Municipal de Golf Juan Bautista Segura in Palermo (Parque Tres de Febrero) is the easy-access option, with practice cages and golf schools.",
+      "sourceUrl": "https://turismo.buenosaires.gob.ar/es/otros-establecimientos/campo-de-golf-de-la-ciudad",
+      "links": [
+        {
+          "label": "Campo de Golf de la Ciudad (Buenos Aires Turismo)",
+          "url": "https://turismo.buenosaires.gob.ar/es/otros-establecimientos/campo-de-golf-de-la-ciudad"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "No major trek near the city; the Sierra de la Ventana / Parque Provincial Ernesto Tornquist area, approx. 550 km away (overnight bus), offers guided trails such as the 6-hour round-trip Hueco de la Ventana and Garganta del Diablo.",
+      "sourceUrl": "https://sifap.gob.ar/areas-protegidas/cerro-de-la-ventana/370"
+    }
+  },
+  "santiago": {
+    "running": {
+      "blurb": "Parque Metropolitano (Parquemet) has marked trails including Sendero Zorro Vidal (1.2 km) and Sendero Atacameño (1.6 km) on the official park map.",
+      "sourceUrl": "https://mapas.parquemet.cl/doc/MapaParque-DIC2022.pdf"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Santiago. Pichilemu and its Punta de Lobos break are 212 km south of Santiago per SERNATUR; Concón/Maitencillo are closer, approx. 120-150 km.",
+      "sourceUrl": "https://chileestuyo.cl/destino/pichilemu/"
+    },
+    "golfing": {
+      "blurb": "Club de Golf Mapocho in Pudahuel is a public, pay-and-play course listed by the Chilean Golf Federation, open daily except specified holidays.",
+      "sourceUrl": "https://chilegolf.cl/sitio/clubes/payandplay",
+      "links": [
+        {
+          "label": "Club de Golf Mapocho",
+          "url": "https://golfmapocho.cl/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Natural Aguas de Ramón in La Reina, run by the municipal Asociación Parque Cordillera, offers precordillera trekking trails at the city's edge; Cajón del Maipo is approx. 1-2 hours southeast.",
+      "sourceUrl": "https://asociacionparquecordillera.cl/red-de-parques/aguas-de-ramon/"
+    }
+  },
+  "lima": {
+    "running": {
+      "blurb": "The Malecón de Miraflores clifftop promenade is a popular running route, about 5 km along the Costa Verde cliffs.",
+      "sourceUrl": "https://www.miraflores.gob.pe/un-domingo-relajante-por-los-malecones-de-miraflores-en-medio-de-tanto-estres-por-el-coronavirus/"
+    },
+    "surfing": {
+      "blurb": "Surf breaks on the Costa Verde in the city include Makaha, Waikiki and Punta Roquitas in Miraflores and La Herradura in Chorrillos. Punta Hermosa and San Bartolo, approx 40 km south, are the main surf towns nearby.",
+      "sourceUrl": "https://www.peru.travel/experiences/surfing-in-lima"
+    },
+    "golfing": {
+      "blurb": "Lima Golf Club in San Isidro and Los Inkas Golf Club in Santiago de Surco are the main in-city courses; both are private members' clubs, so access is not public. No public practice range was verified in official sources.",
+      "sourceUrl": "https://losinkasgolfclub.com/golf/",
+      "links": [
+        {
+          "label": "Lima Golf Club",
+          "url": "https://www.limagolfclub.org.pe/"
+        },
+        {
+          "label": "Los Inkas Golf Club",
+          "url": "https://losinkasgolfclub.com/golf/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Marcahuasi, a stone-forest plateau above San Pedro de Casta, is approx 3 hours from Lima by road, then approx a 4-hour walk up to the plateau.",
+      "sourceUrl": "https://www.peru.travel/stories/4-amazing-places-to-camp-on-the-outskirts-of-lima"
+    }
+  },
+  "bogota": {
+    "running": {
+      "blurb": "Parque Metropolitano Simón Bolívar has a 3,160 m jogging track and a 4 km external circuit used by runners and cyclists. The Sunday/holiday Ciclovía also closes major avenues across the city.",
+      "sourceUrl": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/parque-simon-bolivar-de-bogota-planes-y-actividades-para-disfrutar"
+    },
+    "surfing": {
+      "blurb": "No surf — Bogotá is inland in the Andes. The nearest notable surf is on the Caribbean coast around Cartagena and Barranquilla, approx. 1,000 km away by road.",
+      "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
+    },
+    "golfing": {
+      "blurb": "The easy-access option is the public Campo de Golf La Florida, run with the city sports institute and the Colombian Golf Federation, with a practice platform/driving range. Private member clubs include Country Club de Bogotá and Club Los Lagartos.",
+      "sourceUrl": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/bogota-abre-las-puertas-del-glof-mas-ciudadanos-campo-la-florida",
+      "links": [
+        {
+          "label": "Campo de Golf La Florida (public, Bogotá city)",
+          "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/bogota-abre-las-puertas-del-glof-mas-ciudadanos-campo-la-florida"
+        },
+        {
+          "label": "Country Club de Bogotá",
+          "url": "https://www.countryclubdebogota.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Natural Chingaza, approx. 50 km northeast via La Calera/Guasca, has páramo trails including Cuchillas de Siecha (7.5 km, 4–5 hours) and the Lagunas de Siecha. Entry is regulated and guided visits must be arranged in advance.",
+      "sourceUrl": "https://www.parquesnacionales.gov.co/ecoturismo-especial/chingaza-entre-paramos-osos-y-frailejones/"
+    }
+  },
+  "mexico-city": {
+    "running": {
+      "blurb": "Bosque de Chapultepec's Second Section has the El Sope runners' track, a clay and tezontle circuit listed by the city tourism site for running.",
+      "sourceUrl": "https://mexicocity.cdmx.gob.mx/category/deportes-urbanos-parques-y-ecoturismo/?lang=en"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Mexico City; the nearest notable surf is Acapulco, approx. 380 km away by road, where Playa Revolcadero is the main surf beach.",
+      "sourceUrl": "https://visitacapulco.travel/surf/"
+    },
+    "golfing": {
+      "blurb": "Club de Golf Chapultepec in Naucalpan, in the metro area, is the city's best-known course; it is a private club, so check access with the club.",
+      "sourceUrl": "https://www.clubdegolfchapultepec.com/",
+      "links": [
+        {
+          "label": "Club de Golf Chapultepec",
+          "url": "https://www.clubdegolfchapultepec.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "The city tourism site lists Bosque de Tlalpan for trail running and hiking, and Parque Nacional Los Dinamos and Cumbres del Ajusco on the city's southern edge, approx. 25-40 km from the centre.",
+      "sourceUrl": "https://mexicocity.cdmx.gob.mx/category/deportes-urbanos-parques-y-ecoturismo/?lang=en"
+    }
+  },
+  "medellin": {
+    "running": {
+      "blurb": "Medellín's Sunday Ciclovías/Vías Activas Saludables close streets for runners and cyclists; the city reported 47 km operating in 2024, including a runners-only route opened that year.",
+      "sourceUrl": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/las-ciclovias-de-medellin-cumplen-40-anos-transformando-a-la-ciudad-y-a-sus-habitantes/"
+    },
+    "surfing": {
+      "blurb": "No surf — Medellín is inland. The nearest notable surf is on the Pacific coast around Buenaventura, approx. 450 km away by road, with better-known Pacific breaks near Nuquí reached by air/boat.",
+      "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
+    },
+    "golfing": {
+      "blurb": "Golf is at private member clubs: Club Campestre de Medellín (El Poblado, plus Llanogrande in Rionegro) and Club Campestre El Rodeo (Medellín, plus La Macarena in Rionegro). No public course was verified.",
+      "sourceUrl": "https://federacioncolombianadegolf.com/clubes/",
+      "links": [
+        {
+          "label": "Club Campestre de Medellín",
+          "url": "https://www.clubcampestre.co/"
+        },
+        {
+          "label": "Club Campestre El Rodeo",
+          "url": "https://comunicaciones.clubelrodeo.co/historia-macarena/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Arví, in the hills above the city and reached by Metrocable, has guided and self-guided forest trails of approx. 1–4 hours, including the Camino de la Cuesta. Bigger mountain treks require leaving the Aburrá Valley.",
+      "sourceUrl": "https://parquearvi.org/preguntas-frecuentes/1/preguntas-frecuentes-parque-arvi/"
+    }
+  },
+  "cali": {
+    "running": {
+      "blurb": "Cali's Sunday Ciclovida was expanded to 58 km, per the city in November 2025, and is used for walking, running, cycling and skating.",
+      "sourceUrl": "https://www.cali.gov.co/boletines/publicaciones/190316/la-ciclovida-se-expande-a-58-kilometros-un-hito-para-la-salud-la-convivencia-y-la-recuperacion-de-cali/"
+    },
+    "surfing": {
+      "blurb": "No surf in Cali itself. The nearest coast is Buenaventura on the Pacific, approx. 115 km west, where beaches near the port have hosted surf tournaments.",
+      "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
+    },
+    "golfing": {
+      "blurb": "Golf is at two private clubs south of the city: Club Campestre de Cali and Club Farallones, whose course measures 7,413 yards and includes Colombia's only par 6, per the club.",
+      "sourceUrl": "https://colombia.travel/es/reuniones/cali-industria-de-reuniones",
+      "links": [
+        {
+          "label": "Club Campestre de Cali — golf",
+          "url": "https://campestrecali.com/deportes/golf/"
+        },
+        {
+          "label": "Club Farallones — golf",
+          "url": "https://testing.clubfarallones.org/golf/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Natural Farallones de Cali starts at the city's edge in Pance: the Pico de Loro trail is 4.5 km with a medium-high difficulty rating, and Peñas Blancas is another marked day hike. Both are day-visit only with set entry hours.",
+      "sourceUrl": "https://old.parquesnacionales.gov.co/portal/es/ecoturismo/parques/region-pacifico/parque-nacional-natural-farallones-de-cali/actividades-ecoturisticas/"
+    }
+  },
+  "rio-de-janeiro": {
+    "running": {
+      "blurb": "Parque Tom Jobim has a 7.5 km track around Lagoa Rodrigo de Freitas, the city's main flat waterfront running loop.",
+      "sourceUrl": "https://www.rio.rj.gov.br/web/guest/exibeconteudo?id=7561573"
+    },
+    "surfing": {
+      "blurb": "Praia da Macumba in Recreio dos Bandeirantes is an established surf beach, approx. 35-40 km west of the Zona Sul.",
+      "sourceUrl": "https://aplicnt.camara.rj.gov.br/APL/Legislativos/scpro.nsf/be427c4dca9c884e0325863200569357/585ab95b2edc95bd03258c3500685e95?OpenDocument"
+    },
+    "golfing": {
+      "blurb": "Rio has three official courses within approx. 20 km of the centre - Gávea, Itanhangá and Campo Olímpico in Barra da Tijuca - all offering tourist green fees with advance tee-time booking.",
+      "sourceUrl": "https://www.turismo.rj.gov.br/noticias/golfe/",
+      "links": [
+        {
+          "label": "Campo Olímpico de Golfe",
+          "url": "https://www.rioogc.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional da Tijuca sits inside the city, approx. 15-20 km from the centre, with the Pedra da Gávea and Pedra Bonita summit trails as its major hikes.",
+      "sourceUrl": "https://parquenacionaldatijuca.rio/wp-content/uploads/2026/02/SEI_022942397_Protocolo_Operacional_da_Visitacao_atualizado-23.02.26.pdf"
+    }
+  },
+  "barranquilla": {
+    "running": {
+      "blurb": "The Gran Malecón runs 5.5 km along the west bank of the Río Magdalena and is the city's main waterfront route for walking and outdoor exercise.",
+      "sourceUrl": "https://barranquilla.gov.co/descubre/conoce-a-barranquilla/sitios-de-interes/gran-malecon"
+    },
+    "surfing": {
+      "blurb": "Surf is at Puerto Colombia, approx. 15 km northwest, at spots including Pradomar, Punta Roca and El Malecón Spot listed by the national surf federation/MinDeporte.",
+      "sourceUrl": "https://www.mindeporte.gov.co/index.php/files/a08e4327-0589-497c-b06e-ada4d33fec38/a08e44cf-2282-4444-bab2-41d794b99f95/propuesta-FEDE-SURF-retoma-de-practica-deportiva.pdf"
+    },
+    "golfing": {
+      "blurb": "Golf is at two private clubs toward Puerto Colombia: Country Club de Barranquilla (Sabanilla site, Km 10 on the old Puerto Colombia road) and Club Lagos de Caujaral. No public course was verified.",
+      "sourceUrl": "https://federacioncolombianadegolf.com/noticias/lagos-de-caujaral-lidera-zonal-de-costa-atlantica-de-copa-colombia/",
+      "links": [
+        {
+          "label": "Country Club de Barranquilla — golf",
+          "url": "https://country.com.co/deportes/golf/"
+        },
+        {
+          "label": "Club Lagos de Caujaral",
+          "url": "https://www.lagosdecaujaral.com/el-club/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "There is no major mountain trek near Barranquilla. The closest protected-area walking is Vía Parque Isla de Salamanca, whose Los Cocos entrance is at Km 11.6 on the Barranquilla–Ciénaga road, with terrestrial and aquatic circuits; Tayrona and the Sierra Nevada are approx. 2.5–3 hours east.",
+      "sourceUrl": "https://old.parquesnacionales.gov.co/portal/es/parques-nacionales-naturales-de-colombia-reabre-su-area-protegida-numero-21/"
+    }
+  },
+  "sao-paulo": {
+    "running": {
+      "blurb": "Parque Ibirapuera has marked running and walking routes of 1.5 km, 3 km and a 6 km loop around the park.",
+      "sourceUrl": "https://prefeitura.sp.gov.br/web/vila_mariana/w/noticias/75432"
+    },
+    "surfing": {
+      "blurb": "There is no surf in São Paulo itself. The nearest established surf beach is Praia do Tombo in Guarujá, approx. 85-95 km from the centre.",
+      "sourceUrl": "https://www.guaruja.sp.gov.br/praias"
+    },
+    "golfing": {
+      "blurb": "São Paulo Golf Club in Santo Amaro is the in-city course, but access is member/guest-oriented; no easy-access public course or standalone practice range was verified from an official source.",
+      "sourceUrl": "https://www.spgc.com.br/",
+      "links": [
+        {
+          "label": "São Paulo Golf Club",
+          "url": "https://www.spgc.com.br/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Estadual da Cantareira on the city's north edge, approx. 15 km from the centre, has the 6-7 km Trilha da Pedra Grande to a viewpoint over São Paulo.",
+      "sourceUrl": "https://guiadeareasprotegidas.sp.gov.br/trilha/trilha-da-pedra-grande/"
+    }
+  },
+  "curitiba": {
+    "running": {
+      "blurb": "Parque Barigui has predominantly flat running tracks of 3.3 km and 5 km.",
+      "sourceUrl": "https://www.curitiba.pr.gov.br/noticias/dia-do-desafio/42292"
+    },
+    "surfing": {
+      "blurb": "There is no surf in Curitiba itself. The nearest surf beaches are on the Paraná coast around Matinhos and Pontal do Paraná, approx. 100-110 km away.",
+      "sourceUrl": "https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368kcb0&id=1842"
+    },
+    "golfing": {
+      "blurb": "Graciosa Country Club in Cabral has a golf course a few minutes from the centre; access is club-based rather than fully public.",
+      "sourceUrl": "https://graciosacountryclub.com.br/o-graciosa/",
+      "links": [
+        {
+          "label": "Graciosa Country Club",
+          "url": "https://www.graciosa.com.br/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Estadual Pico Paraná, approx. 60 km northeast in Campina Grande do Sul/Antonina, has a 10 km trail to Pico Paraná (1,877 m), the highest peak in southern Brazil.",
+      "sourceUrl": "https://www.parana.pr.gov.br/aen/Noticia/Apos-chuvas-intensas-IAT-alerta-sobre-riscos-da-trilha-do-Parque-Estadual-Pico-Parana"
+    }
+  },
+  "caracas": {
+    "running": {
+      "blurb": "Parque de Recreación Generalísimo Francisco de Miranda (Parque del Este) is an 82-hectare park INPARQUES notes runners use from 5:00 a.m.; no official route length was found.",
+      "sourceUrl": "https://www.inparques.gob.ve/Parques de Recreacion/francisco-de-miranda.html"
+    },
+    "surfing": {
+      "blurb": "No surf in Caracas itself; head approx. 60–80 km east to Playa La Punta at Los Caracas, La Guaira, which has hosted rounds of Venezuela's national surf circuit, per the Miranda state government.",
+      "sourceUrl": "https://www.miranda.gob.ve/index.php/playa-chirimena-sera-sede-del-nacional-de-surf/"
+    },
+    "golfing": {
+      "blurb": "Caracas has four federation-listed clubs (Izcaragua, Caracas Country Club, Lagunita, Valle Arriba); easy public access or a public practice range could not be verified, so treat them as private/member clubs.",
+      "sourceUrl": "https://www.cgacaracas.golf/nosotros",
+      "links": [
+        {
+          "label": "Caracas Country Club",
+          "url": "https://www.caracascountryclub.org/"
+        },
+        {
+          "label": "Federación Venezolana de Golf clubs",
+          "url": "https://fvg.org/Clubsites"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Waraira Repano (El Ávila) rises directly above Caracas, with heavily used sport/nature routes including Sabas Nieves, La Julia and El Banco per INPARQUES.",
+      "sourceUrl": "https://www.inparques.gob.ve/Parques Nacionales/waraira.html"
+    }
+  },
+  "quito": {
+    "running": {
+      "blurb": "Parque La Carolina has the 'Pista Azul', a 780 m oval synthetic athletics track open for running.",
+      "sourceUrl": "https://www.quitoinforma.gob.ec/2018/08/27/cuidemos-la-pista-azul-del-parque-la-carolina/"
+    },
+    "surfing": {
+      "blurb": "None: Quito is inland in the Andes. The nearest notable surf town is Montañita on the coast, approx 400 km away.",
+      "sourceUrl": "https://ecuador.travel/en/adventure/"
+    },
+    "golfing": {
+      "blurb": "Quito Tenis y Golf Club has a par-72 course with a driving range and putting/chipping greens; it is a private club. Arrayanes Country Club in Puembo is the other federated course in the Quito area.",
+      "sourceUrl": "https://qtgc.com/deportes/golf-3/",
+      "links": [
+        {
+          "label": "Quito Tenis y Golf Club",
+          "url": "https://qtgc.com/deportes/golf-3/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Cotopaxi National Park, approx 50-70 km (approx 1.5-2 hours) south, has páramo trails including the Limpiopungo lagoon loop and the climb toward the José Rivas refuge.",
+      "sourceUrl": "https://www.ambienteyenergia.gob.ec/ambiente/wp-content/plugins/download-monitor/download.php?id=798&force=0"
+    }
+  },
+  "montevideo": {
+    "running": {
+      "blurb": "The Rambla de Montevideo is the city's main running route, totaling approx. 20 km from Escollera Sarandí to Arroyo Carrasco per the Intendencia.",
+      "sourceUrl": "https://montevideo.gub.uy/areas-tematicas/cultura-y-tiempo-libre/parques/rambla"
+    },
+    "surfing": {
+      "blurb": "No ocean surf on Montevideo's Río de la Plata beaches. The nearest notable surf is east in Maldonado/Rocha (Punta del Este approx. 135 km; Rocha, declared Uruguay's surf capital, approx. 200+ km).",
+      "sourceUrl": "https://www.diputados.gub.uy/wp-content/uploads/2021/11/0647.pdf"
+    },
+    "golfing": {
+      "blurb": "Club de Golf del Uruguay in Punta Carretas and Club de Golf del Cerro (18 holes on municipal land) are the city courses; Cerro has been discussed as a future public course but full public access was not verified.",
+      "sourceUrl": "https://www.aug.org.uy/clubes/club-de-golf-del-cerro",
+      "links": [
+        {
+          "label": "Club de Golf del Uruguay",
+          "url": "https://www.cgu.uy/"
+        },
+        {
+          "label": "Club de Golf del Cerro",
+          "url": "https://clubdegolfdelcerro.org/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "No major trek near Montevideo; the standout is Quebrada de los Cuervos in Treinta y Tres, approx. 330 km away (Ruta 8 km 306 plus approx. 24 km of local road), with interpretive trails of varying difficulty through rocky gorge and subtropical vegetation, per Uruguay's Ministry of Education and Culture.",
+      "sourceUrl": "https://www.gub.uy/ministerio-educacion-cultura/sites/ministerio-educacion-cultura/files/2024-06/Dosier%20Folclore.pdf"
+    }
+  },
+  "asuncion": {
+    "running": {
+      "blurb": "Costanera Sur is an 8.1 km waterfront route from Avenida Colón to Cerro Lambaré with a linear park and sports areas, per the Municipalidad de Asunción.",
+      "sourceUrl": "https://www.asuncion.gov.py/intendencia/inauguran-flamante-costanera-sur-de-81-km-que-se-extiende-desde-la-avenida-colon-hasta-el-cerro-lambare"
+    },
+    "surfing": {
+      "blurb": "No surf in landlocked Asunción. The nearest notable ocean surf is Brazil's Santa Catarina coast, approx. 1,370 km away by road — Praia Central in Navegantes hosts Brazilian national surf circuit events, per the Navegantes municipality.",
+      "sourceUrl": "https://navegantes.sc.gov.br/2026/05/26/estreia-do-circuito-navegantes-de-surf-2026-reune-102-atletas-na-praia-central/"
+    },
+    "golfing": {
+      "blurb": "Asunción Golf Club on Ruta Transchaco Km 9 has 18 holes on 47 landscaped hectares and a driving range; visitor access terms were not verified.",
+      "sourceUrl": "https://www.asunciongolfclub.com/",
+      "links": [
+        {
+          "label": "Asunción Golf Club",
+          "url": "https://www.asunciongolfclub.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Ybycuí, approx. 142 km from Asunción, has marked trails including La Rosada (2.5 km), Minas (1 km), Guaraní (1 km) and Yvaga Rape (550 m) plus waterfalls, per MADES.",
+      "sourceUrl": "https://www.instagram.com/p/DYZX1FtEYig/"
+    }
+  },
+  "la-paz": {
+    "running": {
+      "blurb": "Parque Urbano Central has internal cycle paths and jogger paths per municipal material, though 2026 revitalization works may affect current access; no official route length was found.",
+      "sourceUrl": "https://lapaz.bo/alcaldia-proyecta-recuperar-el-parque-urbano-central-y-devolver-a-la-paz-uno-de-sus-espacios-emblematicos/"
+    },
+    "surfing": {
+      "blurb": "No surf in highland La Paz. The nearest notable surf is Arica, Chile (Las Machas and the El Gringo wave at Ex-Isla Alacrán), approx. 500 km by road.",
+      "sourceUrl": "https://chileestuyo.cl/playas-de-arica-la-guia-definitiva-para-nadar-surfear-y-descansar/"
+    },
+    "golfing": {
+      "blurb": "La Paz Golf Club in Mallasilla is a high-altitude course at 3,342 m above sea level; visitor access and practice-range details were not verified.",
+      "sourceUrl": "https://lapazgolfclub.com/",
+      "links": [
+        {
+          "label": "La Paz Golf Club",
+          "url": "https://lapazgolfclub.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Cotapata, near La Paz, contains the pre-Columbian Camino El Choro; SERNAP notes access by bus to La Cumbre or Coroico, then trekking toward El Chairo (approx. 1 hour to the La Cumbre trailhead).",
+      "sourceUrl": "https://sernap.gob.bo/cotapata/"
+    }
+  },
+  "santa-cruz-de-la-sierra": {
+    "running": {
+      "blurb": "Follow the municipal 7K route: from Parque Urbano Central on the 2nd ring, around the circunvalación past Madre India to Cristo Redentor — a ready-made approx. 7 km city run, per the Santa Cruz municipal government.",
+      "sourceUrl": "https://www.gmsantacruz.gob.bo/Noticias/Detalle/?id=797"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Santa Cruz. The nearest notable surf is on Chile's Pacific coast at Arica (Las Machas, El Gringo), approx. 1,500 km away.",
+      "sourceUrl": "https://chileestuyo.cl/playas-de-arica-la-guia-definitiva-para-nadar-surfear-y-descansar/"
+    },
+    "golfing": {
+      "blurb": "Las Palmas Country Club has 18 holes and an illuminated driving range but states it is private and exclusively for members; no easy-access course was verified.",
+      "sourceUrl": "https://laspalmas.com.bo/deportes/",
+      "links": [
+        {
+          "label": "Las Palmas Country Club",
+          "url": "https://laspalmas.com.bo/deportes/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Amboró west of the city (trailhead towns include Samaipata and Buena Vista, approx. 2-3 hours away) is the major trekking area, per departmental law listing its municipalities.",
+      "sourceUrl": "https://gacetaoficial.santacruz.gob.bo/verpdf/ley-departamental-387"
+    }
+  },
+  "cochabamba": {
+    "running": {
+      "blurb": "The Circuito Laguna Alalay around Laguna Alalay is used for municipal races of approx. 7 km.",
+      "sourceUrl": "https://www.facebook.com/alcaldiadecochabamba/posts/pfbid0WFoxRE73DRXUuwFXTX97gz6RataWSh4Tzj8RfGnhZy8tAYC5apAEuEXQa6mPbTafl"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Cochabamba. The nearest notable surf is Arica, Chile (Las Machas, El Gringo), approx. 700 km by road.",
+      "sourceUrl": "https://chileestuyo.cl/playas-de-arica-la-guia-definitiva-para-nadar-surfear-y-descansar/"
+    },
+    "golfing": {
+      "blurb": "Country Club Cochabamba by Laguna Alalay has 18 holes and a driving range with artificial light on Tuesdays and Thursdays; visitor access was not verified.",
+      "sourceUrl": "https://www.countryclubcba.com/deportes/golf/",
+      "links": [
+        {
+          "label": "Country Club Cochabamba golf",
+          "url": "https://www.countryclubcba.com/deportes/golf/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Tunari overlooks the city, and Parque Nacional Torotoro (SERNAP) is the major overnight option at approx. 140 km / approx. 4-6 hours away.",
+      "sourceUrl": "https://sernap.gob.bo/torotoro/"
+    }
+  },
+  "san-salvador": {
+    "running": {
+      "blurb": "Parque Cuscatlán, 71,000 m2 of green space near the historic centre, is open from 5:00 a.m. and is the capital's central spot for a run, per the city hall.",
+      "sourceUrl": "https://sansalvador.gob.sv/parque-cuscatlan-celebro-a-lo-grande-su-85-aniversario/"
+    },
+    "surfing": {
+      "blurb": "No surf in inland San Salvador; the nearest notable surf is El Tunco, approx. 45 km away by road, El Salvador's most emblematic surf destination per official tourism.",
+      "sourceUrl": "https://elsalvador.travel/esp/el-tunco/"
+    },
+    "golfing": {
+      "blurb": "El Encanto Country Club, on the road to La Libertad approx. 19 km from San Salvador per El Salvador's official tourism listing, is the main golf option near the capital.",
+      "sourceUrl": "https://elsalvador.travel/esp/category/rnt/informacion/depto-la-libertad/",
+      "links": [
+        {
+          "label": "El Encanto Country Club",
+          "url": "https://elencanto.com.sv/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional El Boquerón, on the San Salvador volcano approx. 20 km from the capital, has signposted trails and a 20–25 minute walk to the crater miradores, per official tourism.",
+      "sourceUrl": "https://elsalvador.travel/esp/volcan-de-san-salvador-parque-nacional-el-boqueron/"
+    }
+  },
+  "cuenca": {
+    "running": {
+      "blurb": "Linear river parks along the Tomebamba, including Parque El Paraíso and the Ciclovía 4 Ríos path network, are the main in-city running routes; no official route length was found.",
+      "sourceUrl": "https://www.cuenca.gob.ec/index.php/node/34099"
+    },
+    "surfing": {
+      "blurb": "None: Cuenca is inland in the Andes. The nearest notable surf town is Montañita, approx 300 km away on the coast.",
+      "sourceUrl": "https://ecuador.travel/en/adventure/"
+    },
+    "golfing": {
+      "blurb": "Cuenca Tenis & Golf Club in San Joaquín is the city's federated golf course; it is a private club. The club's official site has no dedicated golf page, so the link goes to its official site.",
+      "sourceUrl": "https://feg.ec.plus.golf/schedule/2027/99/?s=5&yr=2027&mo=99&lang=en",
+      "links": [
+        {
+          "label": "Cuenca Tenis & Golf Club (official site)",
+          "url": "https://ctgc.ec/gimnasio/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Cajas, approx 30-35 km west (approx 45 minutes to 1 hour), has high-Andean lake and páramo hiking trails.",
+      "sourceUrl": "https://www.cuenca.gob.ec/index.php/node/19834"
+    }
+  },
+  "arequipa": {
+    "running": {
+      "blurb": "The Estadio Monumental of the Universidad Nacional de San Agustín has a newly inaugurated 8-lane synthetic athletics track; public access terms were not verified.",
+      "sourceUrl": "https://www.unsa.edu.pe/nueva-pista-atletica-del-estadio-monumental-de-la-unsa-quedo-al-servicio-del-deporte-arequipeno/"
+    },
+    "surfing": {
+      "blurb": "None in the city: Arequipa is inland. The nearest coast is Mollendo, approx 100 km away; surf quality there was not verified in official sources.",
+      "sourceUrl": "https://www.peru.travel/news/an-unforgettable-tour-of-peru-s-carnivals"
+    },
+    "golfing": {
+      "blurb": "Arequipa Golf Club in Socabaya is the city's federated course.",
+      "sourceUrl": "https://arequipagolfclub.com/",
+      "links": [
+        {
+          "label": "Arequipa Golf Club",
+          "url": "https://arequipagolfclub.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Colca Canyon is approx 3.5 hours by road to Chivay; the canyon trek down to the oasis and back is approx 18 km over 2-4 days.",
+      "sourceUrl": "https://www.peru.travel/attractions/colca-canyon"
+    }
+  },
+  "puebla": {
+    "running": {
+      "blurb": "Parque del Arte has 2,500 metres of jogging tracks, per the Puebla state government.",
+      "sourceUrl": "https://ventanilla.puebla.gob.mx/web/fichaAsunto.do?opcion=0&asas_ide_asu=2681&ruta=/web/asuntosMasUsuales.do?opcion"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Puebla; the nearest notable surf is Acapulco, approx. 420 km away by road, where Playa Revolcadero is the main surf beach.",
+      "sourceUrl": "https://visitacapulco.travel/surf/"
+    },
+    "golfing": {
+      "blurb": "Club Campestre de Puebla, in the city, describes an 18-hole course with golf classes; check the club site for visitor access.",
+      "sourceUrl": "https://www.clubcampestrepuebla.com/",
+      "links": [
+        {
+          "label": "Club Campestre de Puebla",
+          "url": "https://www.clubcampestrepuebla.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Iztaccíhuatl-Popocatépetl National Park, approx. 60-80 km west, has CONANP trails from Paso de Cortés including the 7 km Sendero Alpino to La Joya; Popocatépetl itself is closed to climbing.",
+      "sourceUrl": "https://conanp.gob.mx/conanp/dominios/iztapopo/senderismo.php"
+    }
+  },
+  "salvador": {
+    "running": {
+      "blurb": "Parque da Cidade Joventino Silva in Itaigara has 3.7 km of asphalt track with kilometre signage for running and walking.",
+      "sourceUrl": "https://sustentabilidade.salvador.ba.gov.br/category/parques/"
+    },
+    "surfing": {
+      "blurb": "Stella Maris and Praia do Flamengo on Salvador's Atlantic coast, approx. 20-25 km northeast of the centre, are the city's surf beaches.",
+      "sourceUrl": "https://desal.salvador.ba.gov.br/prefeitura-divulga-consorcio-que-fara-obra-de-requalificacao-da-orla-de-stella-maris/"
+    },
+    "golfing": {
+      "blurb": "No in-city course was verified; Iberostar Praia do Forte Golf Club, 60 km from Salvador, is a 9-hole par-36 course with a putting-green practice area and green-fee packages.",
+      "sourceUrl": "https://www.iberostar.com/en/golf/praia-do-forte-golf-club/",
+      "links": [
+        {
+          "label": "Iberostar Praia do Forte Golf Club",
+          "url": "https://www.iberostar.com/en/golf/praia-do-forte-golf-club/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional da Chapada Diamantina, based around Lençóis approx. 420 km inland (an overnight bus), offers multi-day travessias including the Vale do Pati.",
+      "sourceUrl": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/caatinga/lista-de-ucs/parna-da-chapada-da-diamantina/informacoes-sobre-visitacao-parna-da-chapada-da-diamantina"
+    }
+  },
+  "cartagena": {
+    "running": {
+      "blurb": "The Sunday Ciclovía Dominical on Avenida Santander runs a 12 km round trip from Crespo to Parque de la Marina and back, and is explicitly used for running and jogging as well as cycling.",
+      "sourceUrl": "https://www.cartagena.gov.co/noticias/deporte-recreacion-ninos-ninas-cartagena-celebraran-su-dia-ciclovia-dominical-2806"
+    },
+    "surfing": {
+      "blurb": "Cartagena has urban surf beaches including Playa Hollywood by the Hilton/Castillo Grande area, best in the December–January mar de leva season, plus Playa las Velas and Playa de la Boca del Laguito listed by the surf federation.",
+      "sourceUrl": "https://924.policia.gov.co/informacion-turistica/aventura"
+    },
+    "golfing": {
+      "blurb": "Club Karibana, Km 12 on the Anillo Vial toward Barranquilla, has an 18-hole par-72 Nicklaus Design seaside course; Club Campestre de Cartagena, Km 1 on the Turbaco road, is also par 72 with a practice field. Both are private clubs.",
+      "sourceUrl": "https://federacioncolombianadegolf.com/clubes/",
+      "links": [
+        {
+          "label": "Club Karibana — golf",
+          "url": "https://www.karibanaclub.com.co/golf"
+        },
+        {
+          "label": "Club Campestre de Cartagena — golf",
+          "url": "https://www.clubcampestredecartagena.com/golf"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "There is no major mountain trek near Cartagena. The nearest protected-area hiking is Santuario de Flora y Fauna Los Colorados in the Montes de María, approx. 90 km southeast near San Juan Nepomuceno, with a short dry-forest trail; Tayrona/Sierra Nevada treks are approx. 4–5 hours east.",
+      "sourceUrl": "https://www.parquesnacionales.gov.co/nuestros-parques/sff-los-colorados/"
+    }
+  },
+  "cusco": {
+    "running": {
+      "blurb": "No dedicated running trail was verified; the municipal Qosqo 10K race route runs along the Vía Expresa corridor toward the Plaza de Armas.",
+      "sourceUrl": "https://hatunphaway.cusco.gob.pe/2026/bases-HATUNPHAWAY.pdf"
+    },
+    "surfing": {
+      "blurb": "None: Cusco is inland in the high Andes. The nearest coast, around Mollendo, is approx 600 km away.",
+      "sourceUrl": "https://www.peru.travel/news/an-unforgettable-tour-of-peru-s-carnivals"
+    },
+    "golfing": {
+      "blurb": "None: no federated golf course in Cusco appears in the Federación Peruana de Golf affiliated-club list.",
+      "sourceUrl": "https://www.golfperu.pe/fg/copadeoro/2026/bases_copa_oro_2026.pdf?v=5"
+    },
+    "trekking": {
+      "blurb": "The Inca Trail to Machu Picchu is 43 km over 4 days, and the Salkantay trek takes approx 5 days; trailheads are approx 80-100 km (approx 3-4 hours) from Cusco.",
+      "sourceUrl": "https://www.peru.travel/stories/5-peruvian-destinations-perfect-for-trekking"
+    }
+  },
+  "trujillo": {
+    "running": {
+      "blurb": "Estadio Chan Chan in the Polideportivo Mochica Chimú has an athletics track used by the public for jogging, though officials noted maintenance deficiencies in 2026.",
+      "sourceUrl": "https://www.gob.pe/institucion/munitrujillo/noticias/1053247-cesped-del-campo-del-estadio-chan-chan-empieza-a-brotar"
+    },
+    "surfing": {
+      "blurb": "Huanchaco, 13 km from Trujillo, is a World Surf Reserve and the main surf beach for the city.",
+      "sourceUrl": "https://www.peru.travel/attractions/huanchaco"
+    },
+    "golfing": {
+      "blurb": "Golf y Country Club de Trujillo has an 18-hole course in the city.",
+      "sourceUrl": "https://golfycountryclub.com/",
+      "links": [
+        {
+          "label": "Golf y Country Club de Trujillo",
+          "url": "https://golfycountryclub.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "The Cordillera Blanca in Huascarán National Park, reached via Huaraz, is approx an 8-9 hour overnight bus ride from Trujillo.",
+      "sourceUrl": "https://www.peru.travel/experiences/trekking-routes-tour"
+    }
+  },
+  "bucaramanga": {
+    "running": {
+      "blurb": "The Sunday Recreovía on Carrera 27 runs more than 3.5 km from Calle 11 near UIS to Parque Turbay and is used by cyclists, walkers and skaters.",
+      "sourceUrl": "https://www.bucaramanga.gov.co/noticias/ampliamos-recorrido-en-la-recreovia-dominical/"
+    },
+    "surfing": {
+      "blurb": "No surf — Bucaramanga is inland. The nearest notable surf is on the Caribbean coast east of Santa Marta (Tayrona/Naranjos/Buritaca), approx. 600 km away by road.",
+      "sourceUrl": "https://924.policia.gov.co/informacion-turistica/aventura"
+    },
+    "golfing": {
+      "blurb": "Golf is at private clubs: Club Campestre de Bucaramanga, with an 18-hole course and golf academy, and Ruitoque Golf Country Club on the Piedecuesta road. No public course was verified.",
+      "sourceUrl": "https://federacioncolombianadegolf.com/clubes/",
+      "links": [
+        {
+          "label": "Club Campestre de Bucaramanga",
+          "url": "https://campestrebucaramanga.com/el-club/"
+        },
+        {
+          "label": "Ruitoque Golf Country Club",
+          "url": "https://www.ruitoquegolf.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "The headline hike is the Camino Real from Barichara to Guane, an approx. 9 km stone path per Colombia Travel; Barichara is approx. 3 hours south of Bucaramanga. The Chicamocha Canyon is closer, approx. 1 hour south.",
+      "sourceUrl": "https://colombia.travel/es/blog/barichara-tranquilidad-y-aventura-talladas-en-piedra"
+    }
+  },
+  "pereira": {
+    "running": {
+      "blurb": "No notable dedicated running trail was verified. Pereira runs weekend Vías Activas connecting Parque Olaya Herrera with the Villa Olímpica sector, used mainly by cyclists and for aerobics.",
+      "sourceUrl": "https://www.pereira.gov.co/publicaciones/4497/tener-la-destreza-te-desestresa-un-novedoso-programa-para-todos-los-biciusuarios-durante-la-via-activa/"
+    },
+    "surfing": {
+      "blurb": "No surf — Pereira is inland. The nearest coast is Buenaventura on the Pacific, approx. 230 km away by road.",
+      "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
+    },
+    "golfing": {
+      "blurb": "Club Campestre de Pereira, Km 18 on the Cartago road approx. 20 minutes from the centre per the club, has an 18-hole par-71 course plus a 270-yard lit practice field, mini course and par-3 course. It is a private club.",
+      "sourceUrl": "https://campestrepereira.com/servicio/golf/439",
+      "links": [
+        {
+          "label": "Club Campestre de Pereira — golf",
+          "url": "https://campestrepereira.com/servicio/golf/439"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Pereira is a gateway to Parque Nacional Natural Los Nevados — the park includes Pereira municipality and the Laguna del Otún/Santa Isabel sector, approx. 2–3 hours away. The Cocora Valley near Salento is approx. 1.5 hours northeast.",
+      "sourceUrl": "https://www.parquesnacionales.gov.co/nuestros-parques/parque-nacional-natural-los-nevados/"
+    }
+  },
+  "san-jose": {
+    "running": {
+      "blurb": "Parque Metropolitano La Sabana is San José's main running park: 72 hectares in Mata Redonda with an amateur athletics track, per ICODER.",
+      "sourceUrl": "https://www.icoder.go.cr/parques-recreativos/parque-la-sabana"
+    },
+    "surfing": {
+      "blurb": "No surf in inland San José; the nearest surf town is Jacó, approx. 100 km away by road, with some of the country's best surf spots per Visit Costa Rica.",
+      "sourceUrl": "https://www.visitcostarica.com/where-to-go/central-pacific/top-10-in-central-pacific"
+    },
+    "golfing": {
+      "blurb": "Parque Valle del Sol in Santa Ana, approx. 18 km from downtown San José per the club, is an 18-hole, par-72 course with a driving range and visitor green fees.",
+      "sourceUrl": "https://vallesol.com/golf-course/",
+      "links": [
+        {
+          "label": "Parque Valle del Sol",
+          "url": "https://vallesol.com/golf-course/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Braulio Carrillo, approx. 30 km northeast of San José, has rainforest trails at Quebrada González (1–2.5 km) and four trails totalling 10 km in the Volcán Barva sector, per SINAC.",
+      "sourceUrl": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/default.aspx"
+    }
+  },
+  "cordoba": {
+    "running": {
+      "blurb": "Parque Sarmiento and the Río Suquía Costanera are the central running areas; the city tourism office lists a 6 km Parque Sarmiento-Quality Arena circuit on shared paths.",
+      "sourceUrl": "https://turismo.cordoba.gob.ar/circuito-no7-parque-sarmiento-hasta-quality-arena/"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Córdoba. The nearest notable surf is Mar del Plata (Playa Grande), approx. 900 km away.",
+      "sourceUrl": "https://www.turismomardelplata.gob.ar/ASP/EN/detalles-playas.asp?Cod_Lugar=58146&desc_lugar=Accesos+P%FAblicos+a+Playas+de+Punta+Mogotes&desc_calle=Ver%20Observaciones&numero=&zona=Punta%20Mogotes,%20Playa"
+    },
+    "golfing": {
+      "blurb": "Córdoba Golf Club in Villa Allende, just outside the city, runs a golf school; visitor access and practice-range details were not verified.",
+      "sourceUrl": "https://cordobagolfclub.com.ar/",
+      "links": [
+        {
+          "label": "Córdoba Golf Club",
+          "url": "https://cordobagolfclub.com.ar/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Quebrada del Condorito, approx. 85 km west in the Sierras Grandes, has a 10 km round-trip main trail (approx. 5 hours, no guide required) to Balcón Norte per APN.",
+      "sourceUrl": "https://www.argentina.gob.ar/node/152727"
+    }
+  },
+  "manaus": {
+    "running": {
+      "blurb": "Parque Municipal do Mindu's trails host an approx. 4 km ecological run/walk route across its 12 trails.",
+      "sourceUrl": "https://www.manaus.am.gov.br/noticia/meio-ambiente/trilhas-do-mindu-recebem-mais-de-200-pessoas-na-1a-corrida-e-caminhada-ecologica-manaus/"
+    },
+    "surfing": {
+      "blurb": "There is no ocean surf in Manaus. The nearest established ocean surf is around São Luís, Maranhão, approx. 1,300 km east in a straight line and much farther by surface routes.",
+      "sourceUrl": "https://www.saoluis.ma.gov.br/portal/noticias/0/3/2835/verao-em-sao-luis-o-nordeste-amazonico-que-voce-precisa-conhecer"
+    },
+    "golfing": {
+      "blurb": "Manaus Country Club is the city's golf course and hosts Amazonas/North golf events; no official course website or verified visitor-access terms were found.",
+      "sourceUrl": "https://cbgolfe.com.br/?p=6363"
+    },
+    "trekking": {
+      "blurb": "Presidente Figueiredo, 107 km north of Manaus, has rainforest trails to waterfalls, caves and rapids including Caverna do Maroaga and the Iracema and Santuário falls.",
+      "sourceUrl": "https://www.presidentefigueiredo.am.gov.br/portal_turismo/descubra-figueiredo/"
+    }
+  },
+  "belo-horizonte": {
+    "running": {
+      "blurb": "The Lagoa da Pampulha shoreline has a renovated 7.1 km section with a walking track within the 18 km Pampulha cycleway circuit.",
+      "sourceUrl": "https://prefeitura.pbh.gov.br/noticias/pbh-concluiu-obras-de-reforma-da-ciclovia-da-orla-da-pampulha"
+    },
+    "surfing": {
+      "blurb": "There is no surf in Belo Horizonte itself. The nearest established surf is at Guarapari, Espírito Santo, approx. 520 km away, where Praia do Morro and Praia do D'Ulé host surf competitions.",
+      "sourceUrl": "https://www.guarapari.es.gov.br/noticia/ler/2273/surfistas-de-guarapari-representam-a-cidade-em-etapa-indita-da-wsl-na-praia-do-dul"
+    },
+    "golfing": {
+      "blurb": "Morro do Chapéu Golfe Clube in Nova Lima, south of Belo Horizonte, has an 18-hole course and a driving range open to the public for members and non-members.",
+      "sourceUrl": "https://www.morrodochapeu.com.br/en/driving-range/",
+      "links": [
+        {
+          "label": "Morro do Chapéu Golfe Clube",
+          "url": "https://www.morrodochapeu.com.br/"
+        },
+        {
+          "label": "Morro do Chapéu driving range",
+          "url": "https://www.morrodochapeu.com.br/en/driving-range/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional da Serra do Cipó is approx. 100 km from Belo Horizonte, with marked trails including the approx. 12 km route to Cânion das Bandeirinhas.",
+      "sourceUrl": "https://www.secult.mg.gov.br/noticias-artigos/131-antigas/5883-proximo-destino-de-ferias-cachoeiras-mineiras"
+    }
+  },
+  "florianopolis": {
+    "running": {
+      "blurb": "Beira-Mar Norte on the island side is almost 7 km of waterfront promenade used for running and other sport, and Parque de Coqueiros also has a running track.",
+      "sourceUrl": "https://ponteviva.pmf.sc.gov.br/esporte-e-lazer.html"
+    },
+    "surfing": {
+      "blurb": "Praia da Joaquina and Praia Mole on the east coast, approx. 15 km from the centre, are Florianópolis's established surf beaches and host WSL events.",
+      "sourceUrl": "https://fesporte.sc.gov.br/eventos/geral/item/5217-surf-de-santa-catarina-brilha-no-fim-de-semana"
+    },
+    "golfing": {
+      "blurb": "Costão Golf Club in Ingleses do Rio Vermelho, in northern Florianópolis, is a 9-hole course between Ingleses and Santinho beaches.",
+      "sourceUrl": "https://www.costaogolfville.com.br/",
+      "links": [
+        {
+          "label": "Costão Golf Club",
+          "url": "https://www.costaogolfville.com.br/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "The Caminho da Ilha de Santa Catarina (CAISCA) is a 95.2 km long-distance trail crossing the island north-south through ten conservation units, including Lagoinha do Leste.",
+      "sourceUrl": "https://www.floripa.sc.gov.br/entidades/smma/index.php?pagina=notpagina&noti=27930"
+    }
+  },
+  "fortaleza": {
+    "running": {
+      "blurb": "Bora Correr Fortaleza reserves a traffic lane on Saturdays for a 5 km route from Av. Beira-Mar in Meireles to Viaduto Clóvis Rolim in Papicu.",
+      "sourceUrl": "https://www.fortaleza.ce.gov.br/noticias/bora-correr-fortaleza-novo-percurso-de-5-km-conecta-meireles-ao-papicu-aos-sabados"
+    },
+    "surfing": {
+      "blurb": "Praia do Futuro and Titanzinho, approx. 8-12 km east of the centre, are in-city surf beaches with surf schools and local circuit events.",
+      "sourceUrl": "https://www.fortaleza.ce.gov.br/noticias/escola-do-juventude-na-onda-ensina-surf-a-criancas-com-autismo"
+    },
+    "golfing": {
+      "blurb": "Aquiraz Riviera Golf Club in Aquiraz, approx. 40-45 km southeast of central Fortaleza, is an 18-hole championship course; confirm visitor access with the club.",
+      "sourceUrl": "https://www.aquiraz-riviera.com/golfe",
+      "links": [
+        {
+          "label": "Aquiraz Riviera Golf Club",
+          "url": "https://www.aquiraz-riviera.com/golfe"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Guaramiranga in the Serra de Baturité, approx. 100 km from Fortaleza, has many trails for trekking, rappel and mountaineering in the Baturité protected area.",
+      "sourceUrl": "https://www.guaramiranga.ce.gov.br/omunicipio.php"
+    }
+  },
+  "recife": {
+    "running": {
+      "blurb": "Parque da Jaqueira offers walking and running tracks, and the Saturday Corredor Recife de Esporte e Lazer links Jaqueira to Praia do Pina over approx. 11.5 km.",
+      "sourceUrl": "https://www2.recife.pe.gov.br/noticias/21/05/2024/prefeitura-do-recife-lanca-faixa-destinada-pratica-de-esportes-aos-sabados"
+    },
+    "surfing": {
+      "blurb": "Recife's urban beaches are not surf beaches. The nearest established surf beach is Maracaípe in Ipojuca, approx. 65 km south, known for surf waves and competitions.",
+      "sourceUrl": "https://ipojuca.pe.gov.br/visite-ipojuca/praia-de-maracaipe/"
+    },
+    "golfing": {
+      "blurb": "Caxangá Golf & Country Club in Iputinga is Recife's in-city course; visitor green-fee terms were not verified on the club site, so confirm access with the club.",
+      "sourceUrl": "https://www.caxangagolf.com.br/",
+      "links": [
+        {
+          "label": "Caxangá Golf & Country Club",
+          "url": "https://www.caxangagolf.com.br/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional do Catimbau, entered via Buíque approx. 290 km west of Recife, has caatinga trails including the Trilha do Santuário and archaeological sites such as Alcobaça.",
+      "sourceUrl": "https://buique.pe.gov.br/vale-do-catimbau-sera-destaque-do-programa-50-por-1-da-record/"
+    }
+  },
+  "merida": {
+    "running": {
+      "blurb": "Gran Parque La Plancha in Mérida hosts organised 5 km runs, per the Yucatán state government, and its paths work for everyday running.",
+      "sourceUrl": "https://www.yucatan.gob.mx/saladeprensa/ver_nota.php?id=11337"
+    },
+    "surfing": {
+      "blurb": "No notable surf near Mérida: Progreso, 30 km away per Yucatán's official tourism site, has shallow beaches with calm waves, suited to windsurfing, kayaking and paddle boarding rather than surfing.",
+      "sourceUrl": "https://yucatan.travel/en/sun-and-beach/progreso/"
+    },
+    "golfing": {
+      "blurb": "Club de Golf de Yucatán (La Ceiba), on the Mérida-Progreso road, has an 18-hole course plus driving range, putting green and short-game area.",
+      "sourceUrl": "https://golfyucatan.com.mx/",
+      "links": [
+        {
+          "label": "Club de Golf de Yucatán",
+          "url": "https://golfyucatan.com.mx/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Flat Yucatán has no real trekking; the closest option is the Reserva Cuxtal south of Mérida, where Hacienda Dzoyaxché offers an ecological trail and cenote visits by prior request to the municipality.",
+      "sourceUrl": "https://isla.merida.gob.mx/serviciosinternet/tramites/detalle/390"
+    }
+  },
+  "leon": {
+    "running": {
+      "blurb": "Parque Metropolitano de León hosts organised runs with 500 m, 1,500 m and 3,500 m routes, per Viva León.",
+      "sourceUrl": "https://leon-mexico.com/eventos/10-carrera-incluyeme-contigo/"
+    },
+    "surfing": {
+      "blurb": "No surf in inland León; a notable surf option is Sayulita, approx. 360 km away by road, where the main beach is used for surf lessons.",
+      "sourceUrl": "https://www.visitanayarit.com/en/sayulita-a-guide-to-discovering-the-surf-pueblo-magico/"
+    },
+    "golfing": {
+      "blurb": "Club Campestre de León is in the city and offers golf, tennis and paddle; check the club site for visitor access.",
+      "sourceUrl": "https://www.clubcampestredeleon.com/",
+      "links": [
+        {
+          "label": "Club Campestre de León",
+          "url": "https://www.clubcampestredeleon.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Sierra de Lobos, approx. 30 minutes from central León, is a protected area of over 140,000 hectares for hiking and climbing, per the León city government.",
+      "sourceUrl": "https://enterate.leon.gob.mx/vive-leon-desde-las-alturas-cinco-experiencias-que-haran-del-festival-internacional-del-globo-un-recuerdo-inolvidable/?noamp=mobile"
+    }
+  },
+  "tegucigalpa": {
+    "running": {
+      "blurb": "The Villa Olímpica in Tegucigalpa has the Estadio Olímpico athletics track at the José Simón Azcona sports complex, run by CONDEPOR.",
+      "sourceUrl": "https://condepor.gob.hn/2026/10/30/condepor-impulsa-el-talento-deportivo-en-el-campeonato-nacional-de-pruebas-combinadas-u13-y-u15/"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Tegucigalpa; the nearest notable surf destination is El Tunco in El Salvador, approx. 330 km away by road.",
+      "sourceUrl": "https://elsalvador.travel/esp/el-tunco/"
+    },
+    "golfing": {
+      "blurb": "Golf in Tegucigalpa is club-based with no official course site for visitor bookings; the nearest resort course with published golf information is Indura in Tela, approx. 320 km away by road, an 18-hole Gary Player championship course.",
+      "sourceUrl": "https://www.induraresort.com/es/experiencias",
+      "links": [
+        {
+          "label": "Indura Beach & Golf Resort",
+          "url": "https://www.induraresort.com/es/experiencias"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional La Tigra, in the hills northeast of Tegucigalpa approx. 20 km from the centre, protects cloud forest with visitor trails, per Honduras's forestry institute ICF.",
+      "sourceUrl": "https://sigmof.icf.gob.hn/wp-content/uploads/2023/11/PLAN-PROTECCION-VALLE-ANGELES.pdf"
+    }
+  },
+  "guatemala-city": {
+    "running": {
+      "blurb": "Parque Erick Barrondo in Zona 7 has athletics tracks and trails and is free to enter, per Guatemala's Ministry of Culture and Sports.",
+      "sourceUrl": "https://noticias.mcd.gob.gt/2024/06/25/parque-erick-barrondo-recreacion-y-deporte-en-medio-de-la-naturaleza/"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Guatemala City; the nearest surf is the Escuintla Pacific coast around El Paredón and Sipacate, approx. 140 km away by road, promoted by INGUAT for surfing.",
+      "sourceUrl": "https://inguat.gob.gt/es/recursos/escuiltla-mapa/"
+    },
+    "golfing": {
+      "blurb": "Club Campestre San Isidro is in Guatemala City (Zona 16) and Mayan Golf Club in Villa Nueva has a course of over 7,000 yards with a driving range; check club sites for visitor access.",
+      "sourceUrl": "https://www.mayangolfclub.com",
+      "links": [
+        {
+          "label": "Club Campestre San Isidro",
+          "url": "https://www.clubcampestresanisidro.com/"
+        },
+        {
+          "label": "Mayan Golf Club",
+          "url": "https://www.mayangolfclub.com"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Volcán Pacaya, approx. 50 km from Guatemala City per INGUAT's volcano guide, is the classic day hike, with ascent routes from San Francisco de Sales.",
+      "sourceUrl": "https://inguat.gob.gt/es/recursos/guia-volcanes-de-guatemala/?wpdmdl=3585"
+    }
+  },
+  "managua": {
+    "running": {
+      "blurb": "Parque Luis Alfonso Velásquez Flores and the Paseo Xolotlán–Puerto Salvador Allende waterfront are Managua's main city spaces for a run, per the city hall.",
+      "sourceUrl": "https://www.managua.gob.ni/gabinete-de-turismo-del-departamento-de-managua-presenta-plan-verano-2026/"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Managua; the nearest surf beaches are Pochomil, Masachapa and Montelimar, approx. 65 km away by road, listed by INTUR as suitable for surfing.",
+      "sourceUrl": "https://www.intur.gob.ni/2018/11/01/no-dejes-de-conocer-nicaragua-este-fin-de-semana-largo/"
+    },
+    "golfing": {
+      "blurb": "Nejapa Golf & Country Club, at km 12.2 of the Carretera a Masaya in Managua, has an 18-hole course with separate driving, chipping and putting practice areas.",
+      "sourceUrl": "https://www.nejapacountryclub.com/",
+      "links": [
+        {
+          "label": "Nejapa Golf & Country Club",
+          "url": "https://www.nejapacountryclub.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Volcán Masaya, 23 km from Managua per MARENA, has marked trails including the 3.4 km Sendero Cráter San Fernando.",
+      "sourceUrl": "https://www.marena.gob.ni/2021/02/10/inauguran-nuevo-sendero-en-el-parque-nacional-volcan-masaya/"
+    }
+  },
+  "san-pedro-sula": {
+    "running": {
+      "blurb": "Bulevar Los Caminantes is San Pedro Sula's designated walking and running boulevard, home to the municipality's Caminantes Saludables health-and-sport project.",
+      "sourceUrl": "https://www.sanpedrosula.hn/noticias?p=9"
+    },
+    "surfing": {
+      "blurb": "No surf in inland San Pedro Sula and no notable surf scene on the nearby Caribbean coast; the nearest notable surf destination is El Tunco in El Salvador, approx. 430 km away by road.",
+      "sourceUrl": "https://elsalvador.travel/esp/el-tunco/"
+    },
+    "golfing": {
+      "blurb": "Golf near San Pedro Sula is club-based with no official course site for visitor bookings; the nearest resort course with published golf information is Indura in Tela, approx. 90 km away by road, an 18-hole Gary Player championship course.",
+      "sourceUrl": "https://www.induraresort.com/es/experiencias",
+      "links": [
+        {
+          "label": "Indura Beach & Golf Resort",
+          "url": "https://www.induraresort.com/es/experiencias"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Cusuco in the Merendón range west of San Pedro Sula, approx. 40 km away by road, is the city's cloud-forest trekking option; the municipality also promotes the Sendero Bella Vista.",
+      "sourceUrl": "https://www.sanpedrosula.hn/teleturismo"
+    }
+  },
+  "valparaiso": {
+    "running": {
+      "blurb": "Viña del Mar municipality lists six running circuits including a 21 km intercommunal coastal circuit linking Concón, Viña del Mar and Valparaíso.",
+      "sourceUrl": "https://www.munivina.cl/noticias/impulsan-6-circuitos-deportivos-de-running-para-llenarse-de-vida-en-vina-del-mar/"
+    },
+    "surfing": {
+      "blurb": "Surf schools operate at Playa La Boca in Concón, approx. 20 km north of Valparaíso, per DIRECTEMAR/SERNATUR inspection records; Maitencillo is approx. 60 km north.",
+      "sourceUrl": "https://www.directemar.cl/directemar/noticias-y-comunicaciones/noticias/2017/autoridad-maritima-con-sernatur-fiscalizaron-escuelas-de-surf-de-concon"
+    },
+    "golfing": {
+      "blurb": "Club de Campo Granadilla in Viña del Mar is the nearby course; visitor access and practice-range details were not verified.",
+      "sourceUrl": "https://www.granadilla.cl/",
+      "links": [
+        {
+          "label": "Club de Campo Granadilla",
+          "url": "https://www.granadilla.cl/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional La Campana's Sendero Andinista to the Cerro La Campana summit is 7 km via Sector Granizo, Olmué (approx. 50-60 km inland), per CONAF's Pases Parques platform.",
+      "sourceUrl": "https://www.pasesparques.cl/es/olmue-365/parque-nacional-la-campana-sendero-cumbre-3595"
+    }
+  },
+  "concepcion": {
+    "running": {
+      "blurb": "Parque Ecuador is used for municipal running events (corridas) in central Concepción; no official named route length was found.",
+      "sourceUrl": "https://concepcion.cl/con-una-feria-y-corrida-en-parque-ecuador-conmemoramos-dia-de-la-concienciacion-sobre-el-autismo/"
+    },
+    "surfing": {
+      "blurb": "Buchupureo near Cobquecura, approx. 2 hours from Concepción per SERNATUR, has 1-6 m waves suited to surf; Dichato (40 km north) is a calm-water beach, not a surf break.",
+      "sourceUrl": "https://chileestuyo.cl/tag/mejores-playas-de-chile/"
+    },
+    "golfing": {
+      "blurb": "Club de Campo La Posada at Km 17 on the road to Coronel is the area course; it describes itself as a private institution and visitor access was not verified.",
+      "sourceUrl": "https://www.laposada.cl/golf/",
+      "links": [
+        {
+          "label": "Club de Campo La Posada golf",
+          "url": "https://www.laposada.cl/golf/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Nonguén is 12 km from Concepción with trails including Los Canelos (10.6 km round trip) and La Confluencia (3.7 km round trip), per Chile es Tuyo.",
+      "sourceUrl": "https://chileestuyo.cl/parque-nacional-nonguen-senderos-para-disfrutar-con-adultos-mayores/"
+    }
+  },
+  "mendoza": {
+    "running": {
+      "blurb": "Parque General San Martín is the main running area, with free running activity at Paseo Las Tipas and the Rosedal per the provincial government; no official everyday trail length was found.",
+      "sourceUrl": "https://www.mendoza.gov.ar/prensa/el-deporte-abierto-volvio-al-parque-general-san-martin/"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Mendoza. The nearest surf is across the Andes at Concón, Chile (Playa La Boca surf schools), approx. 360 km via the Los Libertadores pass.",
+      "sourceUrl": "https://www.directemar.cl/directemar/noticias-y-comunicaciones/noticias/2017/autoridad-maritima-con-sernatur-fiscalizaron-escuelas-de-surf-de-concon"
+    },
+    "golfing": {
+      "blurb": "Club de Campo Mendoza in Guaymallén has 18 holes and a driving range, though the range is stated as members-only.",
+      "sourceUrl": "https://clubdecampomendoza.com/golf/",
+      "links": [
+        {
+          "label": "Club de Campo Mendoza golf",
+          "url": "https://clubdecampomendoza.com/golf/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Provincial Aconcagua is 185 km from Mendoza city on RN7, with the Laguna de Horcones interpretive trail plus 1-day, 3-day and 7-day trekking circuits, per the Mendoza government.",
+      "sourceUrl": "https://sitios-nonprod.mendoza.gob.ar/energiayambiente/aconcagua/"
+    }
+  },
+  "porto-alegre": {
+    "running": {
+      "blurb": "The Orla do Guaíba waterfront is the main running route, with city race routes along it including a 7 km course starting near BarraShoppingSul.",
+      "sourceUrl": "https://bancodeimagens.portoalegre.rs.gov.br/imagem/114592"
+    },
+    "surfing": {
+      "blurb": "There is no ocean surf in Porto Alegre itself. The nearest established surf is Praia dos Molhes in Torres, approx. 200 km northeast, which hosts WSL/Taça Brasil events.",
+      "sourceUrl": "https://torres.rs.gov.br/2025/10/29/torres-sediou-a-etapa-da-taca-brasil-de-surf-com-grandes-nomes-do-esporte-nacional/"
+    },
+    "golfing": {
+      "blurb": "Belém Novo Golf Club in Belém Novo, southern Porto Alegre, is the city's course listed by the Rio Grande do Sul golf federation; confirm visitor access with the club.",
+      "sourceUrl": "https://www.frgg.com.br/clubes-filiados",
+      "links": [
+        {
+          "label": "Belém Novo Golf Club",
+          "url": "https://www.bngc.com.br/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional de Aparados da Serra, approx. 190 km northeast, has canyon trails at Itaimbezinho including the 6.3 km Trilha do Cotovelo and the guided Trilha do Rio do Boi.",
+      "sourceUrl": "https://turismo.praiagrande.sc.gov.br/category/trilhas/"
+    }
+  },
+  "panama-city": {
+    "running": {
+      "blurb": "The Cinta Costera along Avenida Balboa is Panama City's waterfront running route; MiAmbiente notes organised runs on its marine stretch, Cinta Costera 3.",
+      "sourceUrl": "https://miambiente.gob.pa/carrera-verde-reune-a-500-participantes/"
+    },
+    "surfing": {
+      "blurb": "No surf in Panama City's bay; the nearest surf is the Riviera Pacífica from Punta Chame westward, approx. 80 km away by road, where Panama's tourism authority lists surfing among the activities.",
+      "sourceUrl": "https://www.atp.gob.pa/plan-maestro-de-turismo-sostenible-propone-modelo-sol-y-playa-plus-para-la-riviera-pacifica/"
+    },
+    "golfing": {
+      "blurb": "Tucán Golf Club in Cocolí, minutes from Panama City, is an 18-hole course; its site publishes tee-time booking information.",
+      "sourceUrl": "https://tucancountryclub.com/golf-in-panama/",
+      "links": [
+        {
+          "label": "Tucán Golf Club",
+          "url": "https://tucancountryclub.com/golf-in-panama/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Soberanía, approx. 25 km from Panama City toward Gamboa, has five trails totalling about 36 km, including Pipeline Road, per MiAmbiente.",
+      "sourceUrl": "https://www.miambiente.gob.pa/parque-nacional-soberania-llega-a-sus-41-anos-como-activo-ecoturistico-de-la-ciudad-de-panama/?print=print"
+    }
+  },
+  "sucre": {
+    "running": {
+      "blurb": "Use the Paseo de los Embajadores in District 3, a recreation area with a pedestrian promenade, ciclovía and outdoor gym, per the Sucre municipal government; no dedicated running route length was verified in official sources.",
+      "sourceUrl": "https://sucre.bo/%f0%9d%90%82%f0%9d%90%8e%f0%9d%90%8d-%f0%9d%90%8b%f0%9d%90%80-%f0%9d%90%95%f0%9d%90%88%f0%9d%90%92%f0%9d%90%88%f0%9d%90%93%f0%9d%90%80-%f0%9d%90%83%f0%9d%90%84-%f0%9d%90%8ca%f0%9d%90%92-%f0%9d%90%83/"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Sucre. The nearest notable surf is Arica, Chile (Las Machas, El Gringo), approx. 900 km away.",
+      "sourceUrl": "https://chileestuyo.cl/playas-de-arica-la-guia-definitiva-para-nadar-surfear-y-descansar/"
+    },
+    "golfing": {
+      "blurb": "Sucre Golf Club hosts federation events (Vuelta Bolivia) per the Federación Boliviana de Golf calendar; no official course website was found, so no course link is listed.",
+      "sourceUrl": "https://www.boliviagolf.org/api/calendario/pdf?anio=2026"
+    },
+    "trekking": {
+      "blurb": "Day-trek toward the Maragua syncline (crater), approx. 60 km from Sucre, combining it with the Camino Prehispánico; the Sucre municipality lists both the Sinclinal de Maragua and the Camino Prehispánico among the city's nominated natural wonders.",
+      "sourceUrl": "https://sucre.bo/inicia-la-campana-turistica-para-escoger-las-siete-maravillas-de-sucre/"
+    }
+  },
+  "ibague": {
+    "running": {
+      "blurb": "Ibagué's Sunday Ciclovía runs along Carrera Quinta from Calle 10 toward Calle 77/Los Arrayanes, a route the city put at more than 6 km in 2024.",
+      "sourceUrl": "https://www.ibague.gov.co/portal/noticias/16148-programese-este-domingo-21-de-enero-regresa-la-ciclovia-en-ibague"
+    },
+    "surfing": {
+      "blurb": "No surf — Ibagué is inland. The nearest coast is Buenaventura on the Pacific, approx. 370 km away by road via Cali.",
+      "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
+    },
+    "golfing": {
+      "blurb": "Club Campestre de Ibagué has an 18-hole course with practice areas and instructors, per the club. It is a private club; no public course was verified.",
+      "sourceUrl": "https://www.clubcampestreibague.com/Golf",
+      "links": [
+        {
+          "label": "Club Campestre de Ibagué — golf",
+          "url": "https://www.clubcampestreibague.com/Golf"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Ibagué is the Tolima-side gateway to Parque Nacional Natural Los Nevados and the Nevado del Tolima, entered via Juntas in the Combeima Canyon, approx. 1 hour from the city. High-mountain routes are multi-day and require specialist guides.",
+      "sourceUrl": "https://www.parquesnacionales.gov.co/nuestros-parques/parque-nacional-natural-los-nevados/"
+    }
+  },
+  "santa-marta": {
+    "running": {
+      "blurb": "The Camellón Rodrigo de Bastidas waterfront project included a 1,500 m jogging route along the bay, per city project material. It is a short promenade run rather than a long trail.",
+      "sourceUrl": "https://www.santamarta.gov.co/node/7216"
+    },
+    "surfing": {
+      "blurb": "Surf is east of the city along the Tayrona coast — Arrecifes, Casa Grande, Buritaca, Naranjos and Mendiguaca, approx. 40–60 km away — with stand-up paddle listed at El Rodadero.",
+      "sourceUrl": "https://924.policia.gov.co/informacion-turistica/aventura"
+    },
+    "golfing": {
+      "blurb": "No notable verified golf course in Santa Marta; the Colombian Golf Federation's club list has no Santa Marta club. The nearest federated courses are in Barranquilla, approx. 100 km southwest.",
+      "sourceUrl": "https://federacioncolombianadegolf.com/clubes/"
+    },
+    "trekking": {
+      "blurb": "Santa Marta is the base for the Ciudad Perdida (Teyuna) trek in the Sierra Nevada — approx. 23.3 km of trail from El Mamey, per Parques Nacionales — and for Tayrona's coastal trails, approx. 45–60 minutes east. High Sierra Nevada sectors are closed to tourism.",
+      "sourceUrl": "https://www.parquesnacionales.gov.co/nuestros-parques/pnn-sierra-nevada-de-santa-marta/"
+    }
+  },
+  "chiclayo": {
+    "running": {
+      "blurb": "Estadio Elías Aguirre has an athletics track that the regional government has been renovating; current public access was not verified.",
+      "sourceUrl": "https://www.gob.pe/institucion/regionlambayeque/noticias/1440139-gore-lambayeque-invierte-s-30-millones-en-recapeo-de-chiclayo-registrando-un-25-de-avance"
+    },
+    "surfing": {
+      "blurb": "Pimentel, approx 10 km from Chiclayo, is the local beach recommended for surfing.",
+      "sourceUrl": "https://media.peru.travel/guias/chiclayo_eng.pdf"
+    },
+    "golfing": {
+      "blurb": "None: no federated golf course in Chiclayo appears in the Federación Peruana de Golf affiliated-club list.",
+      "sourceUrl": "https://www.golfperu.pe/fg/copadeoro/2026/bases_copa_oro_2026.pdf?v=5"
+    },
+    "trekking": {
+      "blurb": "Chaparrí Ecological Reserve is approx 1 hour 50 minutes away, and the Bosque de Pómac dry-forest sanctuary is 41 km (approx 45 minutes) from Chiclayo.",
+      "sourceUrl": "https://www.peru.travel/es/experiencias/chaparri"
+    }
+  },
+  "piura": {
+    "running": {
+      "blurb": "No dedicated running route was verified in official sources; Parque La Brea is a large recreational park with cycle paths.",
+      "sourceUrl": "https://www.gob.pe/institucion/munipiura/noticias/965060-parque-la-brea-se-inaugura-como-el-primer-espacio-recreativo-zonal-de-la-region-piura"
+    },
+    "surfing": {
+      "blurb": "The Piura coast has Máncora, Los Órganos, Cabo Blanco and Lobitos; Los Órganos is just over 2 hours by car from Piura city and Máncora approx 180 km (approx 3 hours).",
+      "sourceUrl": "https://www.peru.travel/experiences/surfing-in-piura"
+    },
+    "golfing": {
+      "blurb": "None: no federated golf course in Piura appears in the Federación Peruana de Golf affiliated-club list.",
+      "sourceUrl": "https://www.golfperu.pe/fg/copadeoro/2026/bases_copa_oro_2026.pdf?v=5"
+    },
+    "trekking": {
+      "blurb": "Cerros de Amotape National Park, on the Piura-Tumbes border, is approx 150-200 km north (approx 3-4 hours), accessed via Tumbes or Sullana/El Angolo.",
+      "sourceUrl": "https://www.peru.travel/es/atractivos/bosques-de-tumbes"
+    }
+  },
+  "iquitos": {
+    "running": {
+      "blurb": "The Malecón Tarapacá (Boulevard de Iquitos) is a pedestrian riverfront promenade used for walking and jogging; no official length was found.",
+      "sourceUrl": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14706"
+    },
+    "surfing": {
+      "blurb": "None: Iquitos is inland in the Amazon, with no ocean surf.",
+      "sourceUrl": "https://www.peru.travel/destinations/loreto"
+    },
+    "golfing": {
+      "blurb": "None: no federated golf course in Iquitos appears in the Federación Peruana de Golf affiliated-club list.",
+      "sourceUrl": "https://www.golfperu.pe/fg/copadeoro/2026/bases_copa_oro_2026.pdf?v=5"
+    },
+    "trekking": {
+      "blurb": "Jungle trekking is in the Pacaya Samiria National Reserve, 183 km from Iquitos, reached by boat; Allpahuayo Mishana reserve is closer to the city.",
+      "sourceUrl": "https://www.peru.travel/stories/peruvian-amazon-7-stunning-destinations-in-this-magical-place"
+    }
+  },
+  "chimbote": {
+    "running": {
+      "blurb": "Estadio Centenario has an athletics track that the municipality has been improving; completion and public access were not verified.",
+      "sourceUrl": "https://www.gob.pe/institucion/munisanta/noticias/919931-alcalde-luis-gamarra-alor-lidera-la-transformacion-del-estadio-centenario-en-un-recinto-de-primer-nivel-en-chimbote"
+    },
+    "surfing": {
+      "blurb": "No notable surf was verified in Chimbote itself, a port city with calm beaches. The nearest notable surf beach is Huanchaco, approx 130 km north.",
+      "sourceUrl": "https://www.peru.travel/attractions/huanchaco"
+    },
+    "golfing": {
+      "blurb": "None: no federated golf course in Chimbote appears in the Federación Peruana de Golf affiliated-club list.",
+      "sourceUrl": "https://www.golfperu.pe/fg/copadeoro/2026/bases_copa_oro_2026.pdf?v=5"
+    },
+    "trekking": {
+      "blurb": "The Cordillera Blanca in Huascarán National Park, reached via Huaraz, is approx 4-5 hours from Chimbote.",
+      "sourceUrl": "https://www.peru.travel/experiences/trekking-routes-tour"
+    }
+  },
+  "guayaquil": {
+    "running": {
+      "blurb": "Parque Samanes has a jogging track with two circuits totalling approx 4 km.",
+      "sourceUrl": "https://guayaquil.gob.ec/alcaldesa-avances-mejoras-parque-samanes/"
+    },
+    "surfing": {
+      "blurb": "None in the city: Guayaquil is a river port. The nearest notable surf town is Montañita, approx 180 km away.",
+      "sourceUrl": "https://ecuador.travel/en/adventure/"
+    },
+    "golfing": {
+      "blurb": "Guayaquil Country Club in Samborondón (km 9) has an 18-hole par-72 course and a driving range; it is a private club.",
+      "sourceUrl": "https://gcc.ec/golf/",
+      "links": [
+        {
+          "label": "Guayaquil Country Club",
+          "url": "https://gcc.ec/golf/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Bosque Protector Cerro Blanco, at km 16 of the vía a la Costa, has four guided hiking trails (Buena Vista, Canoa, Higuerón and Mono Aullador) in tropical dry forest.",
+      "sourceUrl": "https://turismo.guayaquil.gob.ec/es/experiencias/naturaleza"
+    }
+  },
+  "santo-domingo": {
+    "running": {
+      "blurb": "No dedicated running route was verified in official sources; Parque Jelen Tenka is a large ecological park with paths, built in phases and only partly completed.",
+      "sourceUrl": "https://repositorio.ame.gob.ec/en-santo-domingo-se-construye-el-corazon-de-la-selva/"
+    },
+    "surfing": {
+      "blurb": "None: Santo Domingo is inland. The nearest notable surf town is Montañita, approx 250-280 km away.",
+      "sourceUrl": "https://ecuador.travel/en/adventure/"
+    },
+    "golfing": {
+      "blurb": "None: the Federación Ecuatoriana de Golf calendar lists venues only in the Quito, Guayaquil, Cuenca and Montecristi areas, with no course in Santo Domingo.",
+      "sourceUrl": "https://feg.ec.plus.golf/schedule/2027/99/?s=5&yr=2027&mo=99&lang=en"
+    },
+    "trekking": {
+      "blurb": "Cerro Bombolí, in/near the city, has a mirador and walking areas; the surrounding province is known for waterfalls and river walks.",
+      "sourceUrl": "https://historicomintur.produccion.gob.ec/el-carnaval-esta-en-santo-domingo-de-los-tsachilas/"
+    }
+  },
+  "manta": {
+    "running": {
+      "blurb": "The Av. Malecón waterfront from Playa El Murciélago toward Playita Mía is used as the run leg of Manta's triathlon events; no official route length was found.",
+      "sourceUrl": "https://manta.gob.ec/triatleta-canadiense-se-llevo-la-copa-de-las-americas/"
+    },
+    "surfing": {
+      "blurb": "Manta brands itself 'Surf City': Playa El Murciélago is in the city and San Mateo (Mateito) is approx 10-15 km west.",
+      "sourceUrl": "https://manta.gob.ec/longboard-en-la-surf-city-una-comunidad-con-pasion/"
+    },
+    "golfing": {
+      "blurb": "Montecristi Golf Resort & Villas, approx 10 km from Manta on the Montecristi-Manta road, has an 18-hole par-72 course.",
+      "sourceUrl": "https://www.montecristigolf.com/",
+      "links": [
+        {
+          "label": "Montecristi Golf Resort & Villas",
+          "url": "https://www.montecristigolf.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Head south approx. 90 km to Machalilla National Park toward Puerto López: Los Frailes beach inside the park has ecological trails and panoramic viewpoints for coastal dry-forest walks, approx. 15 minutes from Puerto López, per Ecuador Travel.",
+      "sourceUrl": "https://ecuador.travel/playas-del-ecuador/"
+    }
+  },
+  "cucuta": {
+    "running": {
+      "blurb": "El Malecón's ciclovía runs 3.5 linear km along the river and is used for jogging and running on Sundays, with an additional Wednesday-night ciclovía in recent city programming.",
+      "sourceUrl": "https://cucuta.gov.co/ciclovia-un-plan-familiar-que-cumplio-25-anos/"
+    },
+    "surfing": {
+      "blurb": "No surf — Cúcuta is inland on the Venezuelan border. The nearest notable surf is on the Caribbean coast east of Santa Marta, approx. 750 km away by road.",
+      "sourceUrl": "https://924.policia.gov.co/informacion-turistica/aventura"
+    },
+    "golfing": {
+      "blurb": "Tennis Golf Club has a 9-hole par-35 course with a driving range and golf school, per the Colombian Golf Federation. It is a private club.",
+      "sourceUrl": "https://federacioncolombianadegolf.com/clubes/tennis-golf-club/",
+      "links": [
+        {
+          "label": "Tennis Golf Club Cúcuta",
+          "url": "https://tennisgolfclub.com.co"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Natural Tamá, in the mountains south of Cúcuta, offers páramo and cloud-forest hiking; Parques Nacionales puts Cúcuta–Toledo at approx. 3 hours and the Orocué sector at approx. 5 hours. Access is remote and should be arranged with the park.",
+      "sourceUrl": "https://old.parquesnacionales.gov.co/portal/wp-content/uploads/2015/06/Descripcion-PNN-Tama.pdf"
+    }
+  },
+  "manizales": {
+    "running": {
+      "blurb": "Sunday Recrevías/Ciclovía on Avenida Santander, from Calle 62 to Parque Fundadores, closes the avenue 8:00 a.m.–12:00 noon for cyclists, skaters and runners. No official route length was found.",
+      "sourceUrl": "https://centrodeinformacion.manizales.gov.co/manizalenos-disfrutaran-de-recrevias-los-domingos-a-partir-del-28-de-enero-con-actividades-deportivas-y-culturales/"
+    },
+    "surfing": {
+      "blurb": "No surf — Manizales is inland in the coffee region. The nearest coast is Buenaventura on the Pacific, approx. 300 km away by road.",
+      "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
+    },
+    "golfing": {
+      "blurb": "Club Manizales' sede campestre, on the Manizales–Chinchiná road, has the city's golf course — 18 holes, par 72, per Colombia Travel. It is a private club.",
+      "sourceUrl": "https://colombia.travel/es/reuniones/paisaje-cultural-cafetero",
+      "links": [
+        {
+          "label": "Club Manizales — espacios/sede campestre",
+          "url": "https://www.clubmanizales.co/espacios/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Manizales is the main gateway to Parque Nacional Natural Los Nevados and the Nevado del Ruiz (Brisas–Valle de las Tumbas sector), approx. 1.5–2 hours away via the Letras road. Glacier ascents require specialist high-mountain guides.",
+      "sourceUrl": "https://www.parquesnacionales.gov.co/nuestros-parques/parque-nacional-natural-los-nevados/"
+    }
+  },
+  "villavicencio": {
+    "running": {
+      "blurb": "The Sunday Recreovía is Villavicencio's main car-free running/cycling route; its 2026 expansion toward Parque de la Vida Cofrem added approx. 1 km for skating, cycling and running. No verified total length was found.",
+      "sourceUrl": "https://villavicencio.gov.co/la-tradicional-recreovia-de-villavicencio-amplia-su-recorrido-para-la-temporada-2026/"
+    },
+    "surfing": {
+      "blurb": "No surf — Villavicencio is inland in the Llanos. The nearest notable surf is on the Caribbean coast, approx. 1,100 km away by road.",
+      "sourceUrl": "https://924.policia.gov.co/informacion-turistica/aventura"
+    },
+    "golfing": {
+      "blurb": "No verified full golf course in Villavicencio; the easy-access option is the Hoyo en Uno / Drive Ranch practice range at Km 1 on the Restrepo road, with 28 outdoor hitting points and simulators, per the operator.",
+      "sourceUrl": "https://www.hoyoenunovillavicencio.com/",
+      "links": [
+        {
+          "label": "Hoyo en Uno Villavicencio (practice range)",
+          "url": "https://www.hoyoenunovillavicencio.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "The major trek in the department is Caño Cristales in Parque Nacional Natural Sierra de la Macarena, with guided trails such as Caño Escondido and Los Pianos in season (approx. June–November); La Macarena is reached by flight from Villavicencio, per Parques Nacionales.",
+      "sourceUrl": "https://www.parquesnacionales.gov.co/sala-prensa/inicia-la-temporada-2025-de-esplendor-en-cano-cristales-junto-a-otros-tesoros-naturales-imperdibles-de-la-macarena/"
+    }
+  },
+  "pasto": {
+    "running": {
+      "blurb": "The Sunday Ciclorecreovida runs 5.5 km from Hotel Morasurco to the Santa Bárbara statue and is used for jogging as well as cycling and skating.",
+      "sourceUrl": "https://www.pasto.gov.co/index.php/alcaldia-al-dia/15913-pasto-deporte-da-apertura-a-la-ciclorecreovida-dominical"
+    },
+    "surfing": {
+      "blurb": "No surf — Pasto is inland in the Andes. The nearest coast is Tumaco on the Pacific, approx. 280 km away, but no official surf spot there was verified.",
+      "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
+    },
+    "golfing": {
+      "blurb": "No notable verified golf course in Pasto; the Colombian Golf Federation's club list has no Pasto/Nariño club.",
+      "sourceUrl": "https://federacioncolombianadegolf.com/clubes/"
+    },
+    "trekking": {
+      "blurb": "Santuario de Flora y Fauna Galeras, on the volcano above Pasto, has one ecotourism sector at Telpis (Yacuanquer, 25 km from Pasto) with the Wayra Ñan trail to the Laguna de Telpis viewpoint. The summit/high-threat zone is closed to unauthorised ascent.",
+      "sourceUrl": "https://www.parquesnacionales.gov.co/nuestros-parques/sff-galeras/"
+    }
+  },
+  "monteria": {
+    "running": {
+      "blurb": "The Sunday Bicirruta Sinú ciclovía runs 4.26 km from Ronda del Sinú Centro to Ronda Norte along the river, for walking, jogging, cycling and skating.",
+      "sourceUrl": "https://www.monteria.gov.co/publicaciones/4790/invitacion-abierta-para-todos-los-monterianos-este-domingo-tendremos-bicirruta-sinu/"
+    },
+    "surfing": {
+      "blurb": "No surf in Montería itself, which sits inland on the Sinú River. The nearest listed surf/SUP is at San Bernardo del Viento on the Córdoba coast, approx. 80 km northwest.",
+      "sourceUrl": "https://www.mindeporte.gov.co/index.php/files/a08e4327-0589-497c-b06e-ada4d33fec38/a08e44cf-2282-4444-bab2-41d794b99f95/propuesta-FEDE-SURF-retoma-de-practica-deportiva.pdf"
+    },
+    "golfing": {
+      "blurb": "Club Campestre de Montería (Jaraguay Golf), Km 6 on the Planeta Rica–Montería road, hosts the federation's Copa Jaraguay on its par-72 course. It is a private club.",
+      "sourceUrl": "https://federacioncolombianadegolf.com/noticias/la-xliii-copa-jaraguay-2026-abrio-sus-inscripciones/",
+      "links": [
+        {
+          "label": "Club Campestre de Montería — deportes",
+          "url": "https://www.cccmonteria.com/deportes/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "No major established trek near Montería was verified. Parque Nacional Natural Paramillo covers the mountains of southern Córdoba (Tierralta/Montelíbano side, approx. 100+ km south), but no official ecotourism trail offer there was verified.",
+      "sourceUrl": "https://www.parquesnacionales.gov.co/sala-prensa/con-apoyo-de-la-cooperacion-alemana-el-parque-nacional-natural-paramillo-clarifica-sus-linderos/"
+    }
+  },
+  "valledupar": {
+    "running": {
+      "blurb": "Running is event-led here: the city-backed Carrera Atlética de los Santos Reyes offers 5 km and 10 km routes each January; no dedicated public running trail was verified in official sources.",
+      "sourceUrl": "https://valledupar-cesar.gov.co/noticias/inscribete-en-la-carrera-atletica-de-los-santos-reyes-2026"
+    },
+    "surfing": {
+      "blurb": "No surf — Valledupar is inland. The nearest notable surf is on the Tayrona coast east of Santa Marta, approx. 200 km away by road.",
+      "sourceUrl": "https://924.policia.gov.co/informacion-turistica/aventura"
+    },
+    "golfing": {
+      "blurb": "No notable verified golf course in Valledupar; the Colombian Golf Federation's club list has no Valledupar club, and Club Campestre de Valledupar's official listing mentions tennis and pools, not golf.",
+      "sourceUrl": "https://federacioncolombianadegolf.com/clubes/"
+    },
+    "trekking": {
+      "blurb": "Hiking is in the Sierra Nevada foothills around Nabusímake (Arhuaco territory, reached via Pueblo Bello, approx. 2–3 hours) and in the Serranía del Perijá east of the city via Manaure, approx. 1 hour, per Colombia Travel. Indigenous-territory access requires local guides/permission.",
+      "sourceUrl": "https://colombia.travel/es/valledupar"
+    }
+  },
+  "armenia": {
+    "running": {
+      "blurb": "Armenia runs Sunday ciclovías in the north and south of the city; the southern segment reopened in 2023 is 2,000 linear metres from Estadio Centenario toward the Sinaí roundabout. No dedicated long running trail was verified.",
+      "sourceUrl": "https://ftp.armenia.gov.co/atencion-al-ciudadano/noticias?start=4805"
+    },
+    "surfing": {
+      "blurb": "No surf — Armenia is inland in the coffee region. The nearest coast is Buenaventura on the Pacific, approx. 220 km away by road.",
+      "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
+    },
+    "golfing": {
+      "blurb": "Club Campestre de Armenia hosts federation tournaments (Abierto Cafetero) on its par-72 course, per Colombia Travel and the Colombian Golf Federation. It is a private club.",
+      "sourceUrl": "https://colombia.travel/es/reuniones/paisaje-cultural-cafetero",
+      "links": [
+        {
+          "label": "Federación Colombiana de Golf — Abierto Cafetero, CC Armenia",
+          "url": "https://federacioncolombianadegolf.com/noticias/programa-abierto-cafetero-2026-cc-armenia/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "The Valle del Cocora near Salento, 25 km north of Armenia per Colombia Travel, has an ecological trail among wax palms and is the gateway toward Los Nevados' Paramillo del Quindío sector. Salento is approx. 45–60 minutes away.",
+      "sourceUrl": "https://colombia.travel/es/armenia/conoce-el-valle-del-cocora"
+    }
+  },
+  "oaxaca": {
+    "running": {
+      "blurb": "Polideportivo Venustiano Carranza in Oaxaca de Juárez has an athletics track and an elevated jogging track, per the Oaxaca state government.",
+      "sourceUrl": "https://www.oaxaca.gob.mx/administracion/amplia-oferta-de-entrenamiento-en-polideportivo-venustiano-carranza/"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Oaxaca City; the nearest notable surf is Puerto Escondido, approx. 200 km away by road, where Zicatela's waves can reach 6 metres.",
+      "sourceUrl": "https://oaxaca.travel/index.php/en-us/all-destinations/puerto-escondido-en"
+    },
+    "golfing": {
+      "blurb": "No easy-access course in Oaxaca City; the state's best-known course is Tangolunda in Huatulco, approx. 280 km away by road, whose legal status and access the state government has flagged as disputed, so check before planning a round.",
+      "sourceUrl": "https://www.oaxaca.gob.mx/comunicacion/campo-de-golf-en-poligono-de-fonatur-en-posesion-ilegal-gobierno-de-oaxaca/"
+    },
+    "trekking": {
+      "blurb": "The Sierra Norte Pueblos Mancomunados, approx. 60 km north of Oaxaca City, offer community-run forest hiking trails and cabins, per the state tourism secretariat.",
+      "sourceUrl": "https://www.oaxaca.gob.mx/comunicacion/ruta-sierra-juarez-una-experiencia-imperdible-de-turismo-comunitario-sectur-oaxaca/"
+    }
+  },
+  "monterrey": {
+    "running": {
+      "blurb": "Parque Fundidora has a marked perimeter cycleway that also works as a walking and running circuit around its lakes and historic structures.",
+      "sourceUrl": "https://www.parquefundidora.mx/preguntas-frecuentes.html"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Monterrey; the nearest surf beach is Playa Miramar in Ciudad Madero by Tampico, approx. 500 km away by road, listed by Tamaulipas tourism for surfing.",
+      "sourceUrl": "https://tamaulipas.gob.mx/2026/08/ciudad-madero-y-soto-la-marina-dos-caras-del-paraiso-costero-tamaulipeco/"
+    },
+    "golfing": {
+      "blurb": "Club Campestre Monterrey in San Pedro Garza García and Las Misiones Club Campestre in Santiago (18 holes, par 72) are the main courses near the city; both are clubs, so check visitor access.",
+      "sourceUrl": "https://www.campestremty.com/",
+      "links": [
+        {
+          "label": "Club Campestre Monterrey",
+          "url": "https://www.campestremty.com/"
+        },
+        {
+          "label": "Las Misiones Club Campestre",
+          "url": "https://www.lasmisionescc.com/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Ecológico Chipinque in San Pedro Garza García, approx. 12 km from central Monterrey, is a protected mountain reserve with hiking trails; book entry through the park's official site.",
+      "sourceUrl": "https://www.chipinque.org.mx/"
+    }
+  },
+  "puerto-vallarta": {
+    "running": {
+      "blurb": "The Malecón boardwalk runs almost one kilometre from Hotel Rosita to the Cuale River, per the official Puerto Vallarta tourism guide, and works as a flat seafront run.",
+      "sourceUrl": "https://visitpuertovallarta.com/things-to-do/attractions"
+    },
+    "surfing": {
+      "blurb": "Surf is north of the bay at Sayulita, approx. 40 km away, where the main beach is used for surf lessons on a gentle wave.",
+      "sourceUrl": "https://www.visitanayarit.com/en/sayulita-a-guide-to-discovering-the-surf-pueblo-magico/"
+    },
+    "golfing": {
+      "blurb": "Vista Vallarta Club de Golf in El Pitillal has two 18-hole courses, Nicklaus and Weiskopf; the official tourism guide also lists Marina Vallarta Golf Club in the marina district.",
+      "sourceUrl": "https://visitpuertovallarta.com/things-to-do/world-class-golf",
+      "links": [
+        {
+          "label": "Vista Vallarta Club de Golf",
+          "url": "https://www.invitedclubs.com/clubs/vista-vallarta-club-de-golf"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Hike the coastal trail from Boca de Tomatlán, approx. 20 km south of Puerto Vallarta, to Playa Colomitos in about an hour, per the official tourism guide.",
+      "sourceUrl": "https://visitpuertovallarta.com/blog/caminata-a-playa-colomitos-una-aventura-diferente"
+    }
+  },
+  "mazatlan": {
+    "running": {
+      "blurb": "The Malecón is Mazatlán's seafront run: Sinaloa's official tourism site puts this stretch at 7 km, from La Puntilla and El Faro to Avenida del Mar.",
+      "sourceUrl": "https://visitsinaloa.travel/mazatlan/"
+    },
+    "surfing": {
+      "blurb": "Playa Olas Altas, by the malecón in central Mazatlán, is the city's in-town surf beach, described by the federal Mexicana site as ideal for surfers.",
+      "sourceUrl": "https://mexicana.gob.mx/destino/mazatlan"
+    },
+    "golfing": {
+      "blurb": "Estrella del Mar, south of the city, is an 18-hole championship course with a driving range and practice greens; El Cid also offers golf packages in Mazatlán.",
+      "sourceUrl": "https://www.estrelladelmar.com/en/golf-country-club",
+      "links": [
+        {
+          "label": "Estrella del Mar",
+          "url": "https://www.estrelladelmar.com/en/golf-country-club"
+        },
+        {
+          "label": "El Cid Mazatlán golf package",
+          "url": "https://www.elcid.com/offers/mazatlan-4-night-golf-package/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Climb El Faro, the lighthouse hill at 157 metres above sea level in southern Mazatlán, a popular early-morning exercise walk per Sinaloa's official tourism site.",
+      "sourceUrl": "https://visitsinaloa.travel/mazatlan/"
+    }
+  },
+  "veracruz": {
+    "running": {
+      "blurb": "Run the malecón in Veracruz and on into Boca del Río along the seafront; the state tourism secretariat promotes the malecón as the way to take in the port.",
+      "sourceUrl": "https://www.veracruz.gob.mx/turismo/2026/12/10/invita-sectur-veracruz-a-disfrutar-las-vacaciones-decembrinas-en-playas-veracruzanas/"
+    },
+    "surfing": {
+      "blurb": "No notable surf scene in Veracruz: the Gulf beaches are not a consistent surf destination, and state tourism promotes nearby Chachalacas, approx. 50 km north, for dune adventure rather than surfing.",
+      "sourceUrl": "https://www.veracruz.gob.mx/turismo/2026/12/10/invita-sectur-veracruz-a-disfrutar-las-vacaciones-decembrinas-en-playas-veracruzanas/"
+    },
+    "golfing": {
+      "blurb": "Club de Golf La Villa Rica, on the Boca del Río-Antón Lizardo road, publishes non-member practice and 9/18-hole rates on its own site.",
+      "sourceUrl": "https://clubdegolfvillarica.com",
+      "links": [
+        {
+          "label": "Club de Golf La Villa Rica",
+          "url": "https://clubdegolfvillarica.com"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Pico de Orizaba National Park, approx. 140 km inland, protects Mexico's highest mountain (5,610 m) and offers mid-mountain hiking; CONANP lists access via Coscomatepec and Orizaba.",
+      "sourceUrl": "https://www.gob.mx/conanp/documentos/parque-nacional-pico-de-orizaba-209461"
+    }
+  },
+  "belem": {
+    "running": {
+      "blurb": "Parque Estadual do Utinga in Belém has 4 km of tracks prepared for sports including running and walking.",
+      "sourceUrl": "https://setur.belem.pa.gov.br/parque-estadual-do-utinga-camillo-vianna/"
+    },
+    "surfing": {
+      "blurb": "There is no ocean surf in Belém itself. The nearest surf beach is Praia do Atalaia in Salinópolis, approx. 220 km northeast, where the sea is suitable for surf and windsurf.",
+      "sourceUrl": "https://salinopolis.pa.gov.br/o-municipio/turismo-e-lazer/"
+    },
+    "golfing": {
+      "blurb": "Amazon Country Club in Tenoné, Belém, is the city's golf course, confirmed in Brazilian Golf Confederation records; no official course website or verified visitor-access terms were found.",
+      "sourceUrl": "https://cbgolfe.com.br/os-mais-jovens-campeoes-golfistas-da-amazonia/"
+    },
+    "trekking": {
+      "blurb": "Parque Estadual do Utinga within Belém offers free and guided rainforest trails, with entry free and adventure activities run by contracted operators.",
+      "sourceUrl": "https://ideflorbio.pa.gov.br/parque-estadual-do-utinga-camillo-vianna/"
+    }
+  },
+  "vitoria": {
+    "running": {
+      "blurb": "Praia de Camburi's 6 km beachfront promenade has a dedicated track for running, walking and cycling.",
+      "sourceUrl": "https://Vitoria.es.gov.br/cidade/praias"
+    },
+    "surfing": {
+      "blurb": "The established nearby surf beaches are at Jacaraípe in Serra, especially Solemar and Barrote, approx. 25-30 km north of central Vitória.",
+      "sourceUrl": "https://www.serra.es.gov.br/noticias/o-verao-chegou-venha-conhecer-as-praias-da-serra"
+    },
+    "golfing": {
+      "blurb": "Clube Capixaba de Golfe in Serra, approx. 27 km north of Vitória, is a 9-hole course with 18 tee positions; confirm visitor access with the club.",
+      "sourceUrl": "https://www.golfes.com.br/",
+      "links": [
+        {
+          "label": "Clube Capixaba de Golfe",
+          "url": "https://www.golfes.com.br/"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Estadual Pedra Azul in Domingos Martins, approx. 100 km west of Vitória, has self-guided trails including a 3.5 km full circuit to viewpoints and natural pools; advance booking is required.",
+      "sourceUrl": "https://iema.es.gov.br/PEPAZ"
+    }
+  },
+  "joao-pessoa": {
+    "running": {
+      "blurb": "The Cabo Branco and Tambaú waterfronts host 5 km and 10 km race routes starting at Busto de Tamandaré and following Av. Cabo Branco.",
+      "sourceUrl": "https://www.joaopessoa.pb.gov.br/noticias/semob-jp-dara-apoio-operacional-as-corridas-do-circuito-music-run-2026-etapa-axe/"
+    },
+    "surfing": {
+      "blurb": "Praia de Intermares in Cabedelo, approx. 10-15 km north of central João Pessoa, hosts Brazilian junior and amateur surf circuit stages.",
+      "sourceUrl": "https://cabedelo.pb.gov.br/em-cabedelo-circuito-brasileiro-de-surf-junior-tour-tem-equipe-da-paraiba-como-campea-e-cabedelense-como-destaque/"
+    },
+    "golfing": {
+      "blurb": "Riserva Alhandra, just over 20 minutes from central João Pessoa by the Gramame reservoir, is the local course: designed for 18 holes with 9 finished and playable, per the Pernambuco Golf Federation affiliate listing. It is a residential development, so visitor access was not verified.",
+      "sourceUrl": "https://www.fepeg.com.br/afiliados",
+      "links": [
+        {
+          "label": "FEPEG (Pernambuco Golf Federation) — Riserva Alhandra",
+          "url": "https://www.fepeg.com.br/afiliados"
+        }
+      ]
+    },
+    "trekking": {
+      "blurb": "Parque Estadual da Pedra da Boca in Araruna, approx. 170 km west of João Pessoa, has marked guided trails and is crossed by the 110 km Caminho das Ararunas long-distance trail.",
+      "sourceUrl": "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano"
+    }
+  },
+  "oruro": {
+    "running": {
+      "blurb": "Oruro's signature run is the departmental Carrera Pedestre 10K '10 de Febrero — Oruro de Pie, Siempre de Pie', which drew more than 3,000 athletes; no named public running route or trail was verified in official sources, so expect high-altitude street running.",
+      "sourceUrl": "https://www.oruro.gob.bo/gobernacion-fortalece-el-deporte-con-una-nueva-version-de-la-carrera-pedestre-10k/"
+    },
+    "surfing": {
+      "blurb": "No surf in inland Oruro. The nearest notable surf is Arica, Chile (Las Machas, El Gringo), approx. 400 km west.",
+      "sourceUrl": "https://chileestuyo.cl/playas-de-arica-la-guia-definitiva-para-nadar-surfear-y-descansar/"
+    },
+    "golfing": {
+      "blurb": "Oruro Golf Club hosts federation events (Abierto al Altiplano) per the Federación Boliviana de Golf; no official course website was found, so no course link is listed.",
+      "sourceUrl": "https://www.instagram.com/p/DFp3p4dOgiB/"
+    },
+    "trekking": {
+      "blurb": "Parque Nacional Sajama in northwestern Oruro department, approx. 300 km from Oruro city, contains Nevado Sajama (6,542 m, Bolivia's highest peak) per SERNAP.",
+      "sourceUrl": "https://www.sernap.gob.bo/index.php/nota_prensa/sernap-conmemoro-el-87o-aniversario-del-parque-nacional-sajama-la-primera-area-protegida-de-bolivia/"
+    }
+  }
+}
