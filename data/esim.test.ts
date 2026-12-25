@@ -18,8 +18,9 @@ describe('country eSIM data', () => {
 
     for (const esim of Object.values(countryEsim)) {
       for (const provider of [esim.airalo, esim.saily]) {
-        expect(provider.carrier.length).toBeGreaterThan(0)
         expect(provider.network.length).toBeGreaterThan(0)
+        expect(provider.network).not.toContain('Not stated')
+        expect(provider.carrier).not.toContain('Not stated')
         expect(provider.startingPriceUsd).toBeGreaterThan(0)
         expect(new URL(provider.sourceUrl).protocol).toBe('https:')
       }

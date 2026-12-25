@@ -83,7 +83,7 @@ const formatPrice = (info: EsimProviderInfo) => `from $${info.startingPriceUsd.t
               <span class="font-semibold text-slate-500">· {{ formatPrice(provider.info) }}</span>
             </p>
             <p class="text-xs text-slate-500">
-              Carrier: {{ provider.info.carrier }} · Network: {{ provider.info.network }}
+              <template v-if="provider.info.carrier">Carrier: {{ provider.info.carrier }} · </template>Network: {{ provider.info.network }}
             </p>
           </div>
           <ArrowRight class="h-4 w-4 shrink-0 text-slate-400 transition group-hover:translate-x-0.5" />
