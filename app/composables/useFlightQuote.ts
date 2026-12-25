@@ -1,66 +1,117 @@
+import {
+  buildAviasalesHref,
+  flightOriginOptions,
+  nearestFlightOrigin,
+  resolveOriginInput,
+  type CachedFare
+} from '~~/data/flight-cost'
 import type { CityFlightDestination } from '~~/data/city-view-model'
 
-export interface FlightPriceQuote {
-  formattedPrice: string | null
-  origin: string
-  destination: string
+export interface FlightFare extends CachedFare {
+  formattedPrice: string
 }
 
-export function useFlightQuote(destination: Ref<CityFlightDestination | null> | ComputedRef<CityFlightDestination | null>) {
-  const flightOriginCode = useState<string>('latamities:flight-origin-code', () => '')
-  const flightOriginLabel = useState<string>('latamities:flight-origin-label', () => '')
-  const isResolvingFlightOrigin = useState<boolean>('latamities:flight-resolving-origin', () => false)
-  const hasAttemptedAutoResolve = useState<boolean>('latamities:flight-auto-resolved', () => false)
+interface FlightPriceResponse {
+  available: boolean
+  reason: string | null
+  fare: FlightFare | null
+}
 
-  const isLoadingFlightPrice = ref(false)
-  const flightPriceError = ref('')
-  const flightPriceQuote = ref<FlightPriceQuote | null>(null)
+/**
+ * Flight-cost estimate for the Flights card.
+ *
+ * Origin resolution, in order of honesty:
+ * 1. Manual entry — a LatAmities city name or any 3-letter IATA code
+ *    (e.g. JFK), so visitors anywhere can get an estimate.
+ * 2. "Use my location" — browser geolocation (only on button press, never
+ *    auto-prompted on page load), resolved to the nearest LatAmities city
+ *    airport within 200 km. Further away than that we do not guess an
+ *    origin; the visitor is asked to type one instead.
+ *
+ * Prices are cached Aviasales fares via /api/flight-price. When no cached
+ * fare exists (or the server token is not configured yet) `fare` stays
+ * null, no price is shown, and the Aviasales affiliate link still works.
+ */
+export function useFlightQuote(
+  destination: Ref<CityFlightDestination | null> | ComputedRef<CityFlightDestination | null>
+) {
+  const originCode = useState<string>('latamities:flight-origin-code', () => '')
+  const originLabel = useState<string>('latamities:flight-origin-label', () => '')
 
-  const lookupFlightPrice = async () => {
-    const origin = flightOriginCode.value.trim().toUpperCase()
+  const originInput = ref('')
+  const isLocating = ref(false)
+  const isLoadingFare = ref(false)
+  const statusMessage = ref('')
+  const fare = ref<FlightFare | null>(null)
+
+  const affiliateHref = computed(() =>
+    buildAviasalesHref({
+      origin: originCode.value || null,
+      destination: destination.value?.iata ?? null,
+      departureAt: fare.value?.departureAt ?? null,
+      ticketLink: fare.value?.ticketLink ?? null
+    })
+  )
+
+  const lookupFare = async () => {
+    fare.value = null
     const dest = destination.value
+    if (!dest || !originCode.value) return
 
-    flightPriceError.value = ''
-    flightPriceQuote.value = null
-
-    if (!dest) {
-      flightPriceError.value = 'No destination airport code is mapped for this city yet.'
+    if (originCode.value === dest.iata) {
+      statusMessage.value = `You're already in ${dest.label} — pick a different departure city to see a flight estimate.`
       return
     }
 
-    if (!/^[A-Z]{3}$/.test(origin)) {
-      flightPriceError.value = 'Current location has not resolved to a nearby airport yet.'
-      return
-    }
-
-    isLoadingFlightPrice.value = true
+    isLoadingFare.value = true
+    statusMessage.value = ''
     try {
-      const response = await $fetch<FlightPriceQuote>('/api/flight-price', {
-        query: { origin, destination: dest.iata }
+      const response = await $fetch<FlightPriceResponse>('/api/flight-price', {
+        query: { origin: originCode.value, destination: dest.iata }
       })
-
-      if (!response.formattedPrice) {
-        flightPriceError.value = 'Skyscanner did not return a price for this route yet.'
-        return
+      if (response.available && response.fare) {
+        fare.value = response.fare
+      } else if (response.reason === 'not_configured') {
+        statusMessage.value =
+          'Live price estimates are not switched on yet — search this route on Aviasales below.'
+      } else {
+        statusMessage.value =
+          'No recent cached fare for this route — search live prices on Aviasales below.'
       }
-
-      flightPriceQuote.value = response
-    } catch (error) {
-      flightPriceError.value = error instanceof Error ? error.message : 'Unable to fetch a flight price right now.'
+    } catch {
+      statusMessage.value =
+        'Price estimate unavailable right now — search live prices on Aviasales below.'
     } finally {
-      isLoadingFlightPrice.value = false
+      isLoadingFare.value = false
     }
   }
 
-  const resolveFlightOriginFromLocation = async () => {
+  const setOrigin = (iata: string, label: string) => {
+    originCode.value = iata
+    originLabel.value = label
+    originInput.value = label === iata ? iata : `${label} (${iata})`
+    void lookupFare()
+  }
+
+  const submitOriginInput = () => {
+    const resolved = resolveOriginInput(originInput.value)
+    if (!resolved) {
+      statusMessage.value =
+        'Enter a departure city from the list, or any 3-letter airport code (e.g. JFK).'
+      return
+    }
+    setOrigin(resolved.iata, resolved.label)
+  }
+
+  const useMyLocation = async () => {
     if (!import.meta.client || !navigator.geolocation) {
-      flightPriceError.value = 'Geolocation is not available in this browser.'
+      statusMessage.value =
+        'Geolocation is not available in this browser — type your departure city instead.'
       return
     }
 
-    isResolvingFlightOrigin.value = true
-    flightPriceError.value = ''
-
+    isLocating.value = true
+    statusMessage.value = ''
     try {
       const position = await new Promise<GeolocationPosition>((resolve, reject) => {
         navigator.geolocation.getCurrentPosition(resolve, reject, {
@@ -70,60 +121,54 @@ export function useFlightQuote(destination: Ref<CityFlightDestination | null> | 
         })
       })
 
-      const response = await $fetch<{ iata: string; name: string }>('/api/flight-origin', {
-        query: {
-          latitude: position.coords.latitude,
-          longitude: position.coords.longitude
-        }
-      })
-
-      flightOriginCode.value = response.iata
-      flightOriginLabel.value = response.name
-    } catch (error) {
-      flightOriginCode.value = ''
-      flightOriginLabel.value = ''
-      flightPriceError.value = error instanceof Error
-        ? error.message
-        : 'Location permission was denied or the nearest airport could not be resolved.'
+      const nearest = nearestFlightOrigin(
+        position.coords.latitude,
+        position.coords.longitude
+      )
+      if (!nearest) {
+        statusMessage.value =
+          "You're not near one of our cities, so we won't guess your airport — type your departure city or airport code instead."
+        return
+      }
+      setOrigin(nearest.iata, nearest.label)
+    } catch {
+      statusMessage.value =
+        'Location permission was denied — type your departure city or airport code instead.'
     } finally {
-      isResolvingFlightOrigin.value = false
+      isLocating.value = false
     }
   }
 
   watch(
     () => destination.value?.iata,
     () => {
-      flightPriceError.value = ''
-      flightPriceQuote.value = null
-      if (flightOriginCode.value && destination.value) {
-        void lookupFlightPrice()
-      }
+      fare.value = null
+      statusMessage.value = ''
+      if (originCode.value) void lookupFare()
     }
   )
 
-  watch(flightOriginCode, (origin) => {
-    if (origin && destination.value) {
-      void lookupFlightPrice()
-    }
-  })
-
   onMounted(() => {
-    if (!hasAttemptedAutoResolve.value) {
-      hasAttemptedAutoResolve.value = true
-      void resolveFlightOriginFromLocation()
-    } else if (flightOriginCode.value && destination.value) {
-      void lookupFlightPrice()
+    if (originCode.value) {
+      originInput.value =
+        originLabel.value && originLabel.value !== originCode.value
+          ? `${originLabel.value} (${originCode.value})`
+          : originCode.value
+      void lookupFare()
     }
   })
 
   return {
-    flightOriginCode,
-    flightOriginLabel,
-    isResolvingFlightOrigin,
-    isLoadingFlightPrice,
-    flightPriceError,
-    flightPriceQuote,
-    resolveFlightOriginFromLocation,
-    lookupFlightPrice
+    originCode,
+    originLabel,
+    originInput,
+    originOptions: flightOriginOptions,
+    isLocating,
+    isLoadingFare,
+    statusMessage,
+    fare,
+    affiliateHref,
+    submitOriginInput,
+    useMyLocation
   }
 }

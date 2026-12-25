@@ -39,10 +39,12 @@ export default defineNuxtConfig({
       travelpayoutsDriveScriptUrl: process.env.NUXT_PUBLIC_TRAVELPAYOUTS_DRIVE_SCRIPT_URL || ''
     },
     mapboxToken: process.env.NUXT_MAPBOX_TOKEN || '',
-    skyscannerApiKey: process.env.NUXT_SKYSCANNER_API_KEY || '',
-    skyscannerMarket: process.env.NUXT_SKYSCANNER_MARKET || 'US',
-    skyscannerLocale: process.env.NUXT_SKYSCANNER_LOCALE || 'en-US',
-    skyscannerCurrency: process.env.NUXT_SKYSCANNER_CURRENCY || 'USD'
+    // Travelpayouts / Aviasales Data API token for the flight-cost card.
+    // Server-only: set TRAVELPAYOUTS_API_TOKEN in Vercel (Production +
+    // Preview); never rename to NUXT_PUBLIC_*. Unset = card shows no price
+    // estimate, affiliate link still works. Token is in the Travelpayouts
+    // dashboard under Profile -> API token.
+    travelpayoutsApiToken: process.env.TRAVELPAYOUTS_API_TOKEN || ''
   },
   css: ['~/assets/css/main.css'],
   compatibilityDate: '2025-07-15',
