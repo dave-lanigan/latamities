@@ -103,15 +103,20 @@ const selectCity = (city: CityProfile) => {
   void centerBubble()
 }
 
+const restoreMap = () => {
+  _map?.resize()
+  _map?.fitBounds([[-118, -56], [-32, 33]], { padding: 40, duration: 500 })
+}
+
 const resetHome = async () => {
   selectedCity.value = null
   isPanelOpen.value = false
   bubblePixelPos.value = null
   if (useRoute().path !== '/') {
     await navigateTo('/')
-    return
+    await nextTick()
   }
-  _map?.fitBounds([[-118, -56], [-32, 33]], { padding: 40, duration: 500 })
+  restoreMap()
 }
 
 const handleMarkerClick = (city: CityProfile) => {
@@ -130,10 +135,10 @@ const handleMarkerClick = (city: CityProfile) => {
 }
 
 const dismissBubble = () => {
-  selectedCity.value = null
+  void resetHome()
 }
 const closePanel = () => {
-  isPanelOpen.value = false
+  void resetHome()
 }
 
 const cityPopulationM = (city: CityProfile) => {
@@ -173,7 +178,7 @@ if (!props.initialCitySlug) {
 <template>
   <div class="fixed inset-0">
     <!-- Title – top left -->
-    <div class="absolute left-4 top-4 z-40 select-none">
+    <div v-show="!isMobile || !selectedCity" class="absolute left-4 top-4 z-40 select-none">
       <button
         type="button"
         aria-label="LatAmities home"
