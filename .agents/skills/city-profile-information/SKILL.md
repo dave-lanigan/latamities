@@ -24,6 +24,7 @@ Every city is identified by a **unique lowercase kebab-case slug** (`cityId`, e.
 | Restaurants, Cafes, Bars, Attractions | `data/sections/places.json` | Optional | `PlaceListSection.vue`, `AttractionsSection.vue` |
 | Climate & Nature | `data/sections/climate.json` | Yes | `app/components/city/sections/ClimateSection.vue` |
 | Outdoor Activities | `data/sections/outdoors.json` | Optional | `app/components/city/sections/ClimateSection.vue` |
+| Activities (Running/Surfing/Golfing/Trekking) | `data/sections/activities.json` | Yes | `app/components/city/sections/ActivitiesSection.vue` |
 | Money & Exchange | `data/country-finance.ts` | Country-level (optional) | `app/components/city/sections/MoneySection.vue` |
 | Housing Prices (Airbnb) | `data/airbnb-snapshots/*.json` | Script-generated | `StaysSection.vue`, `CityPreviewBubble.vue` |
 | Neighborhood Polygons | `data/neighborhood-boundaries/<slug>.geojson` + `index.json` | When exact OSM polygon exists | `AboutSection.vue` via `/api/city-map` |
@@ -169,6 +170,7 @@ Because each section lives in its own slug-keyed file, **only edit the relevant 
 - Food & drink identity → `data/sections/food-and-drink.json`
 - Climate / nature notes → `data/sections/climate.json`
 - Outdoor guides → `data/sections/outdoors.json`
+- Activities (running/surfing/golfing/trekking, each sourced blurb; golf links official) → `data/sections/activities.json`
 - Restaurants / cafes / bars / attractions → `data/sections/places.json` (or run `bun scripts/update-50-best.mjs --write`)
 - Ride sharing / delivery coverage → `data/city-services.ts`
 - Affiliate partner links → `data/resource-directory.ts`

@@ -6,6 +6,7 @@ import { citySections } from './sections'
 import type {
   AirbnbStayLink,
   CityAmenityProfile,
+  CityActivitiesSection,
   CityOutdoorGuide,
   PlaceHighlight
 } from './sections/types'
@@ -48,6 +49,7 @@ export interface CityViewModel {
   flightDestination: CityFlightDestination | null
   amenities: CityAmenityProfile | null
   outdoors: CityOutdoorGuide | null
+  activities: CityActivitiesSection | null
   finance: CountryFinanceProfile | null
   exchangeSummary: CityExchangeSummary | null
   restaurants: PlaceHighlight[]
@@ -76,6 +78,7 @@ export function buildCityViewModel(
   const airportSection = citySections.airports[id]
   const workSection = citySections.work[id]
   const outdoors = citySections.outdoors[id] ?? null
+  const activities = citySections.activities[id] ?? null
   const finance = countryFinanceProfiles[city.country] ?? null
   const resourceGroups = resolveResourceGroups(city, affiliateOverrides)
 
@@ -138,6 +141,7 @@ export function buildCityViewModel(
     flightDestination,
     amenities,
     outdoors,
+    activities,
     finance,
     exchangeSummary,
     restaurants: city.details.restaurants ?? [],

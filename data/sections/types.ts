@@ -113,3 +113,21 @@ export interface CityOutdoorGuide {
   summary: string
   activities: OutdoorItem[]
 }
+
+export interface ActivityLink {
+  label: string
+  url: string
+}
+
+export interface ActivitySubsection {
+  blurb: string | null
+  sourceUrl?: string
+  links?: ActivityLink[]
+}
+
+export interface CityActivitiesSection {
+  running: ActivitySubsection
+  surfing: ActivitySubsection
+  golfing: ActivitySubsection
+  trekking: ActivitySubsection
+}

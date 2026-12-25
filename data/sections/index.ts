@@ -8,8 +8,10 @@ import airportsData from './airports.json'
 import workData from './work.json'
 import placesData from './places.json'
 import outdoorsData from './outdoors.json'
+import activitiesData from './activities.json'
 import type {
   CityAboutSection,
+  CityActivitiesSection,
   CityAirportSection,
   CityClimateSection,
   CityCoreSection,
@@ -31,5 +33,6 @@ export const citySections = {
   airports: airportsData as Record<string, CityAirportSection>,
   work: workData as Record<string, CityWorkSection>,
   places: placesData as Record<string, CityPlacesSection>,
-  outdoors: outdoorsData as Record<string, CityOutdoorGuide>
+  outdoors: outdoorsData as Record<string, CityOutdoorGuide>,
+  activities: activitiesData as Record<string, CityActivitiesSection>
 }

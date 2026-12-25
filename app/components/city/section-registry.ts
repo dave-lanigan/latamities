@@ -1,7 +1,7 @@
 import type { Component } from 'vue'
 import AboutSection from '~/components/city/sections/AboutSection.vue'
 import AmenitiesSection from '~/components/city/sections/AmenitiesSection.vue'
-import AttractionsSection from '~/components/city/sections/AttractionsSection.vue'
+import ActivitiesSection from '~/components/city/sections/ActivitiesSection.vue'
 import ClimateSection from '~/components/city/sections/ClimateSection.vue'
 import FlightsSection from '~/components/city/sections/FlightsSection.vue'
 import MoneySection from '~/components/city/sections/MoneySection.vue'
@@ -105,9 +105,9 @@ export const CITY_SECTIONS: CitySectionDefinition[] = [
     })
   },
   {
-    id: 'attractions',
-    title: 'Top Attractions',
-    component: AttractionsSection,
+    id: 'activities',
+    title: 'Activities',
+    component: ActivitiesSection,
     defaultOpen: true
   },
   {
