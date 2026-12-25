@@ -58,6 +58,7 @@ const formatPrice = (info: EsimProviderInfo) => `from $${info.startingPriceUsd.t
     <p class="text-sm leading-7 text-slate-600">{{ vm.city.details.workstyle }}</p>
 
     <div v-if="esim" class="rounded-2xl border border-slate-100 p-3">
+      <p class="mb-2 text-sm font-bold text-slate-900">eSIM</p>
       <div class="space-y-2">
         <a
           v-for="provider in esimProviders"
