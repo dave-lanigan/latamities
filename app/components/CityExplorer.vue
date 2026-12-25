@@ -99,7 +99,19 @@ const selectCity = (city: CityProfile) => {
     return
   }
   selectedCity.value = city
+  isPanelOpen.value = false
   void centerBubble()
+}
+
+const resetHome = async () => {
+  selectedCity.value = null
+  isPanelOpen.value = false
+  bubblePixelPos.value = null
+  if (useRoute().path !== '/') {
+    await navigateTo('/')
+    return
+  }
+  _map?.fitBounds([[-118, -56], [-32, 33]], { padding: 40, duration: 500 })
 }
 
 const handleMarkerClick = (city: CityProfile) => {
@@ -161,11 +173,16 @@ if (!props.initialCitySlug) {
 <template>
   <div class="fixed inset-0">
     <!-- Title – top left -->
-    <div v-show="!isMobile || (!selectedCity && !isPanelOpen)" class="pointer-events-none absolute left-4 top-4 z-40 select-none">
-      <div class="flex items-center gap-2 rounded-2xl bg-white/80 px-4 py-2 shadow-[0_4px_20px_rgba(15,23,42,0.15)] backdrop-blur">
-        <img src="/icon.svg" alt="LatAmities" width="40" height="40" class="h-10 w-10" />
+    <div class="absolute left-4 top-4 z-40 select-none">
+      <button
+        type="button"
+        aria-label="LatAmities home"
+        class="flex cursor-pointer items-center gap-2 rounded-2xl bg-white/80 px-4 py-2 shadow-[0_4px_20px_rgba(15,23,42,0.15)] backdrop-blur"
+        @click="resetHome"
+      >
+        <img src="/icon.svg" alt="" width="40" height="40" class="h-10 w-10" />
         <span class="text-lg font-bold tracking-tight text-slate-800">LatAmities</span>
-      </div>
+      </button>
     </div>
 
     <!-- Top-right info & filter controls -->
@@ -184,17 +201,17 @@ if (!props.initialCitySlug) {
         :lnglat="city.coordinates"
       >
         <template #marker>
-          <NuxtLink
+          <button
             v-show="filteredCityIds.has(city.id)"
-            :to="`/city/${city.id}`"
+            type="button"
             class="city-marker"
             :data-active="selectedCity?.id === city.id ? 'true' : 'false'"
             :aria-label="`Show ${city.name}`"
-            @click.prevent="handleMarkerClick(city)"
+            @click="handleMarkerClick(city)"
           >
             <span class="city-marker-dot" />
             <span class="city-marker-label">{{ city.name }}</span>
-          </NuxtLink>
+          </button>
         </template>
       </MapboxDefaultMarker>
     </MapboxMap>
