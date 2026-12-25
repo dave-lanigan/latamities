@@ -113,6 +113,13 @@ export function buildCityViewModel(
   const primaryResourceCards: PrimaryResourceCard[] = resourceGroups.flatMap((group) => {
     const primaryItem = group.items[0]
     if (!primaryItem) return []
+    // eSIM/data links live in the "Working Here" section (WorkSection),
+    // not in the Resources list at the bottom of the page.
+    if (group.id === 'connectivity') return []
+    // Wise is config-gated on NUXT_PUBLIC_WISE_AFFILIATE_URL: render the
+    // money card only when a real affiliate link is configured, never a
+    // placeholder pointing at the plain website.
+    if (group.id === 'money-cash' && !primaryItem.isAffiliateReady) return []
     return [{
       id: group.id,
       title: group.title,

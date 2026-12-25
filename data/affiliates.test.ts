@@ -6,15 +6,17 @@ import {
   isAiraloReady,
   isStay22Ready,
   isTravelpayoutsDriveReady,
+  isWiseReady,
   resolveAiraloHref
 } from './affiliates'
 
 describe('affiliate config', () => {
   test('defaults to disabled with empty placeholders', () => {
-    expect(emptyAffiliateConfig).toEqual({ stay22Id: '', stay22ScriptUrl: '', airaloAffiliateUrl: '', travelpayoutsDriveScriptUrl: '' })
+    expect(emptyAffiliateConfig).toEqual({ stay22Id: '', stay22ScriptUrl: '', airaloAffiliateUrl: '', wiseAffiliateUrl: '', travelpayoutsDriveScriptUrl: '' })
     expect(isStay22Ready(emptyAffiliateConfig)).toBe(false)
     expect(isAiraloReady(emptyAffiliateConfig)).toBe(false)
     expect(isTravelpayoutsDriveReady(emptyAffiliateConfig)).toBe(false)
+    expect(isWiseReady(emptyAffiliateConfig)).toBe(false)
     expect(resolveAiraloHref(emptyAffiliateConfig)).toBe(AIRALO_WEBSITE_URL)
   })
 
@@ -23,17 +25,20 @@ describe('affiliate config', () => {
       stay22Id: ' AID-123 ',
       stay22ScriptUrl: ' https://example.com/stay22.js ',
       airaloAffiliateUrl: ' https://airalo.tp.st/xyz ',
+      wiseAffiliateUrl: ' https://wise.com/invite/example ',
       travelpayoutsDriveScriptUrl: ' https://emrldco.com/example.js?t=1 '
     })
     expect(config).toEqual({
       stay22Id: 'AID-123',
       stay22ScriptUrl: 'https://example.com/stay22.js',
       airaloAffiliateUrl: 'https://airalo.tp.st/xyz',
+      wiseAffiliateUrl: 'https://wise.com/invite/example',
       travelpayoutsDriveScriptUrl: 'https://emrldco.com/example.js?t=1'
     })
     expect(isStay22Ready(config)).toBe(true)
     expect(isAiraloReady(config)).toBe(true)
     expect(isTravelpayoutsDriveReady(config)).toBe(true)
+    expect(isWiseReady(config)).toBe(true)
     expect(resolveAiraloHref(config)).toBe('https://airalo.tp.st/xyz')
   })
 
@@ -50,10 +55,11 @@ describe('affiliate config', () => {
   })
 
   test('non-HTTPS values do not enable anything', () => {
-    const config = getAffiliateConfig({ stay22ScriptUrl: 'javascript:alert(1)', airaloAffiliateUrl: 'airalo.com/x', travelpayoutsDriveScriptUrl: 'javascript:alert(1)' })
+    const config = getAffiliateConfig({ stay22ScriptUrl: 'javascript:alert(1)', airaloAffiliateUrl: 'airalo.com/x', wiseAffiliateUrl: 'wise.com/invite/x', travelpayoutsDriveScriptUrl: 'javascript:alert(1)' })
     expect(isStay22Ready(config)).toBe(false)
     expect(isAiraloReady(config)).toBe(false)
     expect(isTravelpayoutsDriveReady(config)).toBe(false)
+    expect(isWiseReady(config)).toBe(false)
     expect(resolveAiraloHref(config)).toBe(AIRALO_WEBSITE_URL)
   })
 })

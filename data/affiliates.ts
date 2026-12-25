@@ -15,9 +15,12 @@
 //     both vars must be set or Stay22 stays off.
 //   NUXT_PUBLIC_TRAVELPAYOUTS_DRIVE_SCRIPT_URL — Travelpayouts Drive
 //     manual-install script URL (emrldco.com/...). Leave empty = Drive off.
-//   NUXT_PUBLIC_AIRALO_AFFILIATE_URL — full Airalo affiliate link from
-//     Travelpayouts (12%) or Impact (10%). Leave empty = Airalo links point
-//     at https://www.airalo.com/ with no tracking.
+//   NUXT_PUBLIC_AIRALO_AFFILIATE_URL — legacy generic Airalo affiliate
+//     link. Per-country Airalo/Saily eSIM links in the "Working Here"
+//     section are built from the Travelpayouts marker in data/esim.ts and
+//     do not use this var; it only feeds the resource-directory override.
+//   NUXT_PUBLIC_WISE_AFFILIATE_URL — full Wise affiliate/invite link.
+//     Leave empty = no Wise card is rendered (no placeholder).
 //
 // This module is intentionally pure (no Nuxt imports) so it can be unit
 // tested with `bun test data/affiliates.test.ts`.
@@ -32,6 +35,8 @@ export interface AffiliateConfig {
   stay22ScriptUrl: string
   /** Full Airalo affiliate link from Travelpayouts or Impact. */
   airaloAffiliateUrl: string
+  /** Full Wise affiliate/invite link; empty = Wise card hidden. */
+  wiseAffiliateUrl: string
   /** Travelpayouts Drive manual-install script URL. */
   travelpayoutsDriveScriptUrl: string
 }
@@ -40,6 +45,7 @@ export const emptyAffiliateConfig: AffiliateConfig = {
   stay22Id: '',
   stay22ScriptUrl: '',
   airaloAffiliateUrl: '',
+  wiseAffiliateUrl: '',
   travelpayoutsDriveScriptUrl: ''
 }
 
@@ -48,6 +54,7 @@ export const getAffiliateConfig = (publicConfig: Record<string, unknown>): Affil
   stay22Id: String(publicConfig.stay22Id ?? '').trim(),
   stay22ScriptUrl: String(publicConfig.stay22ScriptUrl ?? '').trim(),
   airaloAffiliateUrl: String(publicConfig.airaloAffiliateUrl ?? '').trim(),
+  wiseAffiliateUrl: String(publicConfig.wiseAffiliateUrl ?? '').trim(),
   travelpayoutsDriveScriptUrl: String(publicConfig.travelpayoutsDriveScriptUrl ?? '').trim()
 })
 
@@ -62,6 +69,10 @@ export const isAiraloReady = (config: AffiliateConfig): boolean =>
 /** Airalo link to render: the affiliate link when configured, otherwise the plain website. */
 export const resolveAiraloHref = (config: AffiliateConfig): string =>
   isAiraloReady(config) ? config.airaloAffiliateUrl : AIRALO_WEBSITE_URL
+
+/** True only when a Wise affiliate link has been configured. */
+export const isWiseReady = (config: AffiliateConfig): boolean =>
+  config.wiseAffiliateUrl.startsWith('https://')
 
 /** True only when a Travelpayouts Drive script URL has been configured. */
 export const isTravelpayoutsDriveReady = (config: AffiliateConfig): boolean =>
