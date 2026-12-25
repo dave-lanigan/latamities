@@ -5,6 +5,7 @@
       "sourceUrl": "https://visitjalisco.mx/blog/bosque-los-colomos-en-guadalajara-un-refugio-natural-por-descubrir?lang=en"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Guadalajara; the nearest notable surf town is Sayulita, approx. 300 km away by road, where the main beach is used for surf lessons.",
       "sourceUrl": "https://www.visitanayarit.com/en/sayulita-a-guide-to-discovering-the-surf-pueblo-magico/"
     },
@@ -29,6 +30,7 @@
       "sourceUrl": "https://cdn2.buenosaires.gob.ar/turismo/guia-reserva-ecologica.pdf"
     },
     "surfing": {
+      "available": false,
       "blurb": "No ocean surf in Buenos Aires, which sits on the Río de la Plata. The nearest notable surf is Mar del Plata (Playa Grande is its surfing area), approx. 400 km south.",
       "sourceUrl": "https://www.turismomardelplata.gob.ar/ASP/EN/detalles-playas.asp?Cod_Lugar=58146&desc_lugar=Accesos+P%FAblicos+a+Playas+de+Punta+Mogotes&desc_calle=Ver%20Observaciones&numero=&zona=Punta%20Mogotes,%20Playa"
     },
@@ -43,6 +45,7 @@
       ]
     },
     "trekking": {
+      "available": false,
       "blurb": "No major trek near the city; the Sierra de la Ventana / Parque Provincial Ernesto Tornquist area, approx. 550 km away (overnight bus), offers guided trails such as the 6-hour round-trip Hueco de la Ventana and Garganta del Diablo.",
       "sourceUrl": "https://sifap.gob.ar/areas-protegidas/cerro-de-la-ventana/370"
     }
@@ -53,6 +56,7 @@
       "sourceUrl": "https://mapas.parquemet.cl/doc/MapaParque-DIC2022.pdf"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Santiago. Pichilemu and its Punta de Lobos break are 212 km south of Santiago per SERNATUR; Concón/Maitencillo are closer, approx. 120-150 km.",
       "sourceUrl": "https://chileestuyo.cl/destino/pichilemu/"
     },
@@ -105,6 +109,7 @@
       "sourceUrl": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/parque-simon-bolivar-de-bogota-planes-y-actividades-para-disfrutar"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf — Bogotá is inland in the Andes. The nearest notable surf is on the Caribbean coast around Cartagena and Barranquilla, approx. 1,000 km away by road.",
       "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
     },
@@ -133,6 +138,7 @@
       "sourceUrl": "https://mexicocity.cdmx.gob.mx/category/deportes-urbanos-parques-y-ecoturismo/?lang=en"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Mexico City; the nearest notable surf is Acapulco, approx. 380 km away by road, where Playa Revolcadero is the main surf beach.",
       "sourceUrl": "https://visitacapulco.travel/surf/"
     },
@@ -157,6 +163,7 @@
       "sourceUrl": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/las-ciclovias-de-medellin-cumplen-40-anos-transformando-a-la-ciudad-y-a-sus-habitantes/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf — Medellín is inland. The nearest notable surf is on the Pacific coast around Buenaventura, approx. 450 km away by road, with better-known Pacific breaks near Nuquí reached by air/boat.",
       "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
     },
@@ -185,6 +192,7 @@
       "sourceUrl": "https://www.cali.gov.co/boletines/publicaciones/190316/la-ciclovida-se-expande-a-58-kilometros-un-hito-para-la-salud-la-convivencia-y-la-recuperacion-de-cali/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in Cali itself. The nearest coast is Buenaventura on the Pacific, approx. 115 km west, where beaches near the port have hosted surf tournaments.",
       "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
     },
@@ -255,6 +263,7 @@
       ]
     },
     "trekking": {
+      "available": false,
       "blurb": "There is no major mountain trek near Barranquilla. The closest protected-area walking is Vía Parque Isla de Salamanca, whose Los Cocos entrance is at Km 11.6 on the Barranquilla–Ciénaga road, with terrestrial and aquatic circuits; Tayrona and the Sierra Nevada are approx. 2.5–3 hours east.",
       "sourceUrl": "https://old.parquesnacionales.gov.co/portal/es/parques-nacionales-naturales-de-colombia-reabre-su-area-protegida-numero-21/"
     }
@@ -265,6 +274,7 @@
       "sourceUrl": "https://prefeitura.sp.gov.br/web/vila_mariana/w/noticias/75432"
     },
     "surfing": {
+      "available": false,
       "blurb": "There is no surf in São Paulo itself. The nearest established surf beach is Praia do Tombo in Guarujá, approx. 85-95 km from the centre.",
       "sourceUrl": "https://www.guaruja.sp.gov.br/praias"
     },
@@ -289,6 +299,7 @@
       "sourceUrl": "https://www.curitiba.pr.gov.br/noticias/dia-do-desafio/42292"
     },
     "surfing": {
+      "available": false,
       "blurb": "There is no surf in Curitiba itself. The nearest surf beaches are on the Paraná coast around Matinhos and Pontal do Paraná, approx. 100-110 km away.",
       "sourceUrl": "https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368kcb0&id=1842"
     },
@@ -313,6 +324,7 @@
       "sourceUrl": "https://www.inparques.gob.ve/Parques de Recreacion/francisco-de-miranda.html"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in Caracas itself; head approx. 60–80 km east to Playa La Punta at Los Caracas, La Guaira, which has hosted rounds of Venezuela's national surf circuit, per the Miranda state government.",
       "sourceUrl": "https://www.miranda.gob.ve/index.php/playa-chirimena-sera-sede-del-nacional-de-surf/"
     },
@@ -341,6 +353,7 @@
       "sourceUrl": "https://www.quitoinforma.gob.ec/2018/08/27/cuidemos-la-pista-azul-del-parque-la-carolina/"
     },
     "surfing": {
+      "available": false,
       "blurb": "None: Quito is inland in the Andes. The nearest notable surf town is Montañita on the coast, approx 400 km away.",
       "sourceUrl": "https://ecuador.travel/en/adventure/"
     },
@@ -365,6 +378,7 @@
       "sourceUrl": "https://montevideo.gub.uy/areas-tematicas/cultura-y-tiempo-libre/parques/rambla"
     },
     "surfing": {
+      "available": false,
       "blurb": "No ocean surf on Montevideo's Río de la Plata beaches. The nearest notable surf is east in Maldonado/Rocha (Punta del Este approx. 135 km; Rocha, declared Uruguay's surf capital, approx. 200+ km).",
       "sourceUrl": "https://www.diputados.gub.uy/wp-content/uploads/2021/11/0647.pdf"
     },
@@ -383,6 +397,7 @@
       ]
     },
     "trekking": {
+      "available": false,
       "blurb": "No major trek near Montevideo; the standout is Quebrada de los Cuervos in Treinta y Tres, approx. 330 km away (Ruta 8 km 306 plus approx. 24 km of local road), with interpretive trails of varying difficulty through rocky gorge and subtropical vegetation, per Uruguay's Ministry of Education and Culture.",
       "sourceUrl": "https://www.gub.uy/ministerio-educacion-cultura/sites/ministerio-educacion-cultura/files/2024-06/Dosier%20Folclore.pdf"
     }
@@ -393,6 +408,7 @@
       "sourceUrl": "https://www.asuncion.gov.py/intendencia/inauguran-flamante-costanera-sur-de-81-km-que-se-extiende-desde-la-avenida-colon-hasta-el-cerro-lambare"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in landlocked Asunción. The nearest notable ocean surf is Brazil's Santa Catarina coast, approx. 1,370 km away by road — Praia Central in Navegantes hosts Brazilian national surf circuit events, per the Navegantes municipality.",
       "sourceUrl": "https://navegantes.sc.gov.br/2026/05/26/estreia-do-circuito-navegantes-de-surf-2026-reune-102-atletas-na-praia-central/"
     },
@@ -417,6 +433,7 @@
       "sourceUrl": "https://lapaz.bo/alcaldia-proyecta-recuperar-el-parque-urbano-central-y-devolver-a-la-paz-uno-de-sus-espacios-emblematicos/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in highland La Paz. The nearest notable surf is Arica, Chile (Las Machas and the El Gringo wave at Ex-Isla Alacrán), approx. 500 km by road.",
       "sourceUrl": "https://chileestuyo.cl/playas-de-arica-la-guia-definitiva-para-nadar-surfear-y-descansar/"
     },
@@ -441,6 +458,7 @@
       "sourceUrl": "https://www.gmsantacruz.gob.bo/Noticias/Detalle/?id=797"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Santa Cruz. The nearest notable surf is on Chile's Pacific coast at Arica (Las Machas, El Gringo), approx. 1,500 km away.",
       "sourceUrl": "https://chileestuyo.cl/playas-de-arica-la-guia-definitiva-para-nadar-surfear-y-descansar/"
     },
@@ -465,6 +483,7 @@
       "sourceUrl": "https://www.facebook.com/alcaldiadecochabamba/posts/pfbid0WFoxRE73DRXUuwFXTX97gz6RataWSh4Tzj8RfGnhZy8tAYC5apAEuEXQa6mPbTafl"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Cochabamba. The nearest notable surf is Arica, Chile (Las Machas, El Gringo), approx. 700 km by road.",
       "sourceUrl": "https://chileestuyo.cl/playas-de-arica-la-guia-definitiva-para-nadar-surfear-y-descansar/"
     },
@@ -489,6 +508,7 @@
       "sourceUrl": "https://sansalvador.gob.sv/parque-cuscatlan-celebro-a-lo-grande-su-85-aniversario/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland San Salvador; the nearest notable surf is El Tunco, approx. 45 km away by road, El Salvador's most emblematic surf destination per official tourism.",
       "sourceUrl": "https://elsalvador.travel/esp/el-tunco/"
     },
@@ -513,6 +533,7 @@
       "sourceUrl": "https://www.cuenca.gob.ec/index.php/node/34099"
     },
     "surfing": {
+      "available": false,
       "blurb": "None: Cuenca is inland in the Andes. The nearest notable surf town is Montañita, approx 300 km away on the coast.",
       "sourceUrl": "https://ecuador.travel/en/adventure/"
     },
@@ -537,6 +558,7 @@
       "sourceUrl": "https://www.unsa.edu.pe/nueva-pista-atletica-del-estadio-monumental-de-la-unsa-quedo-al-servicio-del-deporte-arequipeno/"
     },
     "surfing": {
+      "available": false,
       "blurb": "None in the city: Arequipa is inland. The nearest coast is Mollendo, approx 100 km away; surf quality there was not verified in official sources.",
       "sourceUrl": "https://www.peru.travel/news/an-unforgettable-tour-of-peru-s-carnivals"
     },
@@ -561,6 +583,7 @@
       "sourceUrl": "https://ventanilla.puebla.gob.mx/web/fichaAsunto.do?opcion=0&asas_ide_asu=2681&ruta=/web/asuntosMasUsuales.do?opcion"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Puebla; the nearest notable surf is Acapulco, approx. 420 km away by road, where Playa Revolcadero is the main surf beach.",
       "sourceUrl": "https://visitacapulco.travel/surf/"
     },
@@ -627,20 +650,24 @@
       ]
     },
     "trekking": {
+      "available": false,
       "blurb": "There is no major mountain trek near Cartagena. The nearest protected-area hiking is Santuario de Flora y Fauna Los Colorados in the Montes de María, approx. 90 km southeast near San Juan Nepomuceno, with a short dry-forest trail; Tayrona/Sierra Nevada treks are approx. 4–5 hours east.",
       "sourceUrl": "https://www.parquesnacionales.gov.co/nuestros-parques/sff-los-colorados/"
     }
   },
   "cusco": {
     "running": {
+      "available": false,
       "blurb": "No dedicated running trail was verified; the municipal Qosqo 10K race route runs along the Vía Expresa corridor toward the Plaza de Armas.",
       "sourceUrl": "https://hatunphaway.cusco.gob.pe/2026/bases-HATUNPHAWAY.pdf"
     },
     "surfing": {
+      "available": false,
       "blurb": "None: Cusco is inland in the high Andes. The nearest coast, around Mollendo, is approx 600 km away.",
       "sourceUrl": "https://www.peru.travel/news/an-unforgettable-tour-of-peru-s-carnivals"
     },
     "golfing": {
+      "available": false,
       "blurb": "None: no federated golf course in Cusco appears in the Federación Peruana de Golf affiliated-club list.",
       "sourceUrl": "https://www.golfperu.pe/fg/copadeoro/2026/bases_copa_oro_2026.pdf?v=5"
     },
@@ -679,6 +706,7 @@
       "sourceUrl": "https://www.bucaramanga.gov.co/noticias/ampliamos-recorrido-en-la-recreovia-dominical/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf — Bucaramanga is inland. The nearest notable surf is on the Caribbean coast east of Santa Marta (Tayrona/Naranjos/Buritaca), approx. 600 km away by road.",
       "sourceUrl": "https://924.policia.gov.co/informacion-turistica/aventura"
     },
@@ -703,10 +731,12 @@
   },
   "pereira": {
     "running": {
+      "available": false,
       "blurb": "No notable dedicated running trail was verified. Pereira runs weekend Vías Activas connecting Parque Olaya Herrera with the Villa Olímpica sector, used mainly by cyclists and for aerobics.",
       "sourceUrl": "https://www.pereira.gov.co/publicaciones/4497/tener-la-destreza-te-desestresa-un-novedoso-programa-para-todos-los-biciusuarios-durante-la-via-activa/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf — Pereira is inland. The nearest coast is Buenaventura on the Pacific, approx. 230 km away by road.",
       "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
     },
@@ -731,6 +761,7 @@
       "sourceUrl": "https://www.icoder.go.cr/parques-recreativos/parque-la-sabana"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland San José; the nearest surf town is Jacó, approx. 100 km away by road, with some of the country's best surf spots per Visit Costa Rica.",
       "sourceUrl": "https://www.visitcostarica.com/where-to-go/central-pacific/top-10-in-central-pacific"
     },
@@ -755,6 +786,7 @@
       "sourceUrl": "https://turismo.cordoba.gob.ar/circuito-no7-parque-sarmiento-hasta-quality-arena/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Córdoba. The nearest notable surf is Mar del Plata (Playa Grande), approx. 900 km away.",
       "sourceUrl": "https://www.turismomardelplata.gob.ar/ASP/EN/detalles-playas.asp?Cod_Lugar=58146&desc_lugar=Accesos+P%FAblicos+a+Playas+de+Punta+Mogotes&desc_calle=Ver%20Observaciones&numero=&zona=Punta%20Mogotes,%20Playa"
     },
@@ -779,6 +811,7 @@
       "sourceUrl": "https://www.manaus.am.gov.br/noticia/meio-ambiente/trilhas-do-mindu-recebem-mais-de-200-pessoas-na-1a-corrida-e-caminhada-ecologica-manaus/"
     },
     "surfing": {
+      "available": false,
       "blurb": "There is no ocean surf in Manaus. The nearest established ocean surf is around São Luís, Maranhão, approx. 1,300 km east in a straight line and much farther by surface routes.",
       "sourceUrl": "https://www.saoluis.ma.gov.br/portal/noticias/0/3/2835/verao-em-sao-luis-o-nordeste-amazonico-que-voce-precisa-conhecer"
     },
@@ -797,6 +830,7 @@
       "sourceUrl": "https://prefeitura.pbh.gov.br/noticias/pbh-concluiu-obras-de-reforma-da-ciclovia-da-orla-da-pampulha"
     },
     "surfing": {
+      "available": false,
       "blurb": "There is no surf in Belo Horizonte itself. The nearest established surf is at Guarapari, Espírito Santo, approx. 520 km away, where Praia do Morro and Praia do D'Ulé host surf competitions.",
       "sourceUrl": "https://www.guarapari.es.gov.br/noticia/ler/2273/surfistas-de-guarapari-representam-a-cidade-em-etapa-indita-da-wsl-na-praia-do-dul"
     },
@@ -873,6 +907,7 @@
       "sourceUrl": "https://www2.recife.pe.gov.br/noticias/21/05/2024/prefeitura-do-recife-lanca-faixa-destinada-pratica-de-esportes-aos-sabados"
     },
     "surfing": {
+      "available": false,
       "blurb": "Recife's urban beaches are not surf beaches. The nearest established surf beach is Maracaípe in Ipojuca, approx. 65 km south, known for surf waves and competitions.",
       "sourceUrl": "https://ipojuca.pe.gov.br/visite-ipojuca/praia-de-maracaipe/"
     },
@@ -897,6 +932,7 @@
       "sourceUrl": "https://www.yucatan.gob.mx/saladeprensa/ver_nota.php?id=11337"
     },
     "surfing": {
+      "available": false,
       "blurb": "No notable surf near Mérida: Progreso, 30 km away per Yucatán's official tourism site, has shallow beaches with calm waves, suited to windsurfing, kayaking and paddle boarding rather than surfing.",
       "sourceUrl": "https://yucatan.travel/en/sun-and-beach/progreso/"
     },
@@ -911,6 +947,7 @@
       ]
     },
     "trekking": {
+      "available": false,
       "blurb": "Flat Yucatán has no real trekking; the closest option is the Reserva Cuxtal south of Mérida, where Hacienda Dzoyaxché offers an ecological trail and cenote visits by prior request to the municipality.",
       "sourceUrl": "https://isla.merida.gob.mx/serviciosinternet/tramites/detalle/390"
     }
@@ -921,6 +958,7 @@
       "sourceUrl": "https://leon-mexico.com/eventos/10-carrera-incluyeme-contigo/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland León; a notable surf option is Sayulita, approx. 360 km away by road, where the main beach is used for surf lessons.",
       "sourceUrl": "https://www.visitanayarit.com/en/sayulita-a-guide-to-discovering-the-surf-pueblo-magico/"
     },
@@ -945,6 +983,7 @@
       "sourceUrl": "https://condepor.gob.hn/2026/10/30/condepor-impulsa-el-talento-deportivo-en-el-campeonato-nacional-de-pruebas-combinadas-u13-y-u15/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Tegucigalpa; the nearest notable surf destination is El Tunco in El Salvador, approx. 330 km away by road.",
       "sourceUrl": "https://elsalvador.travel/esp/el-tunco/"
     },
@@ -969,6 +1008,7 @@
       "sourceUrl": "https://noticias.mcd.gob.gt/2024/06/25/parque-erick-barrondo-recreacion-y-deporte-en-medio-de-la-naturaleza/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Guatemala City; the nearest surf is the Escuintla Pacific coast around El Paredón and Sipacate, approx. 140 km away by road, promoted by INGUAT for surfing.",
       "sourceUrl": "https://inguat.gob.gt/es/recursos/escuiltla-mapa/"
     },
@@ -997,6 +1037,7 @@
       "sourceUrl": "https://www.managua.gob.ni/gabinete-de-turismo-del-departamento-de-managua-presenta-plan-verano-2026/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Managua; the nearest surf beaches are Pochomil, Masachapa and Montelimar, approx. 65 km away by road, listed by INTUR as suitable for surfing.",
       "sourceUrl": "https://www.intur.gob.ni/2018/11/01/no-dejes-de-conocer-nicaragua-este-fin-de-semana-largo/"
     },
@@ -1021,6 +1062,7 @@
       "sourceUrl": "https://www.sanpedrosula.hn/noticias?p=9"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland San Pedro Sula and no notable surf scene on the nearby Caribbean coast; the nearest notable surf destination is El Tunco in El Salvador, approx. 430 km away by road.",
       "sourceUrl": "https://elsalvador.travel/esp/el-tunco/"
     },
@@ -1093,6 +1135,7 @@
       "sourceUrl": "https://www.mendoza.gov.ar/prensa/el-deporte-abierto-volvio-al-parque-general-san-martin/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Mendoza. The nearest surf is across the Andes at Concón, Chile (Playa La Boca surf schools), approx. 360 km via the Los Libertadores pass.",
       "sourceUrl": "https://www.directemar.cl/directemar/noticias-y-comunicaciones/noticias/2017/autoridad-maritima-con-sernatur-fiscalizaron-escuelas-de-surf-de-concon"
     },
@@ -1117,6 +1160,7 @@
       "sourceUrl": "https://bancodeimagens.portoalegre.rs.gov.br/imagem/114592"
     },
     "surfing": {
+      "available": false,
       "blurb": "There is no ocean surf in Porto Alegre itself. The nearest established surf is Praia dos Molhes in Torres, approx. 200 km northeast, which hosts WSL/Taça Brasil events.",
       "sourceUrl": "https://torres.rs.gov.br/2025/10/29/torres-sediou-a-etapa-da-taca-brasil-de-surf-com-grandes-nomes-do-esporte-nacional/"
     },
@@ -1141,6 +1185,7 @@
       "sourceUrl": "https://miambiente.gob.pa/carrera-verde-reune-a-500-participantes/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in Panama City's bay; the nearest surf is the Riviera Pacífica from Punta Chame westward, approx. 80 km away by road, where Panama's tourism authority lists surfing among the activities.",
       "sourceUrl": "https://www.atp.gob.pa/plan-maestro-de-turismo-sostenible-propone-modelo-sol-y-playa-plus-para-la-riviera-pacifica/"
     },
@@ -1165,6 +1210,7 @@
       "sourceUrl": "https://sucre.bo/%f0%9d%90%82%f0%9d%90%8e%f0%9d%90%8d-%f0%9d%90%8b%f0%9d%90%80-%f0%9d%90%95%f0%9d%90%88%f0%9d%90%92%f0%9d%90%88%f0%9d%90%93%f0%9d%90%80-%f0%9d%90%83%f0%9d%90%84-%f0%9d%90%8ca%f0%9d%90%92-%f0%9d%90%83/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Sucre. The nearest notable surf is Arica, Chile (Las Machas, El Gringo), approx. 900 km away.",
       "sourceUrl": "https://chileestuyo.cl/playas-de-arica-la-guia-definitiva-para-nadar-surfear-y-descansar/"
     },
@@ -1183,6 +1229,7 @@
       "sourceUrl": "https://www.ibague.gov.co/portal/noticias/16148-programese-este-domingo-21-de-enero-regresa-la-ciclovia-en-ibague"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf — Ibagué is inland. The nearest coast is Buenaventura on the Pacific, approx. 370 km away by road via Cali.",
       "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
     },
@@ -1211,6 +1258,7 @@
       "sourceUrl": "https://924.policia.gov.co/informacion-turistica/aventura"
     },
     "golfing": {
+      "available": false,
       "blurb": "No notable verified golf course in Santa Marta; the Colombian Golf Federation's club list has no Santa Marta club. The nearest federated courses are in Barranquilla, approx. 100 km southwest.",
       "sourceUrl": "https://federacioncolombianadegolf.com/clubes/"
     },
@@ -1229,6 +1277,7 @@
       "sourceUrl": "https://media.peru.travel/guias/chiclayo_eng.pdf"
     },
     "golfing": {
+      "available": false,
       "blurb": "None: no federated golf course in Chiclayo appears in the Federación Peruana de Golf affiliated-club list.",
       "sourceUrl": "https://www.golfperu.pe/fg/copadeoro/2026/bases_copa_oro_2026.pdf?v=5"
     },
@@ -1239,6 +1288,7 @@
   },
   "piura": {
     "running": {
+      "available": false,
       "blurb": "No dedicated running route was verified in official sources; Parque La Brea is a large recreational park with cycle paths.",
       "sourceUrl": "https://www.gob.pe/institucion/munipiura/noticias/965060-parque-la-brea-se-inaugura-como-el-primer-espacio-recreativo-zonal-de-la-region-piura"
     },
@@ -1247,6 +1297,7 @@
       "sourceUrl": "https://www.peru.travel/experiences/surfing-in-piura"
     },
     "golfing": {
+      "available": false,
       "blurb": "None: no federated golf course in Piura appears in the Federación Peruana de Golf affiliated-club list.",
       "sourceUrl": "https://www.golfperu.pe/fg/copadeoro/2026/bases_copa_oro_2026.pdf?v=5"
     },
@@ -1261,10 +1312,12 @@
       "sourceUrl": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14706"
     },
     "surfing": {
+      "available": false,
       "blurb": "None: Iquitos is inland in the Amazon, with no ocean surf.",
       "sourceUrl": "https://www.peru.travel/destinations/loreto"
     },
     "golfing": {
+      "available": false,
       "blurb": "None: no federated golf course in Iquitos appears in the Federación Peruana de Golf affiliated-club list.",
       "sourceUrl": "https://www.golfperu.pe/fg/copadeoro/2026/bases_copa_oro_2026.pdf?v=5"
     },
@@ -1279,10 +1332,12 @@
       "sourceUrl": "https://www.gob.pe/institucion/munisanta/noticias/919931-alcalde-luis-gamarra-alor-lidera-la-transformacion-del-estadio-centenario-en-un-recinto-de-primer-nivel-en-chimbote"
     },
     "surfing": {
+      "available": false,
       "blurb": "No notable surf was verified in Chimbote itself, a port city with calm beaches. The nearest notable surf beach is Huanchaco, approx 130 km north.",
       "sourceUrl": "https://www.peru.travel/attractions/huanchaco"
     },
     "golfing": {
+      "available": false,
       "blurb": "None: no federated golf course in Chimbote appears in the Federación Peruana de Golf affiliated-club list.",
       "sourceUrl": "https://www.golfperu.pe/fg/copadeoro/2026/bases_copa_oro_2026.pdf?v=5"
     },
@@ -1297,6 +1352,7 @@
       "sourceUrl": "https://guayaquil.gob.ec/alcaldesa-avances-mejoras-parque-samanes/"
     },
     "surfing": {
+      "available": false,
       "blurb": "None in the city: Guayaquil is a river port. The nearest notable surf town is Montañita, approx 180 km away.",
       "sourceUrl": "https://ecuador.travel/en/adventure/"
     },
@@ -1317,14 +1373,17 @@
   },
   "santo-domingo": {
     "running": {
+      "available": false,
       "blurb": "No dedicated running route was verified in official sources; Parque Jelen Tenka is a large ecological park with paths, built in phases and only partly completed.",
       "sourceUrl": "https://repositorio.ame.gob.ec/en-santo-domingo-se-construye-el-corazon-de-la-selva/"
     },
     "surfing": {
+      "available": false,
       "blurb": "None: Santo Domingo is inland. The nearest notable surf town is Montañita, approx 250-280 km away.",
       "sourceUrl": "https://ecuador.travel/en/adventure/"
     },
     "golfing": {
+      "available": false,
       "blurb": "None: the Federación Ecuatoriana de Golf calendar lists venues only in the Quito, Guayaquil, Cuenca and Montecristi areas, with no course in Santo Domingo.",
       "sourceUrl": "https://feg.ec.plus.golf/schedule/2027/99/?s=5&yr=2027&mo=99&lang=en"
     },
@@ -1363,6 +1422,7 @@
       "sourceUrl": "https://cucuta.gov.co/ciclovia-un-plan-familiar-que-cumplio-25-anos/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf — Cúcuta is inland on the Venezuelan border. The nearest notable surf is on the Caribbean coast east of Santa Marta, approx. 750 km away by road.",
       "sourceUrl": "https://924.policia.gov.co/informacion-turistica/aventura"
     },
@@ -1387,6 +1447,7 @@
       "sourceUrl": "https://centrodeinformacion.manizales.gov.co/manizalenos-disfrutaran-de-recrevias-los-domingos-a-partir-del-28-de-enero-con-actividades-deportivas-y-culturales/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf — Manizales is inland in the coffee region. The nearest coast is Buenaventura on the Pacific, approx. 300 km away by road.",
       "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
     },
@@ -1411,6 +1472,7 @@
       "sourceUrl": "https://villavicencio.gov.co/la-tradicional-recreovia-de-villavicencio-amplia-su-recorrido-para-la-temporada-2026/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf — Villavicencio is inland in the Llanos. The nearest notable surf is on the Caribbean coast, approx. 1,100 km away by road.",
       "sourceUrl": "https://924.policia.gov.co/informacion-turistica/aventura"
     },
@@ -1435,10 +1497,12 @@
       "sourceUrl": "https://www.pasto.gov.co/index.php/alcaldia-al-dia/15913-pasto-deporte-da-apertura-a-la-ciclorecreovida-dominical"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf — Pasto is inland in the Andes. The nearest coast is Tumaco on the Pacific, approx. 280 km away, but no official surf spot there was verified.",
       "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
     },
     "golfing": {
+      "available": false,
       "blurb": "No notable verified golf course in Pasto; the Colombian Golf Federation's club list has no Pasto/Nariño club.",
       "sourceUrl": "https://federacioncolombianadegolf.com/clubes/"
     },
@@ -1453,6 +1517,7 @@
       "sourceUrl": "https://www.monteria.gov.co/publicaciones/4790/invitacion-abierta-para-todos-los-monterianos-este-domingo-tendremos-bicirruta-sinu/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in Montería itself, which sits inland on the Sinú River. The nearest listed surf/SUP is at San Bernardo del Viento on the Córdoba coast, approx. 80 km northwest.",
       "sourceUrl": "https://www.mindeporte.gov.co/index.php/files/a08e4327-0589-497c-b06e-ada4d33fec38/a08e44cf-2282-4444-bab2-41d794b99f95/propuesta-FEDE-SURF-retoma-de-practica-deportiva.pdf"
     },
@@ -1467,6 +1532,7 @@
       ]
     },
     "trekking": {
+      "available": false,
       "blurb": "No major established trek near Montería was verified. Parque Nacional Natural Paramillo covers the mountains of southern Córdoba (Tierralta/Montelíbano side, approx. 100+ km south), but no official ecotourism trail offer there was verified.",
       "sourceUrl": "https://www.parquesnacionales.gov.co/sala-prensa/con-apoyo-de-la-cooperacion-alemana-el-parque-nacional-natural-paramillo-clarifica-sus-linderos/"
     }
@@ -1477,10 +1543,12 @@
       "sourceUrl": "https://valledupar-cesar.gov.co/noticias/inscribete-en-la-carrera-atletica-de-los-santos-reyes-2026"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf — Valledupar is inland. The nearest notable surf is on the Tayrona coast east of Santa Marta, approx. 200 km away by road.",
       "sourceUrl": "https://924.policia.gov.co/informacion-turistica/aventura"
     },
     "golfing": {
+      "available": false,
       "blurb": "No notable verified golf course in Valledupar; the Colombian Golf Federation's club list has no Valledupar club, and Club Campestre de Valledupar's official listing mentions tennis and pools, not golf.",
       "sourceUrl": "https://federacioncolombianadegolf.com/clubes/"
     },
@@ -1495,6 +1563,7 @@
       "sourceUrl": "https://ftp.armenia.gov.co/atencion-al-ciudadano/noticias?start=4805"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf — Armenia is inland in the coffee region. The nearest coast is Buenaventura on the Pacific, approx. 220 km away by road.",
       "sourceUrl": "https://www.culturarecreacionydeporte.gov.co/es/bogotanitos/recreaccion/surf-tabla"
     },
@@ -1519,10 +1588,12 @@
       "sourceUrl": "https://www.oaxaca.gob.mx/administracion/amplia-oferta-de-entrenamiento-en-polideportivo-venustiano-carranza/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Oaxaca City; the nearest notable surf is Puerto Escondido, approx. 200 km away by road, where Zicatela's waves can reach 6 metres.",
       "sourceUrl": "https://oaxaca.travel/index.php/en-us/all-destinations/puerto-escondido-en"
     },
     "golfing": {
+      "available": false,
       "blurb": "No easy-access course in Oaxaca City; the state's best-known course is Tangolunda in Huatulco, approx. 280 km away by road, whose legal status and access the state government has flagged as disputed, so check before planning a round.",
       "sourceUrl": "https://www.oaxaca.gob.mx/comunicacion/campo-de-golf-en-poligono-de-fonatur-en-posesion-ilegal-gobierno-de-oaxaca/"
     },
@@ -1537,6 +1608,7 @@
       "sourceUrl": "https://www.parquefundidora.mx/preguntas-frecuentes.html"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Monterrey; the nearest surf beach is Playa Miramar in Ciudad Madero by Tampico, approx. 500 km away by road, listed by Tamaulipas tourism for surfing.",
       "sourceUrl": "https://tamaulipas.gob.mx/2026/08/ciudad-madero-y-soto-la-marina-dos-caras-del-paraiso-costero-tamaulipeco/"
     },
@@ -1617,6 +1689,7 @@
       "sourceUrl": "https://www.veracruz.gob.mx/turismo/2026/12/10/invita-sectur-veracruz-a-disfrutar-las-vacaciones-decembrinas-en-playas-veracruzanas/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No notable surf scene in Veracruz: the Gulf beaches are not a consistent surf destination, and state tourism promotes nearby Chachalacas, approx. 50 km north, for dune adventure rather than surfing.",
       "sourceUrl": "https://www.veracruz.gob.mx/turismo/2026/12/10/invita-sectur-veracruz-a-disfrutar-las-vacaciones-decembrinas-en-playas-veracruzanas/"
     },
@@ -1641,6 +1714,7 @@
       "sourceUrl": "https://setur.belem.pa.gov.br/parque-estadual-do-utinga-camillo-vianna/"
     },
     "surfing": {
+      "available": false,
       "blurb": "There is no ocean surf in Belém itself. The nearest surf beach is Praia do Atalaia in Salinópolis, approx. 220 km northeast, where the sea is suitable for surf and windsurf.",
       "sourceUrl": "https://salinopolis.pa.gov.br/o-municipio/turismo-e-lazer/"
     },
@@ -1707,6 +1781,7 @@
       "sourceUrl": "https://www.oruro.gob.bo/gobernacion-fortalece-el-deporte-con-una-nueva-version-de-la-carrera-pedestre-10k/"
     },
     "surfing": {
+      "available": false,
       "blurb": "No surf in inland Oruro. The nearest notable surf is Arica, Chile (Las Machas, El Gringo), approx. 400 km west.",
       "sourceUrl": "https://chileestuyo.cl/playas-de-arica-la-guia-definitiva-para-nadar-surfear-y-descansar/"
     },
