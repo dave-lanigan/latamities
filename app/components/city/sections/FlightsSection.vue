@@ -1,6 +1,5 @@
 <script setup lang="ts">
-import { CircleCheck, CircleX } from 'lucide-vue-next'
-import Button from '~/components/ui/Button.vue'
+import { CircleCheck, CircleX, RefreshCw } from 'lucide-vue-next'
 import ContextualAffiliateCta from '~/components/city/shared/ContextualAffiliateCta.vue'
 import { mapsSearchUrl } from '~/composables/useCityIndicators'
 import { useFlightQuote } from '~/composables/useFlightQuote'
@@ -12,15 +11,13 @@ const destination = computed(() => props.vm.flightDestination)
 const {
   originCode,
   originLabel,
-  originInput,
-  originOptions,
   isLocating,
   isLoadingFare,
+  isAlreadyThere,
   statusMessage,
   fare,
   affiliateHref,
-  submitOriginInput,
-  useMyLocation
+  refresh
 } = useFlightQuote(destination)
 
 const fareDateLabel = computed(() => {
@@ -34,8 +31,8 @@ const fareDateLabel = computed(() => {
 })
 
 const ctaTitle = computed(() =>
-  originCode.value && destination.value
-    ? `Search flights ${originCode.value} → ${destination.value.iata} on Aviasales`
+  originCode.value && destination.value && !isAlreadyThere.value
+    ? `Search flights ${originLabel.value || originCode.value} → ${destination.value.label} on Aviasales`
     : 'Search flights on Aviasales'
 )
 </script>
@@ -70,48 +67,37 @@ const ctaTitle = computed(() =>
     </div>
 
     <div class="rounded-xl bg-sky-50 p-4">
-      <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400">Flight cost estimate</p>
+      <div class="flex items-center justify-between">
+        <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400">Flight cost estimate</p>
+        <button
+          type="button"
+          aria-label="Refresh flight estimate"
+          class="rounded-full p-1 text-slate-400 hover:text-slate-600 disabled:opacity-50"
+          :disabled="isLocating || isLoadingFare"
+          @click="refresh"
+        >
+          <RefreshCw class="h-3.5 w-3.5" :class="{ 'animate-spin': isLocating || isLoadingFare }" />
+        </button>
+      </div>
 
       <template v-if="destination">
-        <p v-if="fare" class="mt-1 text-xl font-extrabold text-slate-900">
-          from {{ fare.formattedPrice }}
-          <span class="text-sm font-semibold text-slate-500">one-way</span>
-        </p>
-        <p v-else class="mt-1 text-xl font-extrabold text-slate-900">
-          {{ isLoadingFare ? 'Checking prices…' : `Flights to ${destination.label}` }}
-        </p>
-        <p class="text-xs leading-5 text-slate-500">
-          <template v-if="fare && originCode">
+        <template v-if="isAlreadyThere">
+          <p class="mt-1 text-xl font-extrabold text-slate-900">You're already in {{ destination.label }}</p>
+        </template>
+        <template v-else>
+          <p v-if="fare" class="mt-1 text-xl font-extrabold text-slate-900">
+            from {{ fare.formattedPrice }}
+            <span class="text-sm font-semibold text-slate-500">one-way</span>
+          </p>
+          <p v-else class="mt-1 text-xl font-extrabold text-slate-900">
+            {{ isLocating || isLoadingFare ? 'Checking prices…' : `Flights to ${destination.label}` }}
+          </p>
+          <p v-if="fare && originCode" class="text-xs leading-5 text-slate-500">
             {{ originLabel || originCode }} ({{ originCode }}) → {{ destination.label }} ({{ destination.iata }}),
             departing {{ fareDateLabel }}<template v-if="fare.transfers !== null">, {{ fare.transfers === 0 ? 'non-stop' : `${fare.transfers} stop${fare.transfers === 1 ? '' : 's'}` }}</template>.
             Estimate from a recent Aviasales search — live price may differ.
-          </template>
-          <template v-else>
-            Tell us where you're flying from and we'll estimate the one-way cost to {{ destination.label }} ({{ destination.iata }}).
-          </template>
-        </p>
-
-        <div class="mt-3 flex flex-wrap items-center gap-2">
-          <input
-            v-model="originInput"
-            list="flight-origin-options"
-            type="text"
-            placeholder="Departure city or airport code (e.g. JFK)"
-            aria-label="Departure city or airport code"
-            class="h-10 min-w-0 flex-1 rounded-lg border border-slate-200 bg-white px-3 text-sm text-slate-900 placeholder:text-slate-400"
-            @keyup.enter="submitOriginInput"
-            @change="submitOriginInput"
-          >
-          <datalist id="flight-origin-options">
-            <option v-for="option in originOptions" :key="option.iata" :value="`${option.label} (${option.iata})`" />
-          </datalist>
-          <Button size="sm" class="h-10 px-3" :disabled="isLoadingFare" @click="submitOriginInput">
-            Estimate
-          </Button>
-          <Button size="sm" class="h-10 px-3" :disabled="isLocating || isLoadingFare" @click="useMyLocation">
-            {{ isLocating ? 'Locating…' : 'Use my location' }}
-          </Button>
-        </div>
+          </p>
+        </template>
       </template>
       <template v-else>
         <p class="mt-1 text-sm leading-6 text-slate-600">
@@ -119,21 +105,23 @@ const ctaTitle = computed(() =>
         </p>
       </template>
 
-      <p v-if="statusMessage" class="mt-3 text-xs leading-5 text-slate-500">{{ statusMessage }}</p>
+      <p v-if="statusMessage && !isAlreadyThere" class="mt-3 text-xs leading-5 text-slate-500">{{ statusMessage }}</p>
 
-      <ContextualAffiliateCta
-        class="mt-3"
-        tone="blue"
-        sponsored
-        :href="affiliateHref"
-        :title="ctaTitle"
-        subtitle="Compare airlines and book on Aviasales"
-        :city-id="vm.id"
-        placement="flights-aviasales"
-      />
-      <p class="mt-2 text-[11px] leading-4 text-slate-400">
-        Affiliate link — we may earn a commission if you book. Prices shown are cached estimates from recent Aviasales searches, not live quotes.
-      </p>
+      <template v-if="!isAlreadyThere">
+        <ContextualAffiliateCta
+          class="mt-3"
+          tone="blue"
+          sponsored
+          :href="affiliateHref"
+          :title="ctaTitle"
+          subtitle="Compare airlines and book on Aviasales"
+          :city-id="vm.id"
+          placement="flights-aviasales"
+        />
+        <p class="mt-2 text-[11px] leading-4 text-slate-400">
+          Affiliate link — we may earn a commission if you book. Prices shown are cached estimates from recent Aviasales searches, not live quotes.
+        </p>
+      </template>
     </div>
   </div>
 </template>

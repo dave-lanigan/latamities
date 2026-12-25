@@ -1,8 +1,6 @@
 import {
   buildAviasalesHref,
-  flightOriginOptions,
   nearestFlightOrigin,
-  resolveOriginInput,
   type CachedFare
 } from '~~/data/flight-cost'
 import type { CityFlightDestination } from '~~/data/city-view-model'
@@ -18,19 +16,12 @@ interface FlightPriceResponse {
 }
 
 /**
- * Flight-cost estimate for the Flights card.
- *
- * Origin resolution, in order of honesty:
- * 1. Manual entry — a LatAmities city name or any 3-letter IATA code
- *    (e.g. JFK), so visitors anywhere can get an estimate.
- * 2. "Use my location" — browser geolocation (only on button press, never
- *    auto-prompted on page load), resolved to the nearest LatAmities city
- *    airport within 200 km. Further away than that we do not guess an
- *    origin; the visitor is asked to type one instead.
- *
- * Prices are cached Aviasales fares via /api/flight-price. When no cached
- * fare exists (or the server token is not configured yet) `fare` stays
- * null, no price is shown, and the Aviasales affiliate link still works.
+ * Flight-cost estimate for the Flights card. Location only, fully automatic:
+ * on mount we request browser geolocation, resolve it to the nearest
+ * LatAmities city airport within 200 km, and fetch the cached-fare estimate
+ * immediately. No manual entry, no buttons except a small refresh that
+ * re-runs location + estimate. If the visitor is already in the destination
+ * city, no estimate and no search link are shown.
  */
 export function useFlightQuote(
   destination: Ref<CityFlightDestination | null> | ComputedRef<CityFlightDestination | null>
@@ -38,15 +29,21 @@ export function useFlightQuote(
   const originCode = useState<string>('latamities:flight-origin-code', () => '')
   const originLabel = useState<string>('latamities:flight-origin-label', () => '')
 
-  const originInput = ref('')
   const isLocating = ref(false)
   const isLoadingFare = ref(false)
   const statusMessage = ref('')
   const fare = ref<FlightFare | null>(null)
 
+  const isAlreadyThere = computed(
+    () =>
+      !!originCode.value &&
+      !!destination.value &&
+      originCode.value === destination.value.iata
+  )
+
   const affiliateHref = computed(() =>
     buildAviasalesHref({
-      origin: originCode.value || null,
+      origin: isAlreadyThere.value ? null : originCode.value || null,
       destination: destination.value?.iata ?? null,
       departureAt: fare.value?.departureAt ?? null,
       ticketLink: fare.value?.ticketLink ?? null
@@ -56,12 +53,7 @@ export function useFlightQuote(
   const lookupFare = async () => {
     fare.value = null
     const dest = destination.value
-    if (!dest || !originCode.value) return
-
-    if (originCode.value === dest.iata) {
-      statusMessage.value = `You're already in ${dest.label} — pick a different departure city to see a flight estimate.`
-      return
-    }
+    if (!dest || !originCode.value || isAlreadyThere.value) return
 
     isLoadingFare.value = true
     statusMessage.value = ''
@@ -86,27 +78,9 @@ export function useFlightQuote(
     }
   }
 
-  const setOrigin = (iata: string, label: string) => {
-    originCode.value = iata
-    originLabel.value = label
-    originInput.value = label === iata ? iata : `${label} (${iata})`
-    void lookupFare()
-  }
-
-  const submitOriginInput = () => {
-    const resolved = resolveOriginInput(originInput.value)
-    if (!resolved) {
-      statusMessage.value =
-        'Enter a departure city from the list, or any 3-letter airport code (e.g. JFK).'
-      return
-    }
-    setOrigin(resolved.iata, resolved.label)
-  }
-
-  const useMyLocation = async () => {
+  const refresh = async () => {
     if (!import.meta.client || !navigator.geolocation) {
-      statusMessage.value =
-        'Geolocation is not available in this browser — type your departure city instead.'
+      statusMessage.value = 'Location is not available in this browser.'
       return
     }
 
@@ -126,14 +100,17 @@ export function useFlightQuote(
         position.coords.longitude
       )
       if (!nearest) {
-        statusMessage.value =
-          "You're not near one of our cities, so we won't guess your airport — type your departure city or airport code instead."
+        originCode.value = ''
+        originLabel.value = ''
+        fare.value = null
+        statusMessage.value = "You're not near one of our cities, so no flight estimate."
         return
       }
-      setOrigin(nearest.iata, nearest.label)
+      originCode.value = nearest.iata
+      originLabel.value = nearest.label
+      await lookupFare()
     } catch {
-      statusMessage.value =
-        'Location permission was denied — type your departure city or airport code instead.'
+      statusMessage.value = 'Location permission was denied, so no flight estimate.'
     } finally {
       isLocating.value = false
     }
@@ -149,26 +126,18 @@ export function useFlightQuote(
   )
 
   onMounted(() => {
-    if (originCode.value) {
-      originInput.value =
-        originLabel.value && originLabel.value !== originCode.value
-          ? `${originLabel.value} (${originCode.value})`
-          : originCode.value
-      void lookupFare()
-    }
+    void refresh()
   })
 
   return {
     originCode,
     originLabel,
-    originInput,
-    originOptions: flightOriginOptions,
     isLocating,
     isLoadingFare,
+    isAlreadyThere,
     statusMessage,
     fare,
     affiliateHref,
-    submitOriginInput,
-    useMyLocation
+    refresh
   }
 }
