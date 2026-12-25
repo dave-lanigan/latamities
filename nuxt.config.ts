@@ -14,6 +14,16 @@ export default defineNuxtConfig({
       })
     }
   ],
+  app: {
+    head: {
+      script: [
+        // Vercel Web Analytics. Script tag instead of @vercel/analytics:
+        // the package's optional vue-router peer is ^4 and npm (Vercel's
+        // installer) refuses to install it alongside vue-router 5.
+        { src: '/_vercel/insights/script.js', defer: true }
+      ]
+    }
+  },
   mapbox: {
     accessToken: process.env.NUXT_MAPBOX_TOKEN || ''
   },
@@ -24,7 +34,8 @@ export default defineNuxtConfig({
       // and docs/affiliates.md. Do not hardcode real affiliate IDs or links here.
       stay22Id: process.env.NUXT_PUBLIC_STAY22_ID || '',
       stay22ScriptUrl: process.env.NUXT_PUBLIC_STAY22_SCRIPT_URL || '',
-      airaloAffiliateUrl: process.env.NUXT_PUBLIC_AIRALO_AFFILIATE_URL || ''
+      airaloAffiliateUrl: process.env.NUXT_PUBLIC_AIRALO_AFFILIATE_URL || '',
+      travelpayoutsDriveScriptUrl: process.env.NUXT_PUBLIC_TRAVELPAYOUTS_DRIVE_SCRIPT_URL || ''
     },
     mapboxToken: process.env.NUXT_MAPBOX_TOKEN || '',
     skyscannerApiKey: process.env.NUXT_SKYSCANNER_API_KEY || '',

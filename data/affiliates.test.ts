@@ -1,19 +1,20 @@
 import { describe, expect, test } from 'bun:test'
 import {
   AIRALO_WEBSITE_URL,
-  buildBookingStayUrl,
   emptyAffiliateConfig,
   getAffiliateConfig,
   isAiraloReady,
   isStay22Ready,
+  isTravelpayoutsDriveReady,
   resolveAiraloHref
 } from './affiliates'
 
 describe('affiliate config', () => {
   test('defaults to disabled with empty placeholders', () => {
-    expect(emptyAffiliateConfig).toEqual({ stay22Id: '', stay22ScriptUrl: '', airaloAffiliateUrl: '' })
+    expect(emptyAffiliateConfig).toEqual({ stay22Id: '', stay22ScriptUrl: '', airaloAffiliateUrl: '', travelpayoutsDriveScriptUrl: '' })
     expect(isStay22Ready(emptyAffiliateConfig)).toBe(false)
     expect(isAiraloReady(emptyAffiliateConfig)).toBe(false)
+    expect(isTravelpayoutsDriveReady(emptyAffiliateConfig)).toBe(false)
     expect(resolveAiraloHref(emptyAffiliateConfig)).toBe(AIRALO_WEBSITE_URL)
   })
 
@@ -21,15 +22,18 @@ describe('affiliate config', () => {
     const config = getAffiliateConfig({
       stay22Id: ' AID-123 ',
       stay22ScriptUrl: ' https://example.com/stay22.js ',
-      airaloAffiliateUrl: ' https://airalo.tp.st/xyz '
+      airaloAffiliateUrl: ' https://airalo.tp.st/xyz ',
+      travelpayoutsDriveScriptUrl: ' https://emrldco.com/example.js?t=1 '
     })
     expect(config).toEqual({
       stay22Id: 'AID-123',
       stay22ScriptUrl: 'https://example.com/stay22.js',
-      airaloAffiliateUrl: 'https://airalo.tp.st/xyz'
+      airaloAffiliateUrl: 'https://airalo.tp.st/xyz',
+      travelpayoutsDriveScriptUrl: 'https://emrldco.com/example.js?t=1'
     })
     expect(isStay22Ready(config)).toBe(true)
     expect(isAiraloReady(config)).toBe(true)
+    expect(isTravelpayoutsDriveReady(config)).toBe(true)
     expect(resolveAiraloHref(config)).toBe('https://airalo.tp.st/xyz')
   })
 
@@ -45,21 +49,11 @@ describe('affiliate config', () => {
     expect(isStay22Ready(config)).toBe(false)
   })
 
-  test('Booking stay URL is a plain deep link Stay22 can convert', () => {
-    expect(buildBookingStayUrl('Recife', 'Brazil')).toBe(
-      'https://www.booking.com/searchresults.html?ss=Recife%2C+Brazil'
-    )
-    const dated = buildBookingStayUrl('São Paulo', 'Brazil', new Date('2026-12-24T12:00:00Z'))
-    expect(dated).toContain('ss=S%C3%A3o+Paulo%2C+Brazil')
-    expect(dated).toContain('checkin=2027-01-23')
-    expect(dated).toContain('checkout=2027-02-22')
-    expect(dated).not.toContain('aid=')
-  })
-
   test('non-HTTPS values do not enable anything', () => {
-    const config = getAffiliateConfig({ stay22ScriptUrl: 'javascript:alert(1)', airaloAffiliateUrl: 'airalo.com/x' })
+    const config = getAffiliateConfig({ stay22ScriptUrl: 'javascript:alert(1)', airaloAffiliateUrl: 'airalo.com/x', travelpayoutsDriveScriptUrl: 'javascript:alert(1)' })
     expect(isStay22Ready(config)).toBe(false)
     expect(isAiraloReady(config)).toBe(false)
+    expect(isTravelpayoutsDriveReady(config)).toBe(false)
     expect(resolveAiraloHref(config)).toBe(AIRALO_WEBSITE_URL)
   })
 })

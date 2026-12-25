@@ -13,6 +13,8 @@
 //     the loader sets window.Stay22.params = { lmaID } before injecting the
 //     script, exactly like the snippet. Script URL alone earns nothing —
 //     both vars must be set or Stay22 stays off.
+//   NUXT_PUBLIC_TRAVELPAYOUTS_DRIVE_SCRIPT_URL — Travelpayouts Drive
+//     manual-install script URL (emrldco.com/...). Leave empty = Drive off.
 //   NUXT_PUBLIC_AIRALO_AFFILIATE_URL — full Airalo affiliate link from
 //     Travelpayouts (12%) or Impact (10%). Leave empty = Airalo links point
 //     at https://www.airalo.com/ with no tracking.
@@ -30,19 +32,23 @@ export interface AffiliateConfig {
   stay22ScriptUrl: string
   /** Full Airalo affiliate link from Travelpayouts or Impact. */
   airaloAffiliateUrl: string
+  /** Travelpayouts Drive manual-install script URL. */
+  travelpayoutsDriveScriptUrl: string
 }
 
 export const emptyAffiliateConfig: AffiliateConfig = {
   stay22Id: '',
   stay22ScriptUrl: '',
-  airaloAffiliateUrl: ''
+  airaloAffiliateUrl: '',
+  travelpayoutsDriveScriptUrl: ''
 }
 
 /** Read affiliate config from Nuxt `runtimeConfig.public` (or any plain object with the same keys). */
 export const getAffiliateConfig = (publicConfig: Record<string, unknown>): AffiliateConfig => ({
   stay22Id: String(publicConfig.stay22Id ?? '').trim(),
   stay22ScriptUrl: String(publicConfig.stay22ScriptUrl ?? '').trim(),
-  airaloAffiliateUrl: String(publicConfig.airaloAffiliateUrl ?? '').trim()
+  airaloAffiliateUrl: String(publicConfig.airaloAffiliateUrl ?? '').trim(),
+  travelpayoutsDriveScriptUrl: String(publicConfig.travelpayoutsDriveScriptUrl ?? '').trim()
 })
 
 /** True only when BOTH the script URL and lmaID are configured (snippet needs both). */
@@ -53,26 +59,10 @@ export const isStay22Ready = (config: AffiliateConfig): boolean =>
 export const isAiraloReady = (config: AffiliateConfig): boolean =>
   config.airaloAffiliateUrl.startsWith('https://')
 
-/**
- * Plain Booking.com city search deep link — deliberately NO affiliate code.
- * Stay22's Let Me Allez script (Booking is a Stay22 partner; Airbnb is not)
- * converts this link into a tracked affiliate link in the browser.
- * With `now`, adds a monthly-stay window: checkin +30d, checkout +60d.
- * Without `now` (server render), ss-only, so SSR/hydration never mismatch
- * on dates; the client upgrades the href after mount.
- */
-export const buildBookingStayUrl = (city: string, country: string, now?: Date): string => {
-  const params = new URLSearchParams({ ss: `${city}, ${country}` })
-  if (now) {
-    const iso = (d: Date) => d.toISOString().slice(0, 10)
-    const checkin = new Date(now.getTime() + 30 * 86_400_000)
-    const checkout = new Date(now.getTime() + 60 * 86_400_000)
-    params.set('checkin', iso(checkin))
-    params.set('checkout', iso(checkout))
-  }
-  return `https://www.booking.com/searchresults.html?${params.toString()}`
-}
-
 /** Airalo link to render: the affiliate link when configured, otherwise the plain website. */
 export const resolveAiraloHref = (config: AffiliateConfig): string =>
   isAiraloReady(config) ? config.airaloAffiliateUrl : AIRALO_WEBSITE_URL
+
+/** True only when a Travelpayouts Drive script URL has been configured. */
+export const isTravelpayoutsDriveReady = (config: AffiliateConfig): boolean =>
+  config.travelpayoutsDriveScriptUrl.startsWith('https://')
