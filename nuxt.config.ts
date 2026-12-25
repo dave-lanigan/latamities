@@ -19,7 +19,14 @@ export default defineNuxtConfig({
   },
   runtimeConfig: {
     public: {
-      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'http://localhost:3000'
+      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'http://localhost:3000',
+      // Affiliate monetization — all empty by default (disabled, partner
+      // cards hidden). See data/affiliates.ts and docs/affiliates.md.
+      stay22Id: process.env.NUXT_PUBLIC_STAY22_ID || '',
+      stay22ScriptUrl: process.env.NUXT_PUBLIC_STAY22_SCRIPT_URL || '',
+      airaloAffiliateUrl: process.env.NUXT_PUBLIC_AIRALO_AFFILIATE_URL || '',
+      skyscannerAffiliateUrl: process.env.NUXT_PUBLIC_SKYSCANNER_AFFILIATE_URL || '',
+      wiseAffiliateUrl: process.env.NUXT_PUBLIC_WISE_AFFILIATE_URL || ''
     },
     mapboxToken: process.env.NUXT_MAPBOX_TOKEN || '',
     skyscannerApiKey: process.env.NUXT_SKYSCANNER_API_KEY || '',

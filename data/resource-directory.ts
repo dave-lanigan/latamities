@@ -105,6 +105,78 @@ export const resourceProviders: Record<string, ResourceLink> = {
     websiteUrl: 'https://www.pedidosya.com/',
     affiliateUrl: ''
   },
+  '99': {
+    id: '99',
+    label: '99',
+    category: 'getting-around',
+    description: 'Ride-hailing app in Brazil.',
+    websiteUrl: 'https://99app.com/',
+    affiliateUrl: ''
+  },
+  cabify: {
+    id: 'cabify',
+    label: 'Cabify',
+    category: 'getting-around',
+    description: 'Ride-hailing app.',
+    websiteUrl: 'https://cabify.com/',
+    affiliateUrl: ''
+  },
+  bolt: {
+    id: 'bolt',
+    label: 'Bolt',
+    category: 'getting-around',
+    description: 'Ride-hailing app.',
+    websiteUrl: 'https://bolt.eu/',
+    affiliateUrl: ''
+  },
+  maxim: {
+    id: 'maxim',
+    label: 'Maxim',
+    category: 'getting-around',
+    description: 'Ride-hailing app.',
+    websiteUrl: 'https://taximaxim.com/',
+    affiliateUrl: ''
+  },
+  ifood: {
+    id: 'ifood',
+    label: 'iFood',
+    category: 'delivery',
+    description: 'Food delivery app in Brazil.',
+    websiteUrl: 'https://www.ifood.com.br/',
+    affiliateUrl: ''
+  },
+  '99food': {
+    id: '99food',
+    label: '99Food',
+    category: 'delivery',
+    description: 'Food delivery in the 99 app in Brazil.',
+    websiteUrl: 'https://99app.com/99food/',
+    affiliateUrl: ''
+  },
+  keeta: {
+    id: 'keeta',
+    label: 'Keeta',
+    category: 'delivery',
+    description: 'Food delivery app in Brazil.',
+    websiteUrl: 'https://www.keeta-global.com/BR/pt-BR',
+    affiliateUrl: ''
+  },
+  didifood: {
+    id: 'didifood',
+    label: 'DiDi Food',
+    category: 'delivery',
+    description: 'Food delivery app.',
+    websiteUrl: 'https://web.didiglobal.com/',
+    affiliateUrl: ''
+  },
+  yummy: {
+    id: 'yummy',
+    label: 'Yummy',
+    category: 'delivery',
+    description: 'Food delivery app in Venezuela.',
+    websiteUrl: 'https://www.yummysuperapp.com/',
+    affiliateUrl: ''
+  },
   wise: {
     id: 'wise',
     label: 'Wise',

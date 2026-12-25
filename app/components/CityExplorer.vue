@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import {
   ArrowRight,
+  Car,
   ChevronDown,
   ChevronLeft,
   ChevronUp,
@@ -43,6 +44,7 @@ import countryData, { type CountryProfile } from '~~/data/country-profiles'
 import { cityStayGuides } from '~~/data/city-stay-guides'
 import { housingTiers } from '~~/data/housing-snapshots'
 import { resolveResourceGroups, type ResourceGroup, type ResolvedResourceLink } from '~~/data/resource-directory'
+import { getAffiliateConfig, resolvePartnerLinks } from '~~/data/affiliates'
 
 const props = defineProps<{ initialCitySlug?: string }>()
 const MAP_ID = 'main'
@@ -316,15 +318,6 @@ const selectedCityIndicatorSummary = computed(() => {
   }
 })
 
-type PrimaryResourceGroup = ResourceGroup & { primaryItem: ResolvedResourceLink }
-type PrimaryResourceCard = {
-  id: ResourceGroup['id']
-  title: string
-  href: string
-  label: string
-  isAffiliateReady: boolean
-}
-
 type ClimateMetric = {
   title: string
   unit: string
@@ -337,27 +330,15 @@ type ClimateMetric = {
 }
 
 const selectedCityResourceGroups = computed<ResourceGroup[]>(() => selectedCity.value ? resolveResourceGroups(selectedCity.value) : [])
+// Partner links render only when a real affiliate URL is configured in
+// env (see data/affiliates.ts). Empty config = section hidden, no placeholders.
+const partnerLinks = computed(() => resolvePartnerLinks(getAffiliateConfig(useRuntimeConfig().public as Record<string, unknown>)))
 const selectedCityFlightResource = computed<ResolvedResourceLink | null>(() =>
   selectedCityResourceGroups.value.find((group) => group.id === 'flights')?.items[0] ?? null
 )
 const selectedCityFlightHref = computed(() => selectedCityFlightResource.value?.href ?? '')
 const selectedCityFlightDestination = computed(() => selectedCity.value ? cityFlightDestinations[selectedCity.value.id] ?? null : null)
 const shouldShowFlightSnapshot = computed(() => Boolean(selectedCityFlightDestination.value))
-const selectedCityPrimaryResourceGroups = computed<PrimaryResourceGroup[]>(() =>
-  selectedCityResourceGroups.value.flatMap((group) => {
-    const primaryItem = group.items[0]
-    return primaryItem ? [{ ...group, primaryItem }] : []
-  })
-)
-const selectedCityPrimaryResourceCards = computed<PrimaryResourceCard[]>(() =>
-  selectedCityPrimaryResourceGroups.value.map((group) => ({
-    id: group.id,
-    title: group.title,
-    href: group.primaryItem.href,
-    label: group.primaryItem.label,
-    isAffiliateReady: group.primaryItem.isAffiliateReady
-  }))
-)
 const selectedCityAmenityProfile = computed(() => selectedCity.value ? cityAmenityProfiles[selectedCity.value.id] ?? null : null)
 const selectedCityFinanceProfile = computed(() => selectedCity.value ? countryFinanceProfiles[selectedCity.value.country] ?? null : null)
 const selectedCityAirport = computed(() => selectedCity.value?.details.airport ?? null)
@@ -1476,35 +1457,27 @@ onMounted(() => {
             <div class="space-y-5">
               <section v-if="selectedRideSharingOptions.length">
                 <p class="text-sm font-bold text-slate-900">Ride sharing</p>
-                <p class="mt-1 text-sm leading-6 text-slate-600">App-based rides are the simplest option for most trips, including getting between neighborhoods and handling airport transfers where pickup rules allow.</p>
-                <div class="mt-3 flex flex-wrap gap-2">
-                  <a
+                <ul class="mt-3 flex flex-wrap gap-2" role="list">
+                  <li
                     v-for="item in selectedRideSharingOptions"
                     :key="item.id"
-                    :href="item.href"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-flex items-center gap-1.5 rounded-lg bg-slate-50 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-lagoon-50 hover:text-lagoon-600"
+                    class="inline-flex cursor-default items-center gap-2 rounded-full border-2 border-slate-900 bg-slate-900 px-4 py-2 text-sm font-bold text-white shadow-sm"
                   >
-                    {{ item.label }} <span class="text-slate-300">↗</span>
-                  </a>
-                </div>
+                    <Car class="h-4 w-4 shrink-0 text-white" aria-hidden="true" />{{ item.label }}
+                  </li>
+                </ul>
               </section>
-              <section v-if="selectedFoodDeliveryOptions.length" class="border-t border-slate-100 pt-5">
+              <section v-if="selectedFoodDeliveryOptions.length" class="border-t-2 border-slate-200 pt-5">
                 <p class="text-sm font-bold text-slate-900">Food delivery</p>
-                <p class="mt-1 text-sm leading-6 text-slate-600">Delivery is useful for meals, groceries, pharmacy runs, and late arrivals. Coverage is generally strongest in central and residential neighborhoods.</p>
-                <div class="mt-3 flex flex-wrap gap-2">
-                  <a
+                <ul class="mt-3 flex flex-wrap gap-2" role="list">
+                  <li
                     v-for="item in selectedFoodDeliveryOptions"
                     :key="item.id"
-                    :href="item.href"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-flex items-center gap-1.5 rounded-lg bg-slate-50 px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-lagoon-50 hover:text-lagoon-600"
+                    class="inline-flex cursor-default items-center gap-2 rounded-full border-2 border-slate-900 bg-white px-4 py-2 text-sm font-bold text-slate-900 shadow-sm"
                   >
-                    {{ item.label }} <span class="text-slate-300">↗</span>
-                  </a>
-                </div>
+                    <UtensilsCrossed class="h-4 w-4 shrink-0 text-slate-900" aria-hidden="true" />{{ item.label }}
+                  </li>
+                </ul>
               </section>
             </div>
           </Accordion>
@@ -1797,26 +1770,25 @@ onMounted(() => {
             </div>
           </Accordion>
 
-          <div class="rounded-2xl border border-slate-100 p-4">
-            <p class="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-slate-400">Resources</p>
+          <div v-if="partnerLinks.length" class="rounded-2xl border-2 border-slate-900 bg-white p-4 shadow-sm">
+            <p class="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-slate-900">Partner links</p>
             <div class="space-y-2">
               <a
-                v-for="group in selectedCityPrimaryResourceCards"
-                :key="group.id"
-                :href="group.href"
+                v-for="link in partnerLinks"
+                :key="link.id"
+                :href="link.href"
                 target="_blank"
-                rel="noopener noreferrer"
-                class="group flex items-center justify-between rounded-xl px-4 py-3 transition"
-                :class="group.id === 'money-cash' ? 'bg-[#9FE870]/20 hover:bg-[#9FE870]/35' : 'bg-slate-50 hover:bg-slate-100'"
+                rel="noopener noreferrer sponsored"
+                class="group flex items-center justify-between rounded-xl border-2 border-slate-900 bg-slate-900 px-4 py-3 text-white shadow-sm transition hover:bg-slate-700"
               >
                 <div>
-                  <p class="text-sm font-bold text-slate-900">{{ group.title }}</p>
-                  <p class="text-xs text-slate-500">{{ group.label }}{{ group.isAffiliateReady ? ' affiliate' : ' placeholder' }} ready from config</p>
+                  <p class="text-sm font-bold text-white">{{ link.title }} — {{ link.label }}</p>
+                  <p class="text-xs font-semibold text-slate-200">{{ link.description }}</p>
                 </div>
-                <ArrowRight class="h-4 w-4 shrink-0 text-slate-400 transition group-hover:translate-x-0.5" />
+                <ArrowRight class="h-5 w-5 shrink-0 text-white transition group-hover:translate-x-0.5" />
               </a>
             </div>
-            <p class="mt-2 text-right text-[10px] text-slate-300">Partner links</p>
+            <p class="mt-3 text-[11px] font-semibold text-slate-600">Some links are affiliate links — we may earn a commission at no extra cost to you.</p>
           </div>
 
         </div>
