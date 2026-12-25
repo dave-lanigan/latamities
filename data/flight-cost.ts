@@ -126,14 +126,15 @@ interface PricesForDatesEntry {
 }
 
 /**
- * Pick the cheapest still-future fare out of one or more
- * `prices_for_dates` payloads. Returns null for empty/malformed payloads
- * and when every cached fare has already departed — the card then shows
- * no price rather than a stale one.
+ * Pick the cheapest cached fare departing on `targetDate` (YYYY-MM-DD, UTC)
+ * out of one or more `prices_for_dates` payloads. Defaults to two weeks
+ * out. Returns null when no fare departs that date — the card then shows
+ * no price rather than a fare for some other date.
  */
 export const parseCheapestCachedFare = (
   payloads: unknown[],
-  now: Date = new Date()
+  now: Date = new Date(),
+  targetDate: string = defaultFlightDate(now)
 ): CachedFare | null => {
   let best: CachedFare | null = null
 
@@ -147,6 +148,7 @@ export const parseCheapestCachedFare = (
       const departureTime = Date.parse(departureAt)
       if (!Number.isFinite(price) || price <= 0) continue
       if (!Number.isFinite(departureTime) || departureTime < now.getTime()) continue
+      if (new Date(departureTime).toISOString().slice(0, 10) !== targetDate) continue
       if (best && price >= best.priceUsd) continue
 
       best = {
@@ -163,6 +165,14 @@ export const parseCheapestCachedFare = (
   }
 
   return best
+}
+
+export const FLIGHT_DATE_OFFSET_DAYS = 14
+
+/** Default flight date: 14 days from today (UTC), as YYYY-MM-DD. */
+export const defaultFlightDate = (now: Date = new Date()): string => {
+  const date = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + FLIGHT_DATE_OFFSET_DAYS))
+  return date.toISOString().slice(0, 10)
 }
 
 export const formatFlightPrice = (priceUsd: number): string =>
