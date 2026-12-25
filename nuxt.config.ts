@@ -14,6 +14,16 @@ export default defineNuxtConfig({
       })
     }
   ],
+  app: {
+    head: {
+      script: [
+        // Vercel Web Analytics. Script tag instead of @vercel/analytics:
+        // the package's optional vue-router peer is ^4 and npm (Vercel's
+        // installer) refuses to install it alongside vue-router 5.
+        { src: '/_vercel/insights/script.js', defer: true }
+      ]
+    }
+  },
   mapbox: {
     accessToken: process.env.NUXT_MAPBOX_TOKEN || ''
   },
