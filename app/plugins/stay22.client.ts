@@ -1,17 +1,26 @@
 // Stay22 Let Me Allez loader (client-only).
 //
-// Injects the Stay22 script ONLY when a full script URL is configured via
-// NUXT_PUBLIC_STAY22_SCRIPT_URL (copied from the Stay22 Hub > Script Builder).
-// Stay22 generates this script per account — stay22.com publishes no fixed
-// script URL, so this loader deliberately never guesses or builds one from
-// the AID (NUXT_PUBLIC_STAY22_ID). With no script URL configured this plugin
-// is a no-op and the site behaves exactly as before.
+// Reproduces David's generated Stay22 snippet exactly, config-gated:
+//   window.Stay22 = window.Stay22 || {}
+//   window.Stay22.params = { lmaID: '<NUXT_PUBLIC_STAY22_ID>' }
+//   then async-load <NUXT_PUBLIC_STAY22_SCRIPT_URL>
+//     (https://lma.stay22.com/letmeallez.js for David's account).
+//
+// The params MUST be set before the script loads — the script reads
+// window.Stay22.params.lmaID to attribute bookings. Injecting the script
+// URL alone earns nothing. Both env vars must be set or this is a no-op.
 //
 // Once loaded, Stay22 converts the site's existing accommodation links
-// (e.g. the Airbnb search links in CityExplorer) into tracked affiliate
-// links in the background. See docs/affiliates.md.
+// into tracked affiliate links via its partners (Booking, Vrbo, Expedia,
+// etc. — Stay22 has no Airbnb association). See docs/affiliates.md.
 
 import { getAffiliateConfig, isStay22Ready } from '~~/data/affiliates'
+
+declare global {
+  interface Window {
+    Stay22?: { params?: { lmaID: string } }
+  }
+}
 
 export default defineNuxtPlugin(() => {
   const config = getAffiliateConfig(useRuntimeConfig().public)
@@ -20,6 +29,9 @@ export default defineNuxtPlugin(() => {
 
   // Guard against double-injection (e.g. HMR / repeat navigation).
   if (document.querySelector(`script[src="${config.stay22ScriptUrl}"]`)) return
+
+  window.Stay22 = window.Stay22 || {}
+  window.Stay22.params = { lmaID: config.stay22Id }
 
   const script = document.createElement('script')
   script.src = config.stay22ScriptUrl

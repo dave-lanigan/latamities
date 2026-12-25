@@ -17,21 +17,22 @@ affiliate links in the background. You keep a split starting at 30% of the
 commission Stay22 receives; payouts are monthly once you reach the $100
 minimum. It is free — no upfront fees.
 
-1. Create an account at https://stay22.com/ and add latamities.com as your site.
-2. In the Stay22 Hub, open **Script Builder**, create a script for
-   latamities.com, and copy the generated script code. Note your AID too.
-   Stay22 generates this script per account — there is no public fixed
-   script URL, so copy the full script URL from the generated code exactly
-   as Stay22 gives it. Do not guess a URL.
-3. In Vercel → your project → Settings → Environment Variables, set:
-   - `NUXT_PUBLIC_STAY22_SCRIPT_URL` = the full script URL from step 2
-   - `NUXT_PUBLIC_STAY22_ID` = your AID (recorded for reference; the loader
-     does not build a script URL from it)
-4. Redeploy.
+David's account/script were created Dec 24, 2026. His generated snippet sets
+`window.Stay22.params = { lmaID: '…' }` and then async-loads
+`https://lma.stay22.com/letmeallez.js`. The loader in
+`app/plugins/stay22.client.ts` reproduces that exactly, config-gated on both
+env vars — the params must be set before the script loads or bookings are
+not attributed. Stay22 partners are Agoda, Booking, Expedia, GetYourGuide,
+Hotels, Kayak, Trip.com and Vrbo — no Airbnb.
 
-Verify: open any city page, hover a "Search stays" Airbnb link — the
-status-bar URL should show Stay22 tracking. Bookings appear in the Stay22
-Hub (a booking becomes payout-eligible after the guest completes the stay).
+In Vercel → Settings → Environment Variables, set both:
+   - `NUXT_PUBLIC_STAY22_SCRIPT_URL` = `https://lma.stay22.com/letmeallez.js`
+   - `NUXT_PUBLIC_STAY22_ID` = the lmaID from David's snippet
+Then redeploy (env vars take effect on the next deployment).
+
+Verify: open latamities.com, check the page source/network for
+`letmeallez.js` and `window.Stay22.params.lmaID`. Bookings appear in the
+Stay22 Hub (payout-eligible after the guest completes the stay).
 
 ## 2. Airalo — eSIMs
 
@@ -64,8 +65,8 @@ reports `isAffiliateReady: false`.
 - **Airbnb Creators / Demand Program**: Airbnb's current invite/application
   route for creators (via Impact) and bloggers/publishers. Rates are set
   per campaign, not published. This is a separate application David can
-  pursue — it is not wired into this change, and Stay22 already covers
-  Airbnb bookings in the meantime.
+  pursue — it is not wired into this change. Stay22 does NOT cover Airbnb
+  bookings (no Airbnb association); it earns via its other partners.
 
 ## Disclosure
 

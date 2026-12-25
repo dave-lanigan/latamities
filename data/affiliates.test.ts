@@ -1,6 +1,7 @@
 import { describe, expect, test } from 'bun:test'
 import {
   AIRALO_WEBSITE_URL,
+  buildBookingStayUrl,
   emptyAffiliateConfig,
   getAffiliateConfig,
   isAiraloReady,
@@ -32,11 +33,27 @@ describe('affiliate config', () => {
     expect(resolveAiraloHref(config)).toBe('https://airalo.tp.st/xyz')
   })
 
-  test('a Stay22 AID alone does not enable the loader', () => {
-    // No official script-URL pattern is published, so the loader must not
-    // guess a URL from the AID — only a full configured script URL counts.
+  test('a Stay22 lmaID alone does not enable the loader', () => {
     const config = getAffiliateConfig({ stay22Id: 'AID-123', stay22ScriptUrl: '', airaloAffiliateUrl: '' })
     expect(isStay22Ready(config)).toBe(false)
+  })
+
+  test('a Stay22 script URL alone does not enable the loader', () => {
+    // David's snippet sets window.Stay22.params = { lmaID } before loading
+    // letmeallez.js — without the lmaID there is no attribution.
+    const config = getAffiliateConfig({ stay22Id: '', stay22ScriptUrl: 'https://lma.stay22.com/letmeallez.js', airaloAffiliateUrl: '' })
+    expect(isStay22Ready(config)).toBe(false)
+  })
+
+  test('Booking stay URL is a plain deep link Stay22 can convert', () => {
+    expect(buildBookingStayUrl('Recife', 'Brazil')).toBe(
+      'https://www.booking.com/searchresults.html?ss=Recife%2C+Brazil'
+    )
+    const dated = buildBookingStayUrl('São Paulo', 'Brazil', new Date('2026-12-24T12:00:00Z'))
+    expect(dated).toContain('ss=S%C3%A3o+Paulo%2C+Brazil')
+    expect(dated).toContain('checkin=2027-01-23')
+    expect(dated).toContain('checkout=2027-02-22')
+    expect(dated).not.toContain('aid=')
   })
 
   test('non-HTTPS values do not enable anything', () => {

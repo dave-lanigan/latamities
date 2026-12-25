@@ -35,7 +35,7 @@ import CardDescription from '~/components/ui/CardDescription.vue'
 import CardHeader from '~/components/ui/CardHeader.vue'
 import CardTitle from '~/components/ui/CardTitle.vue'
 import { cityAmenityProfiles } from '~~/data/city-amenities'
-import { getAffiliateConfig, isAiraloReady, resolveAiraloHref } from '~~/data/affiliates'
+import { buildBookingStayUrl, getAffiliateConfig, isAiraloReady, resolveAiraloHref } from '~~/data/affiliates'
 import { cityFlightDestinations } from '~~/data/city-flight-destinations'
 import { cityOutdoorGuides } from '~~/data/city-outdoor-guides'
 import cityProfiles, { type CityProfile, type MonthlyDatum } from '~~/data/city-profiles'
@@ -341,6 +341,14 @@ const selectedCityResourceGroups = computed<ResourceGroup[]>(() => selectedCity.
 const affiliates = computed(() => getAffiliateConfig(useRuntimeConfig().public))
 const airaloHref = computed(() => resolveAiraloHref(affiliates.value))
 const airaloIsAffiliateReady = computed(() => isAiraloReady(affiliates.value))
+// Booking.com stay link: plain deep link, Stay22 converts it (Booking is a
+// Stay22 partner, Airbnb is not). Dates added client-side after mount so
+// SSR/hydration hrefs never mismatch.
+const bookingStayToday = ref<Date | null>(null)
+onMounted(() => { bookingStayToday.value = new Date() })
+const bookingStayHref = computed(() => selectedCity.value
+  ? buildBookingStayUrl(selectedCity.value.name, selectedCity.value.country, bookingStayToday.value ?? undefined)
+  : '')
 const selectedCityFlightResource = computed<ResolvedResourceLink | null>(() =>
   selectedCityResourceGroups.value.find((group) => group.id === 'flights')?.items[0] ?? null
 )
@@ -1307,11 +1315,9 @@ onMounted(() => {
                       </p>
                     </div>
                   </div>
-                  <!-- Stay22: when the Let Me Allez script is configured (see
-                       app/plugins/stay22.client.ts and docs/affiliates.md),
-                       Stay22 converts this plain Airbnb search link into a
-                       tracked affiliate link in the background. Keep the href
-                       as-is — do not paste an affiliate/referral link here. -->
+                  <!-- Editorial/data-source link. Airbnb is NOT a Stay22
+                       partner, so this earns nothing — the Booking.com
+                       button below is the link Stay22 converts. -->
                   <a
                     :href="`https://www.airbnb.com/s/${encodeURIComponent(selectedCity.name + ', ' + selectedCity.country)}/homes`"
                     target="_blank"
@@ -1319,6 +1325,13 @@ onMounted(() => {
                     class="text-xs font-bold text-lagoon-500 hover:underline"
                   >Search stays</a>
                 </div>
+                <a
+                  :href="bookingStayHref"
+                  target="_blank"
+                  rel="sponsored noopener noreferrer"
+                  class="mt-3 flex items-center justify-center rounded-xl bg-slate-900 px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-slate-700"
+                >Check stays in {{ selectedCity.name }} on Booking.com</a>
+                <p class="mt-2 text-[10px] leading-4 text-slate-400">Affiliate link — we may earn a commission at no extra cost to you.</p>
               </div>
               <div>
                 <p class="mb-2 text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400">Buildings</p>

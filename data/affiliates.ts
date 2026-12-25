@@ -7,13 +7,12 @@
 // tracking link, or referral link — do not add one here.
 //
 // Env vars (set in Vercel → Settings → Environment Variables, then redeploy):
-//   NUXT_PUBLIC_STAY22_SCRIPT_URL  — full Let Me Allez script URL copied from
-//     the Stay22 Hub (Script Builder). Stay22 generates this per account;
-//     there is no public fixed script URL to hardcode, so the loader only
-//     injects exactly what is configured here. Leave empty = Stay22 off.
-//   NUXT_PUBLIC_STAY22_ID          — Stay22 account AID, as shown in the Hub.
-//     Recorded for reference / future use; the loader does NOT build a
-//     script URL from it, because no official URL pattern is published.
+//   NUXT_PUBLIC_STAY22_SCRIPT_URL  — Let Me Allez script URL from David's
+//     generated Stay22 snippet (https://lma.stay22.com/letmeallez.js).
+//   NUXT_PUBLIC_STAY22_ID          — lmaID from the same snippet. REQUIRED:
+//     the loader sets window.Stay22.params = { lmaID } before injecting the
+//     script, exactly like the snippet. Script URL alone earns nothing —
+//     both vars must be set or Stay22 stays off.
 //   NUXT_PUBLIC_AIRALO_AFFILIATE_URL — full Airalo affiliate link from
 //     Travelpayouts (12%) or Impact (10%). Leave empty = Airalo links point
 //     at https://www.airalo.com/ with no tracking.
@@ -25,7 +24,7 @@ export const AIRALO_WEBSITE_URL = 'https://www.airalo.com/'
 export const STAY22_HUB_URL = 'https://stay22.com/'
 
 export interface AffiliateConfig {
-  /** Stay22 account AID from the Hub. Informational only — see above. */
+  /** Stay22 lmaID from the generated snippet; set as window.Stay22.params.lmaID. */
   stay22Id: string
   /** Full Let Me Allez script URL copied from the Stay22 Hub Script Builder. */
   stay22ScriptUrl: string
@@ -46,13 +45,33 @@ export const getAffiliateConfig = (publicConfig: Record<string, unknown>): Affil
   airaloAffiliateUrl: String(publicConfig.airaloAffiliateUrl ?? '').trim()
 })
 
-/** True only when a full Stay22 script URL has been configured. */
+/** True only when BOTH the script URL and lmaID are configured (snippet needs both). */
 export const isStay22Ready = (config: AffiliateConfig): boolean =>
-  config.stay22ScriptUrl.startsWith('https://')
+  config.stay22ScriptUrl.startsWith('https://') && config.stay22Id.length > 0
 
 /** True only when an Airalo affiliate link has been configured. */
 export const isAiraloReady = (config: AffiliateConfig): boolean =>
   config.airaloAffiliateUrl.startsWith('https://')
+
+/**
+ * Plain Booking.com city search deep link — deliberately NO affiliate code.
+ * Stay22's Let Me Allez script (Booking is a Stay22 partner; Airbnb is not)
+ * converts this link into a tracked affiliate link in the browser.
+ * With `now`, adds a monthly-stay window: checkin +30d, checkout +60d.
+ * Without `now` (server render), ss-only, so SSR/hydration never mismatch
+ * on dates; the client upgrades the href after mount.
+ */
+export const buildBookingStayUrl = (city: string, country: string, now?: Date): string => {
+  const params = new URLSearchParams({ ss: `${city}, ${country}` })
+  if (now) {
+    const iso = (d: Date) => d.toISOString().slice(0, 10)
+    const checkin = new Date(now.getTime() + 30 * 86_400_000)
+    const checkout = new Date(now.getTime() + 60 * 86_400_000)
+    params.set('checkin', iso(checkin))
+    params.set('checkout', iso(checkout))
+  }
+  return `https://www.booking.com/searchresults.html?${params.toString()}`
+}
 
 /** Airalo link to render: the affiliate link when configured, otherwise the plain website. */
 export const resolveAiraloHref = (config: AffiliateConfig): string =>
