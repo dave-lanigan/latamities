@@ -73,4 +73,22 @@ describe('city service availability', () => {
     expect(groups.find((group) => group.id === 'flights')?.items.map((item) => item.id)).toEqual(['skyscanner'])
     expect(groups.find((group) => group.id === 'money-cash')?.items.map((item) => item.id)).toEqual(['wise', 'moneygram'])
   })
+
+  test('every city gets a connectivity group with Airalo, untracked until configured', () => {
+    for (const city of cities) {
+      const group = resolveResourceGroups(city).find((g) => g.id === 'connectivity')
+      expect(group?.title).toBe('Stay connected')
+      expect(group?.items.map((item) => item.id)).toEqual(['airalo'])
+      expect(group?.items[0]).toMatchObject({
+        href: 'https://www.airalo.com/',
+        isAffiliateReady: false
+      })
+    }
+  })
+
+  test('an Airalo affiliate override is used when supplied', () => {
+    const groups = resolveResourceGroups({ id: 'medellin', country: 'Colombia' }, { airalo: ' https://airalo.tp.st/xyz ' })
+    expect(groups.find((group) => group.id === 'connectivity')?.items[0])
+      .toMatchObject({ href: 'https://airalo.tp.st/xyz', isAffiliateReady: true })
+  })
 })
