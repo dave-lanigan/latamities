@@ -1,115 +1,106 @@
-const SKYSCANNER_ENDPOINT = 'https://partners.api.skyscanner.net/apiservices/v3/flights/indicative/search'
+// Cheapest cached one-way fare origin -> destination from the
+// Travelpayouts / Aviasales Data API (`prices_for_dates`): prices found by
+// Aviasales users in the last 48 hours, not a live quote. Docs:
+// https://support.travelpayouts.com/hc/en-us/articles/203956163-Aviasales-Data-API
+//
+// The API token comes from the server-only TRAVELPAYOUTS_API_TOKEN env var
+// (runtimeConfig.travelpayoutsApiToken — never NUXT_PUBLIC_). When it is
+// unset, or the route has no cached fare, this returns
+// `{ available: false, reason }` with HTTP 200 so the flight card degrades
+// cleanly (no price shown, affiliate link still works) instead of erroring.
+import {
+  formatFlightPrice,
+  isIataCode,
+  normalizeIata,
+  parseCheapestCachedFare
+} from '~~/data/flight-cost'
 
-const normalizeIata = (value: unknown) => String(value || '').trim().toUpperCase()
+const PRICES_FOR_DATES_ENDPOINT =
+  'https://api.travelpayouts.com/aviasales/v3/prices_for_dates'
 
-const isIataLike = (value: string) => /^[A-Z]{3}$/.test(value)
-
-const toNumber = (value: unknown) => {
-  const parsed = typeof value === 'number' ? value : Number(value)
-  return Number.isFinite(parsed) ? parsed : null
-}
-
-const collectPriceCandidates = (node: unknown, parentKey = ''): number[] => {
-  if (!node) return []
-
-  if (Array.isArray(node)) {
-    return node.flatMap((item) => collectPriceCandidates(item, parentKey))
-  }
-
-  if (typeof node !== 'object') {
-    return []
-  }
-
-  const record = node as Record<string, unknown>
-  const candidates: number[] = []
-  const amount = toNumber(record.amount)
-
-  if (amount != null && /(price|amount|quote)/i.test(parentKey)) {
-    candidates.push(amount)
-  }
-
-  for (const [key, value] of Object.entries(record)) {
-    candidates.push(...collectPriceCandidates(value, key))
-  }
-
-  return candidates
-}
+/** Current month plus the next two, as YYYY-MM (UTC). */
+const upcomingMonths = (now = new Date()): string[] =>
+  [0, 1, 2].map((offset) => {
+    const date = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + offset, 1))
+    return `${date.getUTCFullYear()}-${String(date.getUTCMonth() + 1).padStart(2, '0')}`
+  })
 
 export default defineEventHandler(async (event) => {
-  const config = useRuntimeConfig(event)
-  const apiKey = String(config.skyscannerApiKey || '').trim()
-  const market = String(config.skyscannerMarket || 'US').trim()
-  const locale = String(config.skyscannerLocale || 'en-US').trim()
-  const currency = String(config.skyscannerCurrency || 'USD').trim()
-
-  if (!apiKey) {
-    throw createError({
-      statusCode: 503,
-      statusMessage: 'Missing Skyscanner API key on the server.'
-    })
-  }
-
   const query = getQuery(event)
   const origin = normalizeIata(query.origin)
   const destination = normalizeIata(query.destination)
 
-  if (!isIataLike(origin) || !isIataLike(destination)) {
+  if (!isIataCode(origin) || !isIataCode(destination)) {
     throw createError({
       statusCode: 400,
-      statusMessage: 'Origin and destination must be three-letter IATA or city codes.'
+      statusMessage: 'Origin and destination must be three-letter IATA codes.'
     })
   }
 
-  const response = await fetch(SKYSCANNER_ENDPOINT, {
-    method: 'POST',
-    headers: {
-      'content-type': 'application/json',
-      'x-api-key': apiKey
-    },
-    body: JSON.stringify({
-      query: {
-        market,
-        locale,
-        currency,
-        queryLegs: [
-          {
-            originPlace: { queryPlace: { iata: origin } },
-            destinationPlace: { queryPlace: { iata: destination } },
-            anytime: true
-          }
-        ],
-        dateTimeGroupingType: 'DATE_TIME_GROUPING_TYPE_BY_MONTH'
+  const config = useRuntimeConfig(event)
+  const token = String(config.travelpayoutsApiToken || '').trim()
+
+  if (!token) {
+    return { available: false, reason: 'not_configured', origin, destination, fare: null }
+  }
+
+  if (origin === destination) {
+    return { available: false, reason: 'same_origin_destination', origin, destination, fare: null }
+  }
+
+  const payloads = await Promise.all(
+    upcomingMonths().map(async (month) => {
+      const url = new URL(PRICES_FOR_DATES_ENDPOINT)
+      url.searchParams.set('origin', origin)
+      url.searchParams.set('destination', destination)
+      url.searchParams.set('departure_at', month)
+      url.searchParams.set('one_way', 'true')
+      url.searchParams.set('sorting', 'price')
+      url.searchParams.set('currency', 'usd')
+      url.searchParams.set('market', 'us')
+      url.searchParams.set('limit', '30')
+
+      try {
+        const response = await fetch(url, {
+          headers: {
+            'X-Access-Token': token,
+            'Accept-Encoding': 'gzip, deflate'
+          },
+          signal: AbortSignal.timeout(8000)
+        })
+        if (!response.ok) return null
+        return await response.json()
+      } catch {
+        return null
       }
     })
-  })
+  )
 
-  if (!response.ok) {
-    const text = await response.text()
+  const fare = parseCheapestCachedFare(payloads.filter(Boolean))
 
-    throw createError({
-      statusCode: response.status,
-      statusMessage: `Skyscanner indicative request failed: ${text.slice(0, 200)}`
-    })
+  // Cached fares change slowly; let CDNs/browsers reuse this for an hour.
+  setHeader(event, 'cache-control', 'public, max-age=3600')
+
+  if (!fare) {
+    return {
+      available: false,
+      reason: payloads.every((payload) => payload === null)
+        ? 'upstream_error'
+        : 'no_cached_fare',
+      origin,
+      destination,
+      fare: null
+    }
   }
 
-  const payload = await response.json() as Record<string, unknown>
-  const candidates = collectPriceCandidates(payload)
-  const price = candidates.length ? Math.min(...candidates) : null
-  const formattedPrice = price == null
-    ? null
-    : new Intl.NumberFormat(locale, { style: 'currency', currency, maximumFractionDigits: 0 }).format(price)
-
-  setHeader(event, 'cache-control', 'public, max-age=900')
-
   return {
+    available: true,
+    reason: null,
     origin,
     destination,
-    price,
-    formattedPrice,
-    currency,
-    market,
-    locale,
-    provider: 'Skyscanner indicative prices',
-    status: payload.status ?? 'unknown'
+    fare: {
+      ...fare,
+      formattedPrice: formatFlightPrice(fare.priceUsd)
+    }
   }
 })
