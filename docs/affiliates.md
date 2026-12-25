@@ -68,8 +68,12 @@ city internet speeds ("Get an eSIM for {city}"). Rates:
 - **Travelpayouts: 12%** of each eSIM sale, 30-day cookie — preferred.
 - **Impact: 10%** of each eSIM sale, 30-day cookie.
 
-1. David joined Travelpayouts Dec 24, 2026 (preferred) — join the Airalo
-   program inside it. (Impact at 10% is the alternative.)
+1. David joined Travelpayouts Dec 24, 2026 and decided: Airalo via
+   Travelpayouts (not direct), because the other programs are there too and
+   it's easier. Join the Airalo program inside Travelpayouts and copy the
+   link from his Travelpayouts dashboard. (Airalo also has direct/Impact
+   routes at 10% — not the chosen route; do not document networks as the
+   only route.)
 2. Copy your Airalo affiliate link (a full `https://…` tracking link).
 3. In Vercel → Settings → Environment Variables, set:
    - `NUXT_PUBLIC_AIRALO_AFFILIATE_URL` = your full Airalo affiliate link
@@ -81,6 +85,14 @@ should show "Get an eSIM for {city}". Clicking either should land on
 Airalo through your tracking link. Until this env var is set, both point
 at https://www.airalo.com/ with no tracking, and the Resources card
 reports `isAffiliateReady: false`.
+
+## 4. Wise — money transfer (direct)
+
+David's decision Dec 24, 2026: Wise direct, not via a network. The link
+comes from his Wise account Earn page (in-app tracking link). The slot
+already exists in code in the Partner links config (PR #11,
+`NUXT_PUBLIC_WISE_AFFILIATE_URL`); link still pending David. (Wise also
+has network routes — not the chosen route.)
 
 ## What is NOT implemented here
 

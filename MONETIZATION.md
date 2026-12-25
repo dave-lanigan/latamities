@@ -18,12 +18,18 @@ What is real today, and what still has to be done. Original plan follows below.
 
 ### Built, waiting on David
 
-- [ ] Airalo eSIM: CTA + Resources card built and config-gated (PR #8), but
-      the affiliate link is still pending David — join the Airalo program in
-      Travelpayouts, paste the link, set `NUXT_PUBLIC_AIRALO_AFFILIATE_URL`.
-      Until then Airalo links are untracked.
+- [ ] Airalo eSIM: CTA + Resources card built and config-gated (PR #8), slot
+      already in code (`NUXT_PUBLIC_AIRALO_AFFILIATE_URL`). David's decision
+      Dec 24, 2026: Airalo via Travelpayouts (not direct), because the other
+      programs are there too and it's easier. Link still pending from his
+      Travelpayouts dashboard — paste it and set the env var. Until then
+      Airalo links are untracked. (Airalo also has a direct route; David
+      chose Travelpayouts.)
 - [ ] Insurance affiliate link (e.g. SafetyWing): not yet supplied.
-- [ ] Wise / money-transfer affiliate link: not yet supplied.
+- [ ] Wise / money-transfer link: slot already exists in code (Partner links
+      config in PR #11, `NUXT_PUBLIC_WISE_AFFILIATE_URL`). David's decision
+      Dec 24, 2026: Wise direct, not via a network — link pending from his
+      Wise account Earn page (in-app tracking link).
 
 ### Held off / planned
 
