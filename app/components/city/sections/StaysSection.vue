@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ArrowRight, Home, MapPin } from 'lucide-vue-next'
+import ContextualAffiliateCta from '~/components/city/shared/ContextualAffiliateCta.vue'
 import { formatHousingPrice, mapsSearchUrl } from '~/composables/useCityIndicators'
 import { neighborhoodColor } from '~/composables/useCityMap'
 import type { CityViewModel } from '~~/data/city-view-model'
@@ -43,7 +44,7 @@ defineProps<{ vm: CityViewModel }>()
           </div>
         </div>
         <!-- Editorial/data-source link. Airbnb is NOT a Stay22 partner, so this earns nothing.
-             Partner stay links (Booking/Vrbo) are held off pending app overhaul — see docs/affiliates.md. -->
+             Partner stay links (Booking.com/Vrbo) live at the bottom of this section. -->
         <a
           :href="`https://www.airbnb.com/s/${encodeURIComponent(vm.city.name + ', ' + vm.city.country)}/homes`"
           target="_blank"
@@ -91,6 +92,32 @@ defineProps<{ vm: CityViewModel }>()
           </span>
         </li>
       </ol>
+    </div>
+
+    <!-- Plain Booking.com/Vrbo city search links; the live Stay22 script
+         converts them into tracked affiliate links. -->
+    <div>
+      <p class="mb-2 text-[11px] font-bold uppercase tracking-[0.16em] text-slate-500">Find a stay</p>
+      <div class="grid gap-2 sm:grid-cols-2">
+        <ContextualAffiliateCta
+          :href="`https://www.booking.com/searchresults.html?ss=${encodeURIComponent(vm.city.name + ', ' + vm.city.country)}`"
+          :title="`Booking.com stays in ${vm.city.name}`"
+          :subtitle="`Hotels & apartments in ${vm.city.name}, ${vm.city.country}`"
+          tone="blue"
+          sponsored
+          :city-id="vm.id"
+          placement="stays-booking"
+        />
+        <ContextualAffiliateCta
+          :href="`https://www.vrbo.com/search?destination=${encodeURIComponent(vm.city.name + ', ' + vm.city.country)}`"
+          :title="`Vrbo stays in ${vm.city.name}`"
+          :subtitle="`Vacation rentals in ${vm.city.name}, ${vm.city.country}`"
+          tone="slate"
+          sponsored
+          :city-id="vm.id"
+          placement="stays-vrbo"
+        />
+      </div>
     </div>
   </div>
 </template>
