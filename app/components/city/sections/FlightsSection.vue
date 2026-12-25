@@ -1,6 +1,5 @@
 <script setup lang="ts">
-import { CircleCheck, CircleX, RefreshCw } from 'lucide-vue-next'
-import ContextualAffiliateCta from '~/components/city/shared/ContextualAffiliateCta.vue'
+import { ArrowRight, CircleCheck, CircleX, RefreshCw } from 'lucide-vue-next'
 import { mapsSearchUrl } from '~/composables/useCityIndicators'
 import { useFlightQuote } from '~/composables/useFlightQuote'
 import type { CityViewModel } from '~~/data/city-view-model'
@@ -32,8 +31,8 @@ const fareDateLabel = computed(() => {
 
 const ctaTitle = computed(() =>
   originCode.value && destination.value && !isAlreadyThere.value
-    ? `Search flights ${originLabel.value || originCode.value} → ${destination.value.label} on Aviasales`
-    : 'Search flights on Aviasales'
+    ? `Search flights ${originLabel.value || originCode.value} to ${destination.value.label}`
+    : 'Search flights'
 )
 </script>
 
@@ -95,7 +94,7 @@ const ctaTitle = computed(() =>
           <p v-if="fare && originCode" class="text-xs leading-5 text-slate-500">
             {{ originLabel || originCode }} ({{ originCode }}) → {{ destination.label }} ({{ destination.iata }}),
             departing {{ fareDateLabel }}<template v-if="fare.transfers !== null">, {{ fare.transfers === 0 ? 'non-stop' : `${fare.transfers} stop${fare.transfers === 1 ? '' : 's'}` }}</template>.
-            Estimate from a recent Aviasales search — live price may differ.
+            Estimate from a recent search — live price may differ.
           </p>
         </template>
       </template>
@@ -108,19 +107,21 @@ const ctaTitle = computed(() =>
       <p v-if="statusMessage && !isAlreadyThere" class="mt-3 text-xs leading-5 text-slate-500">{{ statusMessage }}</p>
 
       <template v-if="!isAlreadyThere">
-        <ContextualAffiliateCta
-          class="mt-3"
-          tone="blue"
-          sponsored
+        <a
           :href="affiliateHref"
-          :title="ctaTitle"
-          subtitle="Compare airlines and book on Aviasales"
-          :city-id="vm.id"
-          placement="flights-aviasales"
-        />
-        <p class="mt-2 text-[11px] leading-4 text-slate-400">
-          Affiliate link — we may earn a commission if you book. Prices shown are cached estimates from recent Aviasales searches, not live quotes.
-        </p>
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+          :data-affiliate-city="vm.id"
+          data-affiliate-placement="flights-search"
+          class="group mt-3 flex items-center justify-between rounded-xl bg-blue-600 px-4 py-3 shadow-sm transition hover:bg-blue-700"
+        >
+          <div>
+            <p class="text-sm font-bold text-white">{{ ctaTitle }}</p>
+            <p class="text-xs text-blue-100">Compare airlines and book</p>
+          </div>
+          <ArrowRight class="h-4 w-4 shrink-0 text-white transition group-hover:translate-x-0.5" />
+        </a>
+        <p class="mt-2 text-[11px] leading-4 text-slate-400">Affiliate link</p>
       </template>
     </div>
   </div>

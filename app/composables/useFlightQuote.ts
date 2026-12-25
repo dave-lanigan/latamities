@@ -65,14 +65,14 @@ export function useFlightQuote(
         fare.value = response.fare
       } else if (response.reason === 'not_configured') {
         statusMessage.value =
-          'Live price estimates are not switched on yet — search this route on Aviasales below.'
+          'Live price estimates are not switched on yet — search this route below.'
       } else {
         statusMessage.value =
-          'No recent cached fare for this route — search live prices on Aviasales below.'
+          'No recent cached fare for this route — search live prices below.'
       }
     } catch {
       statusMessage.value =
-        'Price estimate unavailable right now — search live prices on Aviasales below.'
+        'Price estimate unavailable right now — search live prices below.'
     } finally {
       isLoadingFare.value = false
     }

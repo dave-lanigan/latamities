@@ -21,7 +21,6 @@ defineProps<{ vm: CityViewModel }>()
         :placement="`resources-${group.id}`"
       />
     </div>
-    <p class="mt-2 text-[10px] leading-4 text-slate-400">Some links are affiliate links — we may earn a commission at no extra cost to you.</p>
-    <p class="mt-2 text-right text-[10px] text-slate-300">Partner links</p>
+    <p class="mt-2 text-[10px] leading-4 text-slate-400">Affiliate links</p>
   </div>
 </template>
