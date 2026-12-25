@@ -8,7 +8,9 @@ describe('city service availability', () => {
     const cityIds = new Set(cities.map((city) => city.id))
     const categories = {
       uber: 'getting-around', didi: 'getting-around', indrive: 'getting-around', yango: 'getting-around',
-      rappi: 'delivery', pedidosya: 'delivery', ubereats: 'delivery'
+      '99': 'getting-around', cabify: 'getting-around', bolt: 'getting-around', maxim: 'getting-around',
+      rappi: 'delivery', pedidosya: 'delivery', ubereats: 'delivery',
+      ifood: 'delivery', '99food': 'delivery', keeta: 'delivery', didifood: 'delivery', yummy: 'delivery'
     }
     const pairs = new Set<string>()
 
@@ -42,7 +44,7 @@ describe('city service availability', () => {
     expect(city.country).toBe('Ecuador')
     const groups = resolveResourceGroups(city)
     expect(groups.find((group) => group.id === 'getting-around')?.items.map((item) => item.id)).toEqual(['uber'])
-    expect(groups.find((group) => group.id === 'delivery')?.items.map((item) => item.id)).toEqual(['ubereats', 'rappi'])
+    expect(groups.find((group) => group.id === 'delivery')?.items.map((item) => item.id)).toEqual(['ubereats', 'rappi', 'pedidosya'])
     expect(resolveResourceGroups({ id: 'iquitos', country: 'Peru' })
       .find((group) => group.id === 'getting-around')?.items.map((item) => item.id)).toEqual(['indrive'])
   })
