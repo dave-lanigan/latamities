@@ -58,14 +58,6 @@ const formatPrice = (info: EsimProviderInfo) => `from $${info.startingPriceUsd.t
     <p class="text-sm leading-7 text-slate-600">{{ vm.city.details.workstyle }}</p>
 
     <div v-if="esim" class="rounded-2xl border border-slate-100 p-3">
-      <p class="mb-1 text-xs font-bold uppercase tracking-[0.18em] text-slate-400">
-        eSIM data for {{ esim.country }}
-      </p>
-      <p class="mb-2 text-xs leading-5 text-slate-500">
-        Get data before landing — no physical SIM to swap. Carrier and
-        starting price as listed by each provider; check the provider page
-        for current plans.
-      </p>
       <div class="space-y-2">
         <a
           v-for="provider in esimProviders"
@@ -90,7 +82,7 @@ const formatPrice = (info: EsimProviderInfo) => `from $${info.startingPriceUsd.t
         </a>
       </div>
       <p class="mt-2 text-[10px] leading-4 text-slate-400">
-        Affiliate links — we may earn a commission at no extra cost to you.
+        Affiliate links
       </p>
     </div>
 
