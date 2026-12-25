@@ -20,6 +20,11 @@ describe('activities section data', () => {
         }
       }
     }
+    const hidden = { running: 4, surfing: 55, golfing: 10, trekking: 6 }
+    for (const key of SUBSECTIONS) {
+      expect(Object.values(citySections.activities).filter((e) => e[key].available === false).length, key).toBe(hidden[key])
+    }
+    expect(citySections.activities['manaus'].surfing.available).toBe(false)
     for (const key of Object.keys(citySections.activities)) {
       expect(citySections.core.some((c) => c.id === key)).toBe(true)
     }

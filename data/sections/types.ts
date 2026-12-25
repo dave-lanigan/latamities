@@ -120,6 +120,7 @@ export interface ActivityLink {
 }
 
 export interface ActivitySubsection {
+  available?: boolean
   blurb: string | null
   sourceUrl?: string
   links?: ActivityLink[]

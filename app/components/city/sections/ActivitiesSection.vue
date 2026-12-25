@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { ArrowRight } from 'lucide-vue-next'
 import type { CityViewModel } from '~~/data/city-view-model'
 
 const props = defineProps<{ vm: CityViewModel }>()
@@ -13,15 +12,32 @@ const subsections = computed(() => {
     { id: 'surfing', title: 'Surfing', ...a.surfing },
     { id: 'golfing', title: 'Golfing', ...a.golfing },
     { id: 'trekking', title: 'Trekking', ...a.trekking }
-  ].filter((s) => s.blurb)
+  ].filter((s) => s.blurb && s.available !== false).map((s) => ({ ...s, segments: blurbSegments(s.blurb as string, s.sourceUrl) }))
 })
+
+// Link the first proper-name phrase in the blurb to its source, inline.
+function blurbSegments(blurb: string, sourceUrl?: string) {
+  if (!sourceUrl) return [{ text: blurb }]
+  const cap = "[A-ZÁÉÍÓÚÜÑÀ-Þ][\\wÀ-ÿ'’-]*"
+  const multi = new RegExp(`${cap}(?:\\s+(?:de|del|la|las|los|e|y|do|da|dos|das|of|the)\\s+${cap}|\\s+${cap})+`)
+  const m = blurb.match(multi) ?? blurb.match(new RegExp(cap))
+  if (!m || m.index === undefined) return [{ text: blurb }]
+  let start = m.index
+  let text = m[0]
+  if (text.startsWith('The ')) { start += 4; text = text.slice(4) }
+  return [
+    { text: blurb.slice(0, start) },
+    { text, href: sourceUrl },
+    { text: blurb.slice(start + text.length) }
+  ].filter((seg) => seg.text)
+}
 </script>
 
 <template>
   <div class="space-y-4">
     <div v-for="section in subsections" :key="section.id">
       <h4 class="text-sm font-bold text-slate-900">{{ section.title }}</h4>
-      <p class="mt-0.5 text-sm text-slate-700">{{ section.blurb }}</p>
+      <p class="mt-0.5 text-sm text-slate-700"><template v-for="(seg, i) in section.segments" :key="i"><a v-if="seg.href" :href="seg.href" target="_blank" rel="noopener noreferrer" class="font-semibold text-lagoon-600 underline decoration-lagoon-300 underline-offset-2 hover:decoration-lagoon-600">{{ seg.text }}</a><template v-else>{{ seg.text }}</template></template></p>
       <div v-if="section.links?.length" class="mt-1.5 flex flex-wrap gap-1.5">
         <a
           v-for="link in section.links"
@@ -32,13 +48,6 @@ const subsections = computed(() => {
           class="rounded-full border border-slate-300 px-2.5 py-1 text-xs font-semibold text-slate-800 hover:border-slate-900"
         >{{ link.label }}</a>
       </div>
-      <a
-        v-if="section.sourceUrl"
-        :href="section.sourceUrl"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-lagoon-500 hover:underline"
-      >Source <ArrowRight class="h-3 w-3" /></a>
     </div>
     <p v-if="!subsections.length" class="text-sm italic text-slate-400">Activity details coming soon.</p>
   </div>
