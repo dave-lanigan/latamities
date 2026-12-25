@@ -1,5 +1,52 @@
 # Latamities Monetization Plan
 
+## Status checklist — Dec 24, 2026
+
+What is real today, and what still has to be done. Original plan follows below.
+
+### Done / live
+
+- [x] SEO city routes exist (`/city/<slug>`, David's commit) — city pages are
+      crawlable; see open SEO issue #9 for remaining head-tag/sitemap work.
+- [x] Vercel Analytics live Dec 24, 2026 (PR #10 merged) — visitor and
+      monthly-unique counting has started.
+- [x] Stay22 account created and script supplied by David (Dec 24, 2026);
+      loader + env vars installed in PR #8.
+- [x] Travelpayouts account created, latamities.com project added, Drive
+      manual-install script supplied by David (Dec 24, 2026); loader + env
+      var installed in PR #8.
+
+### Built, waiting on David
+
+- [ ] Airalo eSIM: CTA + Resources card built and config-gated (PR #8), but
+      the affiliate link is still pending David — join the Airalo program in
+      Travelpayouts, paste the link, set `NUXT_PUBLIC_AIRALO_AFFILIATE_URL`.
+      Until then Airalo links are untracked.
+- [ ] Insurance affiliate link (e.g. SafetyWing): not yet supplied.
+- [ ] Wise / money-transfer affiliate link: not yet supplied.
+
+### Held off / planned
+
+- [ ] Booking/Vrbo partner stay links: HELD OFF pending David's app overhaul
+      (make updating cities easier/more organized). The only stay link today
+      is Airbnb, which is not a Stay22 partner, so Stay22 will earn little
+      until partner stay links are added after the overhaul.
+- [ ] Flight-cost data via Travelpayouts Aviasales Data API: planned.
+      First test coverage across all 73 cities (cached "from" prices, gaps on
+      rare routes expected), token server-side only, then build per-city
+      flight-cost snapshots + city comparison by flight cost into the overhaul.
+      No headless-browser scraping of Skyscanner/Kiwi (partner-gated APIs,
+      scraping prohibited/bot-blocked).
+- [ ] PR #11 ride-sharing / food-delivery app lists: open, unmerged
+      (descriptions removed, plain non-link chips, all-city coverage audit,
+      placeholder Resources removed). Needs rebase after PR #8 merges;
+      merge only on David's say-so.
+- [ ] SEO issue #9: open (homepage head tags, SSR H1s, share images,
+      `/about` 404, sitemap lastmod).
+- [ ] No paywall before traffic — unchanged rule. Premium/relocation pass
+      only after organic traffic and affiliate clicks are measurable.
+
+
 ## Positioning
 
 Latamities is a Latin America city-discovery and relocation intelligence tool for digital nomads, remote workers, expats, and long-stay travelers.
@@ -57,9 +104,9 @@ Each city page should include:
 ### Affiliate categories
 
 Implemented in this phase (see `docs/affiliates.md`): Stay22 for long-stay
-accommodation links and Airalo for eSIMs. Both are config-gated — they do
-nothing until David sets `NUXT_PUBLIC_STAY22_SCRIPT_URL` /
-`NUXT_PUBLIC_AIRALO_AFFILIATE_URL` in Vercel.
+accommodation links, Travelpayouts Drive, and Airalo for eSIMs, all
+config-gated via Vercel env vars. Stay22 + Drive env vars were set
+Dec 24, 2026; Airalo still waits on David's affiliate link.
 
 Prioritize affiliate offers in this order:
 
