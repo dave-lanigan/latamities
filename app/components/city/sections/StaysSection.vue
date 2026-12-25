@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { ArrowRight, Home, MapPin } from 'lucide-vue-next'
-import ContextualAffiliateCta from '~/components/city/shared/ContextualAffiliateCta.vue'
 import { formatHousingPrice, mapsSearchUrl } from '~/composables/useCityIndicators'
 import { neighborhoodColor } from '~/composables/useCityMap'
 import type { CityViewModel } from '~~/data/city-view-model'
@@ -96,28 +95,27 @@ defineProps<{ vm: CityViewModel }>()
 
     <!-- Plain Booking.com/Vrbo city search links; the live Stay22 script
          converts them into tracked affiliate links. -->
-    <div>
-      <p class="mb-2 text-[11px] font-bold uppercase tracking-[0.16em] text-slate-500">Find a stay</p>
-      <div class="grid gap-2 sm:grid-cols-2">
-        <ContextualAffiliateCta
-          :href="`https://www.booking.com/searchresults.html?ss=${encodeURIComponent(vm.city.name + ', ' + vm.city.country)}`"
-          :title="`Booking.com stays in ${vm.city.name}`"
-          :subtitle="`Hotels & apartments in ${vm.city.name}, ${vm.city.country}`"
-          tone="blue"
-          sponsored
-          :city-id="vm.id"
-          placement="stays-booking"
-        />
-        <ContextualAffiliateCta
-          :href="`https://www.vrbo.com/search?destination=${encodeURIComponent(vm.city.name + ', ' + vm.city.country)}`"
-          :title="`Vrbo stays in ${vm.city.name}`"
-          :subtitle="`Vacation rentals in ${vm.city.name}, ${vm.city.country}`"
-          tone="slate"
-          sponsored
-          :city-id="vm.id"
-          placement="stays-vrbo"
-        />
-      </div>
+    <div class="flex flex-wrap gap-2">
+      <a
+        :href="`https://www.booking.com/searchresults.html?ss=${encodeURIComponent(vm.city.name + ', ' + vm.city.country)}`"
+        target="_blank"
+        rel="noopener noreferrer sponsored"
+        :data-affiliate-city="vm.id"
+        data-affiliate-placement="stays-booking"
+        class="inline-flex items-center gap-1 rounded-full bg-[#003B95] px-3 py-1.5 text-sm font-bold text-white transition hover:bg-[#00224F]"
+      >
+        Search Booking.com stays <ArrowRight class="h-3.5 w-3.5" />
+      </a>
+      <a
+        :href="`https://www.vrbo.com/search?destination=${encodeURIComponent(vm.city.name + ', ' + vm.city.country)}`"
+        target="_blank"
+        rel="noopener noreferrer sponsored"
+        :data-affiliate-city="vm.id"
+        data-affiliate-placement="stays-vrbo"
+        class="inline-flex items-center gap-1 rounded-full bg-[#0E214B] px-3 py-1.5 text-sm font-bold text-white transition hover:bg-[#081631]"
+      >
+        Search Vrbo stays <ArrowRight class="h-3.5 w-3.5" />
+      </a>
     </div>
   </div>
 </template>
