@@ -15,18 +15,17 @@
 // downstream sub-id. The Airalo template is also documented at
 // https://support.travelpayouts.com/hc/en-us/articles/17131439719826-Data-from-Airalo
 //
-// Carrier / network / starting price were checked 2026-12-24 on official
-// provider pages only:
+// Carrier / network were checked live 2026-12-25 on official provider
+// pages only (starting prices checked 2026-12-24):
 //   Airalo: https://www.airalo.com/<country>-esim?currency=USD
-//     (carrier + "from $X USD" in the page title/body; network generation
-//     is not stated on those pages, so it is recorded as "Not stated"
-//     rather than inferred. Colombia's page names no carrier either.)
-//   Saily: https://saily.com/esim-<country>/ (starting price; 4G/5G is
-//     stated only on the Costa Rica and Mexico pages) and the official
-//     carrier list (updated December 2026)
-//     https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country
-//     (Costa Rica and Mexico are absent from that list: carrier
-//     "Not stated".)
+//     ("Network" header / All-networks list above the packages, e.g.
+//     "Movistar 4G". Colombia names no underlying carrier, only
+//     "Airalo" 4G, so its carrier is left empty rather than invented.
+//     Mexico has two sections: an AT&T-headed section listing AT&T 5G,
+//     Movistar 5G, Telcel 4G, Altán Redes 4G, and a separate
+//     Movistar-headed section at 4G.)
+//   Saily: https://saily.com/esim-<country>/ (partner-network badges
+//     with carrier + generation).
 // Prices are starting prices as shown on that date and will drift; the
 // destination pages show current pricing.
 
@@ -34,9 +33,9 @@ export const TRAVELPAYOUTS_MARKER = '829327'
 const TRAVELPAYOUTS_TRS = '624489'
 
 export interface EsimProviderInfo {
-  /** Local carrier(s) as stated by the provider, or 'Not stated'. */
+  /** Local carrier(s) as stated by the provider; '' if none named. */
   carrier: string
-  /** Network generation as stated by the provider, or 'Not stated'. */
+  /** Network generation(s), in the same order as carrier. */
   network: string
   /** Starting price in USD as shown on the official country page. */
   startingPriceUsd: number
@@ -51,115 +50,105 @@ export interface CountryEsim {
   saily: EsimProviderInfo
 }
 
-const SAILY_CARRIER_SOURCE =
-  'https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country'
-
-const airalo = (slug: string, carrier: string, startingPriceUsd: number): EsimProviderInfo => ({
+const airalo = (slug: string, carrier: string, network: string, startingPriceUsd: number): EsimProviderInfo => ({
   carrier,
-  network: 'Not stated',
+  network,
   startingPriceUsd,
   sourceUrl: `https://www.airalo.com/${slug}-esim?currency=USD`
 })
 
-const saily = (
-  slug: string,
-  carrier: string,
-  startingPriceUsd: number,
-  network = 'Not stated'
-): EsimProviderInfo => ({
+const saily = (slug: string, carrier: string, network: string, startingPriceUsd: number): EsimProviderInfo => ({
   carrier,
   network,
   startingPriceUsd,
-  // Carrier comes from Saily's official carrier list; price/network from
-  // the country page. Both are cited in the header comment above.
-  sourceUrl: carrier === 'Not stated' ? `https://saily.com/esim-${slug}/` : SAILY_CARRIER_SOURCE
+  sourceUrl: `https://saily.com/esim-${slug}/`
 })
 
 export const countryEsim: Record<string, CountryEsim> = {
   Argentina: {
     country: 'Argentina', slug: 'argentina',
-    airalo: airalo('argentina', 'Movistar', 5.0),
-    saily: saily('argentina', 'Claro, Movistar', 5.29)
+    airalo: airalo('argentina', 'Movistar', '4G', 5.0),
+    saily: saily('argentina', 'Claro, Movistar', '4G, 4G', 5.29)
   },
   Bolivia: {
     country: 'Bolivia', slug: 'bolivia',
-    airalo: airalo('bolivia', 'Nuevatel', 7.5),
-    saily: saily('bolivia', 'Tigo', 7.99)
+    airalo: airalo('bolivia', 'Nuevatel, tigo, Entel', 'LTE, LTE, 3G', 7.5),
+    saily: saily('bolivia', 'Tigo', '4G', 7.99)
   },
   Brazil: {
     country: 'Brazil', slug: 'brazil',
-    airalo: airalo('brazil', 'Vivo', 4.0),
-    saily: saily('brazil', 'TIM, Vivo', 3.99)
+    airalo: airalo('brazil', 'Vivo', '5G', 4.0),
+    saily: saily('brazil', 'TIM, Vivo', '5G, 5G', 3.99)
   },
   Chile: {
     country: 'Chile', slug: 'chile',
-    airalo: airalo('chile', 'Movistar', 4.5),
-    saily: saily('chile', 'Entel, Movistar', 4.99)
+    airalo: airalo('chile', 'Movistar, WOM', '4G, 5G', 4.5),
+    saily: saily('chile', 'Entel, Movistar', '5G, 4G', 4.99)
   },
   Colombia: {
     country: 'Colombia', slug: 'colombia',
-    airalo: airalo('colombia', 'Not stated', 4.5),
-    saily: saily('colombia', 'Movistar, Tigo', 4.99)
+    airalo: airalo('colombia', '', '4G', 4.5),
+    saily: saily('colombia', 'Movistar, Tigo', '5G, 5G', 4.99)
   },
   'Costa Rica': {
     country: 'Costa Rica', slug: 'costa-rica',
-    airalo: airalo('costa-rica', 'Liberty', 7.5),
-    saily: saily('costa-rica', 'Not stated', 5.99, '4G/5G')
+    airalo: airalo('costa-rica', 'Liberty', '4G', 7.5),
+    saily: saily('costa-rica', 'LIBERTY, Claro', '5G, 4G', 5.99)
   },
   Ecuador: {
     country: 'Ecuador', slug: 'ecuador',
-    airalo: airalo('ecuador', 'Otecel', 5.0),
-    saily: saily('ecuador', 'Movistar', 5.99)
+    airalo: airalo('ecuador', 'Otecel', 'LTE', 5.0),
+    saily: saily('ecuador', 'Movistar', '4G', 5.99)
   },
   'El Salvador': {
     country: 'El Salvador', slug: 'el-salvador',
-    airalo: airalo('el-salvador', 'Movistar', 5.5),
-    saily: saily('el-salvador', 'Digicel, Tigo', 5.99)
+    airalo: airalo('el-salvador', 'Movistar', '4G', 5.5),
+    saily: saily('el-salvador', 'Digicel, Tigo', '4G, 4G', 5.99)
   },
   Guatemala: {
     country: 'Guatemala', slug: 'guatemala',
-    airalo: airalo('guatemala', 'Tigo', 5.0),
-    saily: saily('guatemala', 'Tigo', 5.99)
+    airalo: airalo('guatemala', 'Tigo, Claro', '5G, 4G', 5.0),
+    saily: saily('guatemala', 'Tigo', '5G', 5.99)
   },
   Honduras: {
     country: 'Honduras', slug: 'honduras',
-    airalo: airalo('honduras', 'Celtel', 4.5),
-    saily: saily('honduras', 'Tigo', 6.29)
+    airalo: airalo('honduras', 'Celtel', '4G', 4.5),
+    saily: saily('honduras', 'Tigo', '4G', 6.29)
   },
   Mexico: {
     country: 'Mexico', slug: 'mexico',
-    airalo: airalo('mexico', 'AT&T, Movistar', 4.0),
-    saily: saily('mexico', 'Not stated', 3.99, '4G/5G')
+    airalo: airalo('mexico', 'AT&T, Movistar, Telcel, Altán Redes', '5G, 5G/4G, 4G, 4G', 4.0),
+    saily: saily('mexico', 'AT&T, Movistar, Telcel, Altán Redes', '5G, 5G, 5G, 4G', 3.99)
   },
   Nicaragua: {
     country: 'Nicaragua', slug: 'nicaragua',
-    airalo: airalo('nicaragua', 'Claro', 6.0),
-    saily: saily('nicaragua', 'Tigo', 5.99)
+    airalo: airalo('nicaragua', 'Claro, Tigo', '4G, 4G', 6.0),
+    saily: saily('nicaragua', 'Tigo', '4G', 5.99)
   },
   Panama: {
     country: 'Panama', slug: 'panama',
-    airalo: airalo('panama', '+Movil - C&W PAN', 7.0),
-    saily: saily('panama', 'Cable & Wireless, Tigo', 6.99)
+    airalo: airalo('panama', '+Movil - C&W PAN', '4G', 7.0),
+    saily: saily('panama', 'Cable & Wireless, Tigo', '5G, 4G', 6.99)
   },
   Paraguay: {
     country: 'Paraguay', slug: 'paraguay',
-    airalo: airalo('paraguay', 'Tigo', 5.5),
-    saily: saily('paraguay', 'Claro, Tigo', 7.49)
+    airalo: airalo('paraguay', 'Tigo, Claro', '4G, 4G', 5.5),
+    saily: saily('paraguay', 'Claro, Tigo', '4G, 4G', 7.49)
   },
   Peru: {
     country: 'Peru', slug: 'peru',
-    airalo: airalo('peru', 'Movistar', 4.5),
-    saily: saily('peru', 'Entel, Integra Technologies Group', 3.99)
+    airalo: airalo('peru', 'Movistar', '4G', 4.5),
+    saily: saily('peru', 'Entel, Integra Technologies Group', '5G, 5G', 3.99)
   },
   Uruguay: {
     country: 'Uruguay', slug: 'uruguay',
-    airalo: airalo('uruguay', 'Movistar', 7.0),
-    saily: saily('uruguay', 'Movistar', 5.99)
+    airalo: airalo('uruguay', 'Movistar', '4G', 7.0),
+    saily: saily('uruguay', 'Movistar', '4G', 5.99)
   },
   Venezuela: {
     country: 'Venezuela', slug: 'venezuela',
-    airalo: airalo('venezuela', 'Telefonica Moviles Venezuela', 6.5),
-    saily: saily('venezuela', 'Digitel, Movistar', 8.49)
+    airalo: airalo('venezuela', 'Telefonica Moviles Venezuela', 'LTE', 6.5),
+    saily: saily('venezuela', 'Digitel, Movistar', '4G, 3G', 8.49)
   }
 }
 
