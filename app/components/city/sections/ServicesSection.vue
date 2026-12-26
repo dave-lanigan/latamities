@@ -4,9 +4,16 @@ import { providerBrand, providerLogos } from '~~/data/provider-logos'
 
 defineProps<{ vm: CityViewModel }>()
 
+// Clear chip: white background, brand-colored border. Text in the brand
+// color, except light brands (yellow/lime) where dark text stays readable.
+const lightBrands = new Set(['99', '99food', 'keeta', 'indrive'])
 const chipStyle = (id: string) => {
   const brand = providerBrand[id] ?? { bg: '#0f172a', fg: '#ffffff' }
-  return { backgroundColor: brand.bg, color: brand.fg }
+  return {
+    backgroundColor: 'transparent',
+    border: `2px solid ${brand.bg}`,
+    color: lightBrands.has(id) ? '#111111' : brand.bg
+  }
 }
 </script>
 
