@@ -21,7 +21,7 @@ export function getCityPageMeta(city: CityProfile, siteUrl: string): CityPageMet
     title: `${city.name} for Digital Nomads: Cost, Housing, Internet & Weather`,
     description,
     canonical: `${baseUrl}/city/${city.id}`,
-    ogImage: `${baseUrl}/icon.svg`
+    ogImage: `${baseUrl}/og-image.png`
   }
 }
 

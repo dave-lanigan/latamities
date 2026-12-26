@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import CityExplorer from '~/components/CityExplorer.vue'
+import { useSiteUrl } from '~/composables/useSiteUrl'
 import { findCityBySlug, getCityPageMeta } from '~~/data/city-pages'
 
 const route = useRoute()
@@ -7,13 +8,7 @@ const slug = String(route.params.slug)
 const city = findCityBySlug(slug)
 if (!city) throw createError({ statusCode: 404, statusMessage: 'City not found' })
 
-const config = useRuntimeConfig()
-const requestUrl = useRequestURL()
-const configuredSiteUrl = String(config.public.siteUrl || '')
-const siteUrl = configuredSiteUrl && configuredSiteUrl !== 'http://localhost:3000'
-  ? configuredSiteUrl
-  : requestUrl.origin
-const meta = getCityPageMeta(city, siteUrl)
+const meta = getCityPageMeta(city, useSiteUrl())
 
 useSeoMeta({
   title: meta.title,
@@ -22,15 +17,19 @@ useSeoMeta({
   ogDescription: meta.description,
   ogType: 'website',
   ogUrl: meta.canonical,
-  twitterCard: 'summary',
+  ogImage: meta.ogImage,
+  ogImageWidth: 1200,
+  ogImageHeight: 630,
+  ogImageAlt: 'LatAmities: map-first city guides for remote workers in Latin America',
+  twitterCard: 'summary_large_image',
   twitterTitle: meta.title,
-  twitterDescription: meta.description
+  twitterDescription: meta.description,
+  twitterImage: meta.ogImage
 })
 
 useHead({
   link: [
-    { rel: 'canonical', href: meta.canonical },
-    { rel: 'icon', type: 'image/svg+xml', href: '/icon.svg' }
+    { rel: 'canonical', href: meta.canonical }
   ],
   script: [{
     type: 'application/ld+json',

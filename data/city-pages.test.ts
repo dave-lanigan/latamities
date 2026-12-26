@@ -16,6 +16,6 @@ test('builds stable Lima SEO metadata', () => {
     title: 'Lima for Digital Nomads: Cost, Housing, Internet & Weather',
     canonical: 'https://latamities.com/city/lima',
     description: expect.stringContaining('Lima'),
-    ogImage: 'https://latamities.com/icon.svg'
+    ogImage: 'https://latamities.com/og-image.png'
   })
 })

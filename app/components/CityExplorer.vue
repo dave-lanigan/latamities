@@ -1,9 +1,11 @@
 <script setup lang="ts">
+import AppLogo from '~/components/brand/AppLogo.vue'
 import CityProfileTemplate from '~/components/city/CityProfileTemplate.vue'
 import CityPreviewBubble from '~/components/explorer/CityPreviewBubble.vue'
 import CountriesDrawer from '~/components/explorer/CountriesDrawer.vue'
 import ExplorerControls from '~/components/explorer/ExplorerControls.vue'
 import { useCityViewModel } from '~/composables/useCityViewModel'
+import { useSiteUrl } from '~/composables/useSiteUrl'
 import { useUnits } from '~/composables/useUnits'
 import cityProfiles, { type CityProfile } from '~~/data/city-profiles'
 
@@ -167,10 +169,21 @@ watch(filteredCities, (cities) => {
 })
 
 if (!props.initialCitySlug) {
-  useHead({
-    title: 'Latamities',
-    meta: [{ name: 'description', content: 'Map-first city profiles for remote workers in Latin America.' }],
-    link: [{ rel: 'icon', type: 'image/svg+xml', href: '/icon.svg' }]
+  const title = 'Latamities'
+  const description = 'Map-first city profiles for remote workers in Latin America.'
+  const ogImage = `${useSiteUrl().replace(/\/$/, '')}/og-image.png`
+  useSeoMeta({
+    title,
+    description,
+    ogTitle: title,
+    ogDescription: description,
+    ogType: 'website',
+    ogImage,
+    ogImageWidth: 1200,
+    ogImageHeight: 630,
+    ogImageAlt: 'LatAmities: map-first city guides for remote workers in Latin America',
+    twitterCard: 'summary_large_image',
+    twitterImage: ogImage
   })
 }
 </script>
@@ -182,11 +195,10 @@ if (!props.initialCitySlug) {
       <button
         type="button"
         aria-label="LatAmities home"
-        class="flex cursor-pointer items-center gap-2 rounded-2xl bg-white/80 px-4 py-2 shadow-[0_4px_20px_rgba(15,23,42,0.15)] backdrop-blur"
+        class="flex cursor-pointer items-center rounded-2xl bg-white/80 px-4 py-2 shadow-[0_4px_20px_rgba(15,23,42,0.15)] backdrop-blur"
         @click="resetHome"
       >
-        <img src="/icon.svg" alt="" width="40" height="40" class="h-10 w-10" />
-        <span class="text-lg font-bold tracking-tight text-slate-800">LatAmities</span>
+        <AppLogo :mark-height="27" :text-height="17" />
       </button>
     </div>
 

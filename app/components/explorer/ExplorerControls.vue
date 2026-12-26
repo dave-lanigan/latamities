@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { Filter, Info, Sun, Users } from 'lucide-vue-next'
+import AppLogo from '~/components/brand/AppLogo.vue'
 import { CITY_INDICATOR_THRESHOLDS } from '~/composables/useCityIndicators'
 import { useUnits } from '~/composables/useUnits'
 
@@ -43,13 +44,13 @@ const {
         leave-from-class="translate-y-0 opacity-100"
         leave-to-class="-translate-y-1 opacity-0"
       >
-        <div v-if="isInfoOpen" class="absolute right-0 mt-2 w-64 space-y-3 rounded-2xl bg-white px-5 py-4 shadow-[0_4px_20px_rgba(15,23,42,0.18)]">
-          <div>
-            <p class="text-sm font-extrabold text-slate-900">LatAmities</p>
-            <p class="mt-1 text-xs leading-5 text-slate-500">
-              A map-first guide to Latin American cities for remote workers and digital nomads. Data covers climate, cost of living, internet, and travel logistics.
-            </p>
+        <div v-if="isInfoOpen" class="absolute right-0 mt-2 w-64 space-y-3 overflow-hidden rounded-2xl bg-white px-5 pb-4 shadow-[0_4px_20px_rgba(15,23,42,0.18)]">
+          <div class="-mx-5 bg-slate-900 bg-[radial-gradient(circle_at_0%_0%,rgba(20,184,166,0.28),transparent_65%)] px-5 py-4">
+            <AppLogo tone="dark" :mark-height="24" :text-height="15" />
           </div>
+          <p class="text-xs leading-5 text-slate-500">
+            A map-first guide to Latin American cities for remote workers and digital nomads. Data covers climate, cost of living, internet, and travel logistics.
+          </p>
           <div class="h-px bg-slate-100" />
           <div class="space-y-2">
             <p class="text-[10px] font-bold uppercase tracking-wide text-slate-400">City indicators</p>

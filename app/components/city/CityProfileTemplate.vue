@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { X } from 'lucide-vue-next'
+import AppLogo from '~/components/brand/AppLogo.vue'
 import Accordion from '~/components/ui/Accordion.vue'
 import CityLocalTime from '~/components/city/shared/CityLocalTime.vue'
 import { CITY_SECTIONS } from '~/components/city/section-registry'
@@ -23,8 +24,8 @@ const visibleSections = computed(() =>
     <div class="sticky top-0 z-10 bg-gradient-to-r from-lagoon-700 to-slate-800 px-6 py-5">
       <div class="flex items-center justify-between">
         <div>
-          <p class="text-xs font-bold uppercase tracking-[0.2em] text-teal-300">Profile</p>
-          <h2 class="mt-0.5 text-2xl font-extrabold text-white">
+          <AppLogo tone="dark" :mark-height="0" :text-height="13" />
+          <h2 class="mt-2 text-2xl font-extrabold text-white">
             {{ vm.city.name }}, {{ vm.city.country }}
           </h2>
           <p class="mt-1 text-sm italic text-teal-200/80">{{ vm.city.details.tagline }}</p>
