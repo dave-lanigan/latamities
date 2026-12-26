@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { X } from 'lucide-vue-next'
 import Accordion from '~/components/ui/Accordion.vue'
+import CityLocalTime from '~/components/city/shared/CityLocalTime.vue'
 import { CITY_SECTIONS } from '~/components/city/section-registry'
 import type { CityViewModel } from '~~/data/city-view-model'
 
@@ -27,6 +28,7 @@ const visibleSections = computed(() =>
             {{ vm.city.name }}, {{ vm.city.country }}
           </h2>
           <p class="mt-1 text-sm italic text-teal-200/80">{{ vm.city.details.tagline }}</p>
+          <CityLocalTime :timezone="vm.city.timezone" />
         </div>
         <button
           type="button"

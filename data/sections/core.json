@@ -3,6 +3,7 @@
     "id": "guadalajara",
     "name": "Guadalajara",
     "country": "Mexico",
+    "timezone": "America/Mexico_City",
     "coordinates": [
       -103.3475,
       20.6767
@@ -16,6 +17,7 @@
     "id": "buenos-aires",
     "name": "Buenos Aires",
     "country": "Argentina",
+    "timezone": "America/Argentina/Buenos_Aires",
     "coordinates": [
       -58.3816,
       -34.6037
@@ -29,6 +31,7 @@
     "id": "santiago",
     "name": "Santiago",
     "country": "Chile",
+    "timezone": "America/Santiago",
     "coordinates": [
       -70.6693,
       -33.4489
@@ -42,6 +45,7 @@
     "id": "lima",
     "name": "Lima",
     "country": "Peru",
+    "timezone": "America/Lima",
     "coordinates": [
       -77.0428,
       -12.0464
@@ -55,6 +59,7 @@
     "id": "bogota",
     "name": "Bogotá",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -74.0721,
       4.711
@@ -68,6 +73,7 @@
     "id": "mexico-city",
     "name": "Mexico City",
     "country": "Mexico",
+    "timezone": "America/Mexico_City",
     "coordinates": [
       -99.1332,
       19.4326
@@ -81,6 +87,7 @@
     "id": "medellin",
     "name": "Medellín",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -75.59056,
       6.23083
@@ -94,6 +101,7 @@
     "id": "cali",
     "name": "Cali",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -76.52222,
       3.42056
@@ -107,6 +115,7 @@
     "id": "rio-de-janeiro",
     "name": "Rio de Janeiro",
     "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
     "coordinates": [
       -43.2056,
       -22.9111
@@ -120,6 +129,7 @@
     "id": "barranquilla",
     "name": "Barranquilla",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -74.8069,
       10.9685
@@ -133,6 +143,7 @@
     "id": "sao-paulo",
     "name": "São Paulo",
     "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
     "coordinates": [
       -46.6333,
       -23.5505
@@ -146,6 +157,7 @@
     "id": "curitiba",
     "name": "Curitiba",
     "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
     "coordinates": [
       -49.2733,
       -25.4284
@@ -159,6 +171,7 @@
     "id": "caracas",
     "name": "Caracas",
     "country": "Venezuela",
+    "timezone": "America/Caracas",
     "coordinates": [
       -66.91444,
       10.50611
@@ -172,6 +185,7 @@
     "id": "quito",
     "name": "Quito",
     "country": "Ecuador",
+    "timezone": "America/Guayaquil",
     "coordinates": [
       -78.5125,
       -0.22
@@ -185,6 +199,7 @@
     "id": "montevideo",
     "name": "Montevideo",
     "country": "Uruguay",
+    "timezone": "America/Montevideo",
     "coordinates": [
       -56.1645,
       -34.9011
@@ -198,6 +213,7 @@
     "id": "asuncion",
     "name": "Asunción",
     "country": "Paraguay",
+    "timezone": "America/Asuncion",
     "coordinates": [
       -57.6344,
       -25.28
@@ -211,6 +227,7 @@
     "id": "la-paz",
     "name": "La Paz",
     "country": "Bolivia",
+    "timezone": "America/La_Paz",
     "coordinates": [
       -68.1193,
       -16.4897
@@ -224,6 +241,7 @@
     "id": "santa-cruz-de-la-sierra",
     "name": "Santa Cruz de la Sierra",
     "country": "Bolivia",
+    "timezone": "America/La_Paz",
     "coordinates": [
       -63.1812,
       -17.7833
@@ -237,6 +255,7 @@
     "id": "cochabamba",
     "name": "Cochabamba",
     "country": "Bolivia",
+    "timezone": "America/La_Paz",
     "coordinates": [
       -66.1568,
       -17.3895
@@ -250,6 +269,7 @@
     "id": "san-salvador",
     "name": "San Salvador",
     "country": "El Salvador",
+    "timezone": "America/El_Salvador",
     "coordinates": [
       -89.2182,
       13.6929
@@ -263,6 +283,7 @@
     "id": "cuenca",
     "name": "Cuenca",
     "country": "Ecuador",
+    "timezone": "America/Guayaquil",
     "coordinates": [
       -79.0045,
       -2.8974
@@ -276,6 +297,7 @@
     "id": "arequipa",
     "name": "Arequipa",
     "country": "Peru",
+    "timezone": "America/Lima",
     "coordinates": [
       -71.5375,
       -16.3988
@@ -289,6 +311,7 @@
     "id": "puebla",
     "name": "Puebla",
     "country": "Mexico",
+    "timezone": "America/Mexico_City",
     "coordinates": [
       -98.183,
       19.033
@@ -302,6 +325,7 @@
     "id": "salvador",
     "name": "Salvador",
     "country": "Brazil",
+    "timezone": "America/Bahia",
     "coordinates": [
       -38.5014,
       -12.9714
@@ -315,6 +339,7 @@
     "id": "cartagena",
     "name": "Cartagena",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -75.5136,
       10.3997
@@ -328,6 +353,7 @@
     "id": "cusco",
     "name": "Cusco",
     "country": "Peru",
+    "timezone": "America/Lima",
     "coordinates": [
       -71.9675,
       -13.5266
@@ -341,6 +367,7 @@
     "id": "trujillo",
     "name": "Trujillo",
     "country": "Peru",
+    "timezone": "America/Lima",
     "coordinates": [
       -79.0291,
       -8.112
@@ -354,6 +381,7 @@
     "id": "bucaramanga",
     "name": "Bucaramanga",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -73.1198,
       7.1194
@@ -367,6 +395,7 @@
     "id": "pereira",
     "name": "Pereira",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -75.6921,
       4.8133
@@ -380,6 +409,7 @@
     "id": "san-jose",
     "name": "San José",
     "country": "Costa Rica",
+    "timezone": "America/Costa_Rica",
     "coordinates": [
       -84.0907,
       9.9281
@@ -393,6 +423,7 @@
     "id": "cordoba",
     "name": "Córdoba",
     "country": "Argentina",
+    "timezone": "America/Argentina/Cordoba",
     "coordinates": [
       -64.1888,
       -31.4201
@@ -406,6 +437,7 @@
     "id": "manaus",
     "name": "Manaus",
     "country": "Brazil",
+    "timezone": "America/Manaus",
     "coordinates": [
       -60.0212,
       -3.1019
@@ -419,6 +451,7 @@
     "id": "belo-horizonte",
     "name": "Belo Horizonte",
     "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
     "coordinates": [
       -43.9378,
       -19.9208
@@ -432,6 +465,7 @@
     "id": "florianopolis",
     "name": "Florianópolis",
     "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
     "coordinates": [
       -48.5482,
       -27.5954
@@ -445,6 +479,7 @@
     "id": "fortaleza",
     "name": "Fortaleza",
     "country": "Brazil",
+    "timezone": "America/Fortaleza",
     "coordinates": [
       -38.5247,
       -3.7172
@@ -458,6 +493,7 @@
     "id": "recife",
     "name": "Recife",
     "country": "Brazil",
+    "timezone": "America/Recife",
     "coordinates": [
       -34.8811,
       -8.0539
@@ -471,6 +507,7 @@
     "id": "merida",
     "name": "Mérida",
     "country": "Mexico",
+    "timezone": "America/Merida",
     "coordinates": [
       -89.6228,
       20.9674
@@ -484,6 +521,7 @@
     "id": "leon",
     "name": "León",
     "country": "Mexico",
+    "timezone": "America/Mexico_City",
     "coordinates": [
       -101.6832,
       21.1167
@@ -497,6 +535,7 @@
     "id": "tegucigalpa",
     "name": "Tegucigalpa",
     "country": "Honduras",
+    "timezone": "America/Tegucigalpa",
     "coordinates": [
       -87.2068,
       14.0818
@@ -510,6 +549,7 @@
     "id": "guatemala-city",
     "name": "Guatemala City",
     "country": "Guatemala",
+    "timezone": "America/Guatemala",
     "coordinates": [
       -90.5133,
       14.6349
@@ -523,6 +563,7 @@
     "id": "managua",
     "name": "Managua",
     "country": "Nicaragua",
+    "timezone": "America/Managua",
     "coordinates": [
       -86.2906,
       12.1364
@@ -536,6 +577,7 @@
     "id": "san-pedro-sula",
     "name": "San Pedro Sula",
     "country": "Honduras",
+    "timezone": "America/Tegucigalpa",
     "coordinates": [
       -88.0251,
       15.504
@@ -549,6 +591,7 @@
     "id": "valparaiso",
     "name": "Valparaíso",
     "country": "Chile",
+    "timezone": "America/Santiago",
     "coordinates": [
       -71.6273,
       -33.0472
@@ -562,6 +605,7 @@
     "id": "concepcion",
     "name": "Concepción",
     "country": "Chile",
+    "timezone": "America/Santiago",
     "coordinates": [
       -73.0498,
       -36.827
@@ -575,6 +619,7 @@
     "id": "mendoza",
     "name": "Mendoza",
     "country": "Argentina",
+    "timezone": "America/Argentina/Mendoza",
     "coordinates": [
       -68.8458,
       -32.8895
@@ -588,6 +633,7 @@
     "id": "porto-alegre",
     "name": "Porto Alegre",
     "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
     "coordinates": [
       -51.2177,
       -30.0346
@@ -601,6 +647,7 @@
     "id": "panama-city",
     "name": "Panama City",
     "country": "Panama",
+    "timezone": "America/Panama",
     "coordinates": [
       -79.5197,
       8.9936
@@ -614,6 +661,7 @@
     "id": "sucre",
     "name": "Sucre",
     "country": "Bolivia",
+    "timezone": "America/La_Paz",
     "coordinates": [
       -65.2627,
       -19.0196
@@ -627,6 +675,7 @@
     "id": "ibague",
     "name": "Ibagué",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -75.2321,
       4.4389
@@ -640,6 +689,7 @@
     "id": "santa-marta",
     "name": "Santa Marta",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -74.1994,
       11.2408
@@ -653,6 +703,7 @@
     "id": "chiclayo",
     "name": "Chiclayo",
     "country": "Peru",
+    "timezone": "America/Lima",
     "coordinates": [
       -79.8387,
       -6.7716
@@ -666,6 +717,7 @@
     "id": "piura",
     "name": "Piura",
     "country": "Peru",
+    "timezone": "America/Lima",
     "coordinates": [
       -80.6267,
       -5.1971
@@ -679,6 +731,7 @@
     "id": "iquitos",
     "name": "Iquitos",
     "country": "Peru",
+    "timezone": "America/Lima",
     "coordinates": [
       -73.25,
       -3.75
@@ -692,6 +745,7 @@
     "id": "chimbote",
     "name": "Chimbote",
     "country": "Peru",
+    "timezone": "America/Lima",
     "coordinates": [
       -78.5936,
       -9.1412
@@ -705,6 +759,7 @@
     "id": "guayaquil",
     "name": "Guayaquil",
     "country": "Ecuador",
+    "timezone": "America/Guayaquil",
     "coordinates": [
       -79.8711,
       -2.1894
@@ -718,6 +773,7 @@
     "id": "santo-domingo",
     "name": "Santo Domingo",
     "country": "Ecuador",
+    "timezone": "America/Guayaquil",
     "coordinates": [
       -79.1721,
       -0.2482
@@ -731,6 +787,7 @@
     "id": "manta",
     "name": "Manta",
     "country": "Ecuador",
+    "timezone": "America/Guayaquil",
     "coordinates": [
       -80.7321,
       -0.9535
@@ -744,6 +801,7 @@
     "id": "cucuta",
     "name": "Cúcuta",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -72.5089,
       7.8836
@@ -757,6 +815,7 @@
     "id": "manizales",
     "name": "Manizales",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -75.4973,
       5.0688
@@ -770,6 +829,7 @@
     "id": "villavicencio",
     "name": "Villavicencio",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -73.6347,
       4.1431
@@ -783,6 +843,7 @@
     "id": "pasto",
     "name": "Pasto",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -77.2767,
       1.2136
@@ -796,6 +857,7 @@
     "id": "monteria",
     "name": "Montería",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -75.8863,
       8.759
@@ -809,6 +871,7 @@
     "id": "valledupar",
     "name": "Valledupar",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -73.2553,
       10.473
@@ -822,6 +885,7 @@
     "id": "armenia",
     "name": "Armenia",
     "country": "Colombia",
+    "timezone": "America/Bogota",
     "coordinates": [
       -75.6867,
       4.5345
@@ -835,6 +899,7 @@
     "id": "oaxaca",
     "name": "Oaxaca",
     "country": "Mexico",
+    "timezone": "America/Mexico_City",
     "coordinates": [
       -96.7253,
       17.0606
@@ -848,6 +913,7 @@
     "id": "monterrey",
     "name": "Monterrey",
     "country": "Mexico",
+    "timezone": "America/Monterrey",
     "coordinates": [
       -100.3161,
       25.6866
@@ -861,6 +927,7 @@
     "id": "puerto-vallarta",
     "name": "Puerto Vallarta",
     "country": "Mexico",
+    "timezone": "America/Mexico_City",
     "coordinates": [
       -105.2302,
       20.6534
@@ -874,6 +941,7 @@
     "id": "mazatlan",
     "name": "Mazatlan",
     "country": "Mexico",
+    "timezone": "America/Mazatlan",
     "coordinates": [
       -106.417,
       23.217
@@ -887,6 +955,7 @@
     "id": "veracruz",
     "name": "Veracruz",
     "country": "Mexico",
+    "timezone": "America/Mexico_City",
     "coordinates": [
       -96.15333,
       19.19028
@@ -900,6 +969,7 @@
     "id": "belem",
     "name": "Belém",
     "country": "Brazil",
+    "timezone": "America/Belem",
     "coordinates": [
       -48.4902,
       -1.4558
@@ -913,6 +983,7 @@
     "id": "vitoria",
     "name": "Vitória",
     "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
     "coordinates": [
       -40.3378,
       -20.3155
@@ -926,6 +997,7 @@
     "id": "joao-pessoa",
     "name": "João Pessoa",
     "country": "Brazil",
+    "timezone": "America/Fortaleza",
     "coordinates": [
       -34.877,
       -7.115
@@ -939,6 +1011,7 @@
     "id": "oruro",
     "name": "Oruro",
     "country": "Bolivia",
+    "timezone": "America/La_Paz",
     "coordinates": [
       -67.1278,
       -17.9829

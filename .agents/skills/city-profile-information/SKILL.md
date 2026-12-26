@@ -93,6 +93,7 @@ Optional monetization fields in `stays.json`:
        "id": "bariloche",
        "name": "Bariloche",
        "country": "Argentina",
+       "timezone": "America/Argentina/Cordoba",
        "coordinates": [-71.3103, -41.1335],
        "populationMetro": "150K",
        "altitudeM": 893,
