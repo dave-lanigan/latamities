@@ -192,8 +192,15 @@ const withMarker = (url: string): string => {
  * 1. Exact cached ticket (`link` from the API) when we have a fare.
  * 2. Search-results page for origin -> destination on the fare's date.
  * 3. Pre-filled search form for origin -> destination (visitor picks dates).
- * 4. Plain Aviasales homepage with marker when no origin is known yet
- *    (Aviasales params cannot pre-fill a destination on its own).
+ * 4. No origin known yet (geolocation denied / not near a LatAmities
+ *    city): dated destination segment `params=DDMM<DEST>1`, so the
+ *    button still deep-links toward this city ~2 weeks out instead of
+ *    dumping the visitor on the generic Aviasales homepage. The
+ *    documented params grammar is [origin][DDMM][destination]; with
+ *    the origin omitted Aviasales pre-fills destination + date and
+ *    lets the visitor add their departure city.
+ * 5. Plain Aviasales homepage with marker only when neither origin
+ *    nor a dated destination is known.
  * One adult, economy, per the documented params format.
  */
 export const buildAviasalesHref = (input: {
@@ -217,6 +224,15 @@ export const buildAviasalesHref = (input: {
       return withMarker(`${AVIASALES_BASE}/search/${origin}${dd}${mm}${destination}1`)
     }
     return withMarker(`${AVIASALES_BASE}/?params=${origin}${destination}1`)
+  }
+
+  if (isIataCode(destination)) {
+    const departure = input.departureAt ? new Date(input.departureAt) : null
+    if (departure && Number.isFinite(departure.getTime())) {
+      const dd = String(departure.getUTCDate()).padStart(2, '0')
+      const mm = String(departure.getUTCMonth() + 1).padStart(2, '0')
+      return withMarker(`${AVIASALES_BASE}/?params=${dd}${mm}${destination}1`)
+    }
   }
 
   return withMarker(`${AVIASALES_BASE}/`)

@@ -112,6 +112,15 @@ describe('buildAviasalesHref', () => {
       .toContain('/?params=JFKLIM1')
   })
 
+  test('deep-links to the destination with a date when no origin is known', () => {
+    expect(buildAviasalesHref({ destination: 'LIM', departureAt: '2027-01-08' }))
+      .toBe(`https://www.aviasales.com/?params=0801LIM1&marker=${TRAVELPAYOUTS_MARKER}&sub_id=latamities-flight-card`)
+    // No date either: plain tracked homepage, never a bare destination
+    // code (that would parse as a departure city).
+    expect(buildAviasalesHref({ destination: 'LIM' }))
+      .toBe(`https://www.aviasales.com/?marker=${TRAVELPAYOUTS_MARKER}&sub_id=latamities-flight-card`)
+  })
+
   test('rejects non-Aviasales ticket links', () => {
     expect(buildAviasalesHref({ origin: 'JFK', destination: 'LIM', ticketLink: 'https://evil.example/x' }))
       .toContain('/?params=JFKLIM1')
