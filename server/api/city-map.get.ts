@@ -1,4 +1,5 @@
 import { getCityMap } from '../utils/city-map'
+import { loadNeighborhoodBoundary } from '../utils/neighborhood-boundaries'
 
 export default defineEventHandler(async (event) => {
   const query = getQuery(event)
@@ -10,7 +11,7 @@ export default defineEventHandler(async (event) => {
     throw createError({ statusCode: 400, statusMessage: 'City is required.' })
   }
 
-  const cityMap = await getCityMap(city, width, height)
+  const cityMap = getCityMap(city, width, height, await loadNeighborhoodBoundary(city))
 
   if (!cityMap) {
     throw createError({ statusCode: 404, statusMessage: 'City map not found.' })

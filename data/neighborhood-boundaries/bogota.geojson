@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chapinero Alto",
+        "category": "Tourist",
+        "boundary": "unavailable",
+        "reason": "Colloquial sector spanning several official barrios (Pardo Rubio, Bosque Calderón, …); no official Chapinero Alto boundary",
+        "marker-color": "#f59e0b"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.063245,
+          4.632324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parque 93",
+        "category": "Hip",
+        "boundary": "unavailable",
+        "reason": "Area named after the park; no official neighbourhood of that name",
+        "marker-color": "#f43f5e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.048287,
+          4.676768
+        ]
+      }
+    }
+  ]
+}

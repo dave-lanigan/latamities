@@ -6,11 +6,21 @@ export interface CityMapOverlay {
   y: number
 }
 
+export interface CityMapNeighborhood {
+  label: string
+  name: string
+  category: string
+  color: string
+  display: 'boundary' | 'pin' | 'none'
+}
+
 export interface CityMapResponse {
   image: string
   width: number
   height: number
   markers: CityMapOverlay[]
+  neighborhoods: CityMapNeighborhood[]
+  attribution?: string[]
 }
 
 export const NEIGHBORHOOD_CATEGORY_COLORS: Record<string, string> = {

@@ -27,8 +27,7 @@ Every city is identified by a **unique lowercase kebab-case slug** (`cityId`, e.
 | Activities (Running/Surfing/Golfing/Trekking) | `data/sections/activities.json` | Yes | `app/components/city/sections/ActivitiesSection.vue` |
 | Money & Exchange | `data/country-finance.ts` | Country-level (optional) | `app/components/city/sections/MoneySection.vue` |
 | Housing Prices (Airbnb) | `data/airbnb-snapshots/*.json` | Script-generated | `StaysSection.vue`, `CityPreviewBubble.vue` |
-| Neighborhood Polygons | `data/neighborhood-boundaries/<slug>.geojson` + `index.json` | When exact OSM polygon exists | `AboutSection.vue` via `/api/city-map` |
-| Fallback Neighborhood Pins | `data/neighborhood-markers.ts` | When OSM polygon unavailable | `AboutSection.vue` via `/api/city-map` |
+| Neighborhood Map (boundaries + pins) | `data/neighborhood-boundaries/<slug>.geojson` (one feature per listed neighborhood: verified OSM polygon, or Point pin with `reason`) | Yes (`cities:validate` enforces it) | `AboutSection.vue` via `/api/city-map` |
 
 The city template blueprint lives in `app/components/city/section-registry.ts` and is rendered by `app/components/city/CityProfileTemplate.vue`.
 
@@ -53,10 +52,11 @@ Define up to **3 labeled neighborhood categories** (omit a category if it genuin
 - `Residential: <Name>` (e.g., Quito → `Residential: La Carolina`, Lima → `Residential: San Isidro`)
 - `Hip: <Name>` (e.g., Quito → `Hip: La Floresta`, Lima → `Hip: Barranco`)
 
-For every listed neighborhood:
-1. Check OpenStreetMap for an exact boundary polygon (you can use `scripts/update-neighborhood-boundaries.mjs` or `scripts/fetch-osm-neighborhood-boundary.mjs`).
-2. Save valid polygons to `data/neighborhood-boundaries/<slug>.geojson` and register them in `data/neighborhood-boundaries/index.json` using the category colors (`Tourist: #f59e0b`, `Residential: #0f766e`, `Hip: #f43f5e`).
-3. **Never draw fake polygons.** If no exact OSM boundary polygon exists, omit the polygon and add fallback marker coordinates via `scripts/fetch-neighborhood-markers.mjs` / `data/neighborhood-markers.ts`; the UI automatically states that verified boundaries are unavailable.
+Every listed neighborhood must appear on the city map as either a colored boundary or a colored pin (colors come from the category: `Tourist #f59e0b`, `Residential #0f766e`, `Hip #f43f5e`):
+1. Run `env -u HTTPS_PROXY bun scripts/update-neighborhood-boundaries.mjs --city <slug>` (dry run), review the report, then add `--write`. It searches OpenStreetMap (Overpass), verifies candidates (name match, neighbourhood/administrative area, 0.05–60 km², ≤ 30 km from the city) and writes `data/neighborhood-boundaries/<slug>.geojson`.
+2. Review anything that fell back to a pin. If OSM maps the area under its official name (e.g. Recife Antigo = "Bairro do Recife") or as official sub-areas, force it with `--use "<slug>:<Name>=relation/123[,relation/456]"`; if the pin location is wrong, use `--pin "<slug>:<Name>=<lng>,<lat>"` and write a clear `reason`.
+3. **Never draw fake polygons** or substitute a hotel, park, plaza, sports facility, apartment complex or distant namesake. Streets, plazas and colloquial zones stay as pins.
+4. See `data/neighborhood-boundaries/README.md` for the rules and the generated coverage list (neighborhoods without a verified boundary).
 
 Optional monetization fields in `stays.json`:
 - `blurb`: custom editorial stay summary (falls back automatically if omitted)
@@ -155,8 +155,8 @@ Optional monetization fields in `stays.json`:
    - `data/sections/outdoors.json` (if outdoor guide is researched)
    - `data/sections/places.json` via `bun scripts/update-50-best.mjs --city <slug> --write`
 5. **Add sourced services** in `data/city-services.ts` (at least one verified ride-sharing or delivery provider).
-6. **Fetch OSM neighborhood boundaries / markers**:
-   - Run `bun scripts/update-neighborhood-boundaries.mjs --city <slug> --write` (or fetch via `scripts/fetch-osm-neighborhood-boundary.mjs`) and `bun scripts/fetch-neighborhood-markers.mjs` as needed.
+6. **Add neighborhood boundaries / pins**:
+   - Run `env -u HTTPS_PROXY bun scripts/update-neighborhood-boundaries.mjs --city <slug> --write`, then review pins as described in the Neighborhoods research rules.
 7. **Validate and test** (see Verification below).
 
 ---
@@ -165,7 +165,7 @@ Optional monetization fields in `stays.json`:
 
 Because each section lives in its own slug-keyed file, **only edit the relevant file**:
 - Internet speeds → `data/sections/internet.json`
-- Neighborhoods / buildings / Airbnb affiliate links → `data/sections/stays.json`
+- Neighborhoods / buildings / Airbnb affiliate links → `data/sections/stays.json` (after changing neighborhoods, rerun `bun scripts/update-neighborhood-boundaries.mjs --city <slug> --write`)
 - Airports / rideshare rules / IATA codes → `data/sections/airports.json`
 - Coworking & gyms → `data/sections/work.json`
 - Food & drink identity → `data/sections/food-and-drink.json`

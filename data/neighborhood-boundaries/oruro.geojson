@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Centro Histórico",
+        "category": "Tourist",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap or in public official data (OSM only has an unofficial 11-point sketch)",
+        "marker-color": "#f59e0b"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.114729,
+          -17.969568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barrio Jardín",
+        "category": "Residential",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap or in public official data",
+        "source": "https://www.openstreetmap.org/node/8433621831",
+        "marker-color": "#0f766e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.105151,
+          -17.955865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "El Socavón",
+        "category": "Hip",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap or in public official data",
+        "marker-color": "#f43f5e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.118996,
+          -17.967536
+        ]
+      }
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import { resolve } from 'path'
+import { fileURLToPath } from 'node:url'
 
 export default defineNuxtConfig({
   modules: [
@@ -26,6 +27,14 @@ export default defineNuxtConfig({
   },
   mapbox: {
     accessToken: process.env.NUXT_MAPBOX_TOKEN || ''
+  },
+  nitro: {
+    // Bundles neighborhood boundary GeoJSON into the server build; serverless functions cannot read data/ at runtime.
+    serverAssets: [{
+      baseName: 'neighborhood-boundaries',
+      dir: fileURLToPath(new URL('./data/neighborhood-boundaries', import.meta.url)),
+      pattern: '*.geojson'
+    }]
   },
   runtimeConfig: {
     public: {

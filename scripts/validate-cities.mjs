@@ -1,3 +1,4 @@
+import { existsSync, readFileSync } from 'node:fs'
 import { citySections } from '../data/sections/index.ts'
 import countryProfiles from '../data/country-profiles.ts'
 import { cityServiceCoverage } from '../data/city-services.ts'
@@ -93,12 +94,42 @@ for (const id of coreIds) {
   }
 }
 
+// Every listed neighborhood needs exactly one map feature: a boundary polygon or a pin (Point).
+const normalizeName = (value) => `${value ?? ''}`.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
+let boundaryCount = 0
+let pinCount = 0
+for (const id of coreIds) {
+  const path = new URL(`../data/neighborhood-boundaries/${id}.geojson`, import.meta.url)
+  if (!existsSync(path)) {
+    errors.push(`neighborhood-boundaries: missing ${id}.geojson (run bun scripts/update-neighborhood-boundaries.mjs --city ${id} --write)`)
+    continue
+  }
+  const features = JSON.parse(readFileSync(path, 'utf8')).features ?? []
+  const listed = (citySections.stays[id]?.neighborhoods ?? []).map((label) => label.split(':').slice(1).join(':').trim() || label)
+  for (const name of listed) {
+    const matches = features.filter((feature) => normalizeName(feature.properties?.name) === normalizeName(name))
+    if (matches.length !== 1) {
+      errors.push(`neighborhood-boundaries/${id}.geojson: "${name}" needs exactly one boundary or pin (found ${matches.length})`)
+    } else if (matches[0].geometry?.type === 'Point') {
+      pinCount++
+    } else {
+      boundaryCount++
+    }
+  }
+  for (const feature of features) {
+    if (!listed.some((name) => normalizeName(name) === normalizeName(feature.properties?.name))) {
+      errors.push(`neighborhood-boundaries/${id}.geojson: stale feature "${feature.properties?.name}" is not listed in stays.json`)
+    }
+  }
+}
+
 console.log(`Validated ${coreIds.size} cities across 10 section files.`)
 console.log(`  foodAndDrink: ${Object.keys(citySections.foodAndDrink).length}/${coreIds.size}`)
 console.log(`  airport IATA: ${Object.values(citySections.airports).filter((a) => a.iata).length}/${coreIds.size}`)
 console.log(`  places:       ${Object.keys(citySections.places).length}/${coreIds.size}`)
 console.log(`  outdoors:     ${Object.keys(citySections.outdoors).length}/${coreIds.size}`)
 console.log(`  activities:   ${Object.keys(citySections.activities).length}/${coreIds.size}`)
+console.log(`  neighborhood maps: ${boundaryCount} boundaries, ${pinCount} pins`)
 
 if (warnings.length) {
   console.warn(`\nWarnings (${warnings.length}):`)
