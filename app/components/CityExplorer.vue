@@ -7,6 +7,7 @@ import ExplorerControls from '~/components/explorer/ExplorerControls.vue'
 import { useCityViewModel } from '~/composables/useCityViewModel'
 import { useSiteUrl } from '~/composables/useSiteUrl'
 import { useUnits } from '~/composables/useUnits'
+import { placeCityLabels, type LabelPlacement } from '~/lib/city-label-layout'
 import cityProfiles, { type CityProfile } from '~~/data/city-profiles'
 
 const props = defineProps<{ initialCitySlug?: string }>()
@@ -168,6 +169,79 @@ watch(filteredCities, (cities) => {
   }
 })
 
+// Zoomed out, city labels pile up: lay labels out around their dots in priority order (selected city,
+// then population) and hide the ones that don't fit; CSS reveals a hidden label on hover/focus.
+const labelPlacements = ref<ReadonlyMap<string, LabelPlacement>>(new Map())
+const labelWidths = new Map<string, number>()
+const markerButtons = new Map<string, HTMLElement>()
+let labelFrame = 0
+
+const markerButton = (id: string) => {
+  let button = markerButtons.get(id)
+  if (!button?.isConnected) {
+    button = document.querySelector<HTMLElement>(`.city-marker[data-city-id="${id}"]`) ?? undefined
+    if (button) markerButtons.set(id, button)
+  }
+  return button
+}
+
+const labelWidth = (city: CityProfile) => {
+  const cached = labelWidths.get(city.id)
+  if (cached) return cached
+  const measured = markerButton(city.id)?.querySelector<HTMLElement>('.city-marker-label')?.offsetWidth ?? 0
+  if (measured) labelWidths.set(city.id, measured)
+  return measured || city.name.length * 6.5
+}
+
+const layoutLabels = () => {
+  labelFrame = 0
+  if (!_map) return
+  const bounds = _map.getBounds()
+  const selectedId = selectedCity.value?.id
+  const ranked = filteredCities.value
+    .filter((city) => bounds?.contains(city.coordinates) ?? true)
+    .sort((a, b) =>
+      Number(b.id === selectedId) - Number(a.id === selectedId) ||
+      cityPopulationM(b) - cityPopulationM(a) ||
+      a.id.localeCompare(b.id))
+  const placements = placeCityLabels(ranked.map((city) => {
+    const point = _map.project(city.coordinates as [number, number])
+    return { id: city.id, x: point.x, y: point.y, width: labelWidth(city) }
+  }), selectedId)
+
+  // Stack more important markers on top so a label covering a lesser city's dot is drawn over it.
+  ranked.forEach((city, rank) => {
+    const marker = markerButton(city.id)?.parentElement
+    const zIndex = String(ranked.length - rank)
+    if (marker && marker.style.zIndex !== zIndex) marker.style.zIndex = zIndex
+  })
+
+  const current = labelPlacements.value
+  if (placements.size !== current.size || [...placements].some(([id, placement]) => current.get(id) !== placement)) {
+    labelPlacements.value = placements
+  }
+}
+
+const scheduleLabelLayout = () => {
+  if (!labelFrame) labelFrame = requestAnimationFrame(layoutLabels)
+}
+
+useMapbox(MAP_ID, (map) => {
+  map.on('move', scheduleLabelLayout)
+  map.once('idle', scheduleLabelLayout)
+  scheduleLabelLayout()
+  // Widths measured before the web font loads are too narrow.
+  void document.fonts?.ready.then(() => {
+    labelWidths.clear()
+    scheduleLabelLayout()
+  })
+})
+watch([filteredCities, selectedCity], scheduleLabelLayout)
+onUnmounted(() => {
+  _map?.off('move', scheduleLabelLayout)
+  cancelAnimationFrame(labelFrame)
+})
+
 if (!props.initialCitySlug) {
   const title = 'Latamities'
   const description = 'Map-first city profiles for remote workers in Latin America.'
@@ -222,7 +296,9 @@ if (!props.initialCitySlug) {
             v-show="filteredCityIds.has(city.id)"
             type="button"
             class="city-marker"
+            :data-city-id="city.id"
             :data-active="selectedCity?.id === city.id ? 'true' : 'false'"
+            :data-label-placement="labelPlacements.get(city.id) ?? 'right'"
             :aria-label="`Show ${city.name}`"
             @click="handleMarkerClick(city)"
           >
