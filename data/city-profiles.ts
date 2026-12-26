@@ -7,6 +7,8 @@ export interface CityProfile {
   id: string
   name: string
   country: string
+  /** IANA time zone for this city, e.g. "America/Manaus". */
+  timezone: string
   coordinates: [number, number]
   snapshot: {
     populationMetro: string
@@ -99,6 +101,7 @@ const orderedProfiles: CityProfile[] = citySections.core.map((core) => {
     id,
     name: core.name,
     country: core.country,
+    timezone: core.timezone,
     coordinates: core.coordinates,
     snapshot: {
       populationMetro: core.populationMetro,

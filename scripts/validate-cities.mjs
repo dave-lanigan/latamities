@@ -21,6 +21,13 @@ for (const city of citySections.core) {
   if (typeof lng !== 'number' || typeof lat !== 'number' || lng < -180 || lng > 180 || lat < -90 || lat > 90) {
     errors.push(`core.json: invalid coordinates for "${city.id}"`)
   }
+  try {
+    if (!city.timezone) throw new Error('missing')
+    // Throws RangeError for a non-IANA zone; also confirms Intl can format in it.
+    new Intl.DateTimeFormat('en-US', { timeZone: city.timezone }).format(new Date())
+  } catch {
+    errors.push(`core.json: invalid/missing IANA timezone "${city.timezone}" for "${city.id}"`)
+  }
   if (!countryProfiles[city.country]) {
     errors.push(`core.json: country "${city.country}" for "${city.id}" missing in data/country-profiles.ts`)
   }

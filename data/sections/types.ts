@@ -21,6 +21,8 @@ export interface CityCoreSection {
   id: string
   name: string
   country: string
+  /** IANA time zone for this city, e.g. "America/Manaus" (per-city, not per-country). */
+  timezone: string
   coordinates: [number, number]
   populationMetro: string
   altitudeM: number
