@@ -1,8 +1,13 @@
 <script setup lang="ts">
-import { Car, UtensilsCrossed } from 'lucide-vue-next'
 import type { CityViewModel } from '~~/data/city-view-model'
+import { providerBrand, providerLogos } from '~~/data/provider-logos'
 
 defineProps<{ vm: CityViewModel }>()
+
+const chipStyle = (id: string) => {
+  const brand = providerBrand[id] ?? { bg: '#0f172a', fg: '#ffffff' }
+  return { backgroundColor: brand.bg, color: brand.fg }
+}
 </script>
 
 <template>
@@ -13,9 +18,11 @@ defineProps<{ vm: CityViewModel }>()
         <li
           v-for="item in vm.rideSharingOptions"
           :key="item.id"
-          class="inline-flex cursor-default items-center gap-1.5 rounded-lg bg-slate-900 px-3 py-2 text-sm font-bold text-white"
+          class="inline-flex cursor-default items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-sm font-bold"
+          :style="chipStyle(item.id)"
         >
-          <Car class="h-4 w-4" /> {{ item.label }}
+          <img v-if="providerLogos[item.id]" :src="providerLogos[item.id]" :alt="`${item.label} logo`" class="h-5 w-5 rounded bg-white object-contain">
+          {{ item.label }}
         </li>
       </ul>
     </section>
@@ -26,9 +33,11 @@ defineProps<{ vm: CityViewModel }>()
         <li
           v-for="item in vm.foodDeliveryOptions"
           :key="item.id"
-          class="inline-flex cursor-default items-center gap-1.5 rounded-lg border-2 border-slate-900 bg-white px-3 py-2 text-sm font-bold text-slate-900"
+          class="inline-flex cursor-default items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-sm font-bold"
+          :style="chipStyle(item.id)"
         >
-          <UtensilsCrossed class="h-4 w-4" /> {{ item.label }}
+          <img v-if="providerLogos[item.id]" :src="providerLogos[item.id]" :alt="`${item.label} logo`" class="h-5 w-5 rounded bg-white object-contain">
+          {{ item.label }}
         </li>
       </ul>
     </section>
