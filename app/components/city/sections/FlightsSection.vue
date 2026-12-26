@@ -29,11 +29,12 @@ const fareDateLabel = computed(() => {
   }).format(new Date(fare.value.departureAt))
 })
 
-const ctaTitle = computed(() =>
-  originCode.value && destination.value && !isAlreadyThere.value
+const ctaTitle = computed(() => {
+  if (!destination.value || isAlreadyThere.value) return 'Search flights'
+  return originCode.value
     ? `Search flights ${originLabel.value || originCode.value} to ${destination.value.label}`
-    : 'Search flights'
-)
+    : `Search flights to ${destination.value.label}`
+})
 </script>
 
 <template>
