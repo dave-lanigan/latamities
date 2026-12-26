@@ -18,19 +18,6 @@ useHead({ title: 'About — LatAmities' })
       next, without digging through dozens of tabs.
     </p>
 
-    <h2 class="mt-8 text-xl font-semibold">How LatAmities makes money</h2>
-    <p class="mt-3">
-      Some links on this site are affiliate links. If you book or buy through
-      one, LatAmities may earn a commission at no extra cost to you. Current
-      affiliate partners include Booking.com and Vrbo (via Stay22), Aviasales
-      flights, Airalo and Saily eSIMs (via Travelpayouts), and Wise.
-    </p>
-    <p class="mt-4">
-      Affiliate links are marked where they appear. They do not change the
-      city data: prices, neighborhoods, and activity information are written
-      independently of any partner.
-    </p>
-
     <h2 class="mt-8 text-xl font-semibold">About the data</h2>
     <p class="mt-3">
       City data is compiled from public and official sources where available,
