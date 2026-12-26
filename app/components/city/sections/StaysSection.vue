@@ -53,9 +53,9 @@ defineProps<{ vm: CityViewModel }>()
       </div>
     </div>
 
-    <div>
+    <div v-if="vm.stays.buildings.length">
       <p class="mb-2 text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400">Buildings</p>
-      <div v-if="vm.stays.buildings.length" class="flex flex-wrap gap-2">
+      <div class="flex flex-wrap gap-2">
         <a
           v-for="building in vm.stays.buildings"
           :key="building"
@@ -67,7 +67,6 @@ defineProps<{ vm: CityViewModel }>()
           {{ building }}
         </a>
       </div>
-      <p v-else class="text-sm italic text-slate-400">Building picks coming soon.</p>
     </div>
 
     <div v-if="vm.stays.airbnbStays.length" class="border-l-2 border-rose-300 pl-4">
