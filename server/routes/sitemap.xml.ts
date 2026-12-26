@@ -7,7 +7,7 @@ export default defineEventHandler((event) => {
   const siteUrl = (configuredUrl.startsWith('http') && configuredUrl !== 'http://localhost:3000'
     ? configuredUrl
     : requestUrl.origin).replace(/\/$/, '')
-  const pages = ['', ...cityPageSlugs.map((slug) => `/city/${slug}`)]
+  const pages = ['', '/about', ...cityPageSlugs.map((slug) => `/city/${slug}`)]
   const body = pages.map((path) => `  <url><loc>${siteUrl}${path}</loc></url>`).join('\n')
 
   setHeader(event, 'content-type', 'application/xml; charset=utf-8')
