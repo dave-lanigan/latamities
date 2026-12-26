@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import { ArrowRight } from 'lucide-vue-next'
 import type { CityViewModel } from '~~/data/city-view-model'
 
 const props = defineProps<{ vm: CityViewModel }>()
@@ -49,6 +50,20 @@ function blurbSegments(blurb: string, sourceUrl?: string) {
         >{{ link.label }}</a>
       </div>
     </div>
-    <p v-if="!subsections.length" class="text-sm italic text-slate-400">Activity details coming soon.</p>
+    <!-- Plain GetYourGuide city search link; the live Stay22 script
+         converts it into a tracked affiliate link (GetYourGuide is a
+         Stay22 partner, same as the Booking.com/Vrbo stay links). -->
+    <div>
+      <a
+        :href="`https://www.getyourguide.com/s/?q=${encodeURIComponent(props.vm.city.name + ', ' + props.vm.city.country)}`"
+        target="_blank"
+        rel="noopener noreferrer sponsored"
+        :data-affiliate-city="props.vm.id"
+        data-affiliate-placement="activities-getyourguide"
+        class="inline-flex items-center gap-1 rounded-full bg-[#FF5533] px-3 py-1.5 text-sm font-bold text-white transition hover:bg-[#E63E1F]"
+      >
+        Tours &amp; activities on GetYourGuide <ArrowRight class="h-3.5 w-3.5" />
+      </a>
+    </div>
   </div>
 </template>
