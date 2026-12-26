@@ -1,0 +1,56 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Centro Commercial",
+        "category": "Tourist",
+        "boundary": "unavailable",
+        "reason": "Check this listing: not a neighbourhood name (pin is the Centro Comercial Viva mall)",
+        "marker-color": "#f59e0b"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.637738,
+          4.125207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lourdes",
+        "category": "Residential",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap, and Villavicencio publishes no open barrio polygons",
+        "marker-color": "#0f766e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.604315,
+          4.116061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Los Libertadores",
+        "category": "Hip",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap, and Villavicencio publishes no open barrio polygons",
+        "marker-color": "#f43f5e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.638313,
+          4.151545
+        ]
+      }
+    }
+  ]
+}

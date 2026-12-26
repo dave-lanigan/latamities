@@ -158,8 +158,23 @@ const { cityMap, selectedMapOverlayLabel, displayMapLabel } = useCityMap(cityId)
           </div>
         </template>
       </figure>
+      <ul v-if="cityMap?.neighborhoods?.length" class="flex flex-wrap gap-x-4 gap-y-1.5 text-xs" aria-label="Map legend">
+        <li v-for="item in cityMap.neighborhoods" :key="item.label" class="inline-flex items-center gap-1.5">
+          <span
+            v-if="item.display === 'boundary'"
+            class="h-3 w-3 shrink-0 rounded-[3px] border-2"
+            :style="{ borderColor: item.color, backgroundColor: `${item.color}2e` }"
+          />
+          <MapPin v-else class="h-3.5 w-3.5 shrink-0" :style="{ color: item.color }" />
+          <span class="font-semibold text-slate-700">{{ item.name }}</span>
+          <span v-if="item.category" class="text-slate-400">{{ item.category }}</span>
+        </li>
+      </ul>
       <p v-if="cityMap?.markers.length" class="text-xs leading-5 text-slate-500">
-        Verified boundary unavailable: {{ cityMap.markers.map(item => displayMapLabel(item.label)).join(', ') }}.
+        Pins mark neighborhoods without a verified boundary outline.
+      </p>
+      <p v-if="cityMap?.attribution?.length" class="text-[11px] leading-4 text-slate-400">
+        Neighborhood data: {{ cityMap.attribution.join(' · ') }}
       </p>
     </div>
   </div>

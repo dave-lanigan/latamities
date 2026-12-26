@@ -1,0 +1,59 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cerro Alegre",
+        "category": "Tourist",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap; the municipal census barrio layer has no stated license, and the open (CC0) heritage zone covers Cerros Alegre and Concepción together",
+        "source": "https://www.openstreetmap.org/node/259141088",
+        "marker-color": "#f59e0b"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.629844,
+          -33.043406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cerro Concepción",
+        "category": "Residential",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap; the municipal census barrio layer has no stated license, and the open (CC0) heritage zone covers Cerros Alegre and Concepción together",
+        "source": "https://www.openstreetmap.org/node/259141093",
+        "marker-color": "#0f766e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.626495,
+          -33.042263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cerro Bellavista",
+        "category": "Hip",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap; the municipal census barrio layer has no stated license",
+        "source": "https://www.openstreetmap.org/node/2890305501",
+        "marker-color": "#f43f5e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.622273,
+          -33.050128
+        ]
+      }
+    }
+  ]
+}

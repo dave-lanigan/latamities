@@ -1,4 +1,58 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Centro",
+        "category": "Tourist",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap; the city's unidades vecinales are numbered without names and have no stated license",
+        "source": "https://www.openstreetmap.org/node/12300010077",
+        "marker-color": "#f59e0b"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.18197,
+          -17.782922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Urubó",
+        "category": "Residential",
+        "boundary": "unavailable",
+        "reason": "No single boundary: Urubó is a zone of Porongo municipality and OSM only maps its individual condominiums",
+        "source": "https://www.openstreetmap.org/node/5241055417",
+        "marker-color": "#0f766e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.235123,
+          -17.748623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Equipetrol",
+        "category": "Hip",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap; the city's unidades vecinales are numbered without names and have no stated license",
+        "marker-color": "#f43f5e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.198009,
+          -17.760323
+        ]
+      }
+    }
+  ]
 }

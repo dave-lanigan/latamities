@@ -1,0 +1,184 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zona Viva",
+        "category": "Tourist",
+        "boundary": "unavailable",
+        "reason": "Colloquial nightlife zone without official limits",
+        "marker-color": "#f59e0b"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.021751,
+          15.504904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jardines del Valle",
+        "category": "Residential",
+        "boundary": "osm",
+        "osm": "way/1136574768",
+        "source": "https://www.openstreetmap.org/way/1136574768",
+        "osmTags": "landuse=residential",
+        "selection": "auto",
+        "retrievedAt": "2026-12-26",
+        "stroke": "#0f766e",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#0f766e",
+        "fill-opacity": 0.16
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -88.032855,
+              15.539715
+            ],
+            [
+              -88.032815,
+              15.538971
+            ],
+            [
+              -88.032808,
+              15.535506
+            ],
+            [
+              -88.032739,
+              15.530027
+            ],
+            [
+              -88.031647,
+              15.530051
+            ],
+            [
+              -88.027643,
+              15.530216
+            ],
+            [
+              -88.025643,
+              15.530266
+            ],
+            [
+              -88.023325,
+              15.530352
+            ],
+            [
+              -88.023252,
+              15.53038
+            ],
+            [
+              -88.024357,
+              15.534337
+            ],
+            [
+              -88.024256,
+              15.534662
+            ],
+            [
+              -88.022457,
+              15.534169
+            ],
+            [
+              -88.02206,
+              15.534631
+            ],
+            [
+              -88.022816,
+              15.534957
+            ],
+            [
+              -88.022505,
+              15.535647
+            ],
+            [
+              -88.02167,
+              15.534991
+            ],
+            [
+              -88.021506,
+              15.535017
+            ],
+            [
+              -88.020957,
+              15.53601
+            ],
+            [
+              -88.020567,
+              15.53635
+            ],
+            [
+              -88.020821,
+              15.536713
+            ],
+            [
+              -88.021509,
+              15.537606
+            ],
+            [
+              -88.022036,
+              15.538038
+            ],
+            [
+              -88.022884,
+              15.538545
+            ],
+            [
+              -88.023718,
+              15.538866
+            ],
+            [
+              -88.026492,
+              15.539249
+            ],
+            [
+              -88.029561,
+              15.5397
+            ],
+            [
+              -88.03033,
+              15.53973
+            ],
+            [
+              -88.031368,
+              15.5397
+            ],
+            [
+              -88.032165,
+              15.539745
+            ],
+            [
+              -88.032855,
+              15.539715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Los Andes",
+        "category": "Hip",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap; the regional RMGIR barrio layer has it, but with no stated license",
+        "marker-color": "#f43f5e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.035226,
+          15.511063
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Centro Histórico",
+        "category": "Tourist",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap or in public official data (the historic-centre plan is only published as a PDF)",
+        "marker-color": "#f59e0b"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.028752,
+          -8.11206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "El Golf",
+        "category": "Residential",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap or in public official data",
+        "marker-color": "#0f766e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.035467,
+          -8.138069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "California",
+        "category": "Hip",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap or in public official data",
+        "marker-color": "#f43f5e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.037693,
+          -8.130941
+        ]
+      }
+    }
+  ]
+}

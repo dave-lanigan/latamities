@@ -1,4 +1,5 @@
-import { boundaryPathOverlays, getCityMapViewport, loadBoundary } from '../utils/city-map'
+import { getCityMapLayers, neighborhoodPathOverlays } from '../utils/city-map'
+import { loadNeighborhoodBoundary } from '../utils/neighborhood-boundaries'
 
 const clamp = (value: number, min: number, max: number) => Math.min(Math.max(value, min), max)
 const isFiniteNumber = (value: number) => Number.isFinite(value)
@@ -22,9 +23,9 @@ export default defineEventHandler(async (event) => {
   const lat = Number(query.lat)
   const boundaryId = String(query.boundary || '').trim()
 
-  const boundary = boundaryId ? await loadBoundary(boundaryId) : null
-  const cityViewport = boundaryId ? await getCityMapViewport(boundaryId) : null
-  const overlays = boundaryPathOverlays(boundary)
+  const resolved = boundaryId ? getCityMapLayers(boundaryId, await loadNeighborhoodBoundary(boundaryId)) : null
+  const cityViewport = resolved?.viewport ?? null
+  const overlays = resolved ? neighborhoodPathOverlays(resolved.layers, { viewport: resolved.viewport, width, height }) : []
   const overlay = overlays.length ? `${overlays.join(',')}/` : ''
 
   let viewport = `%5B${[-120, -58, -30, 33].join(',')}%5D`

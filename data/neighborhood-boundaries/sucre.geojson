@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Centro Histórico",
+        "category": "Tourist",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap or in public official data",
+        "marker-color": "#f59e0b"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.259507,
+          -19.047879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Recoleta",
+        "category": "Residential",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap or in public official data",
+        "marker-color": "#0f766e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.253629,
+          -19.055279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Roque",
+        "category": "Hip",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap or in public official data",
+        "source": "https://www.openstreetmap.org/node/8171750531",
+        "marker-color": "#f43f5e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.2668,
+          -19.051012
+        ]
+      }
+    }
+  ]
+}

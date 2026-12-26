@@ -1,0 +1,456 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Centro",
+        "category": "Tourist",
+        "boundary": "unavailable",
+        "reason": "No boundary in OpenStreetMap, and no official barrio named Centro (MinTIC 4-72 lists only Centro Occidental)",
+        "source": "https://www.openstreetmap.org/node/3323714085",
+        "marker-color": "#f59e0b"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.671607,
+          4.53417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bolívar",
+        "category": "Residential",
+        "boundary": "unavailable",
+        "reason": "Check this listing: Armenia has no barrio named just Bolívar (MinTIC 4-72 lists Simón Bolívar, Simón Bolívar I and Ciudadela Simón Bolívar); the pin marks Plaza de Bolívar. The previous outline was a Barrio Bolívar 19 km away in another town",
+        "source": "https://www.openstreetmap.org/relation/3871094",
+        "rejected": [
+          "relation/11494136"
+        ],
+        "marker-color": "#0f766e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.673041,
+          4.532573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "La Patria",
+        "category": "Hip",
+        "boundary": "official",
+        "official": "Urbanización La Patria",
+        "officialIds": [
+          "14512"
+        ],
+        "dataset": "MinTIC – Servicios Postales Nacionales 4-72 (Unidad Código Postal Colombia), barrios",
+        "publisher": "Fuente: MINTIC- Servicios Postales Nacionales 4-72 (Unidad Código Postal Colombia)",
+        "license": "Cláusula de Licencia Abierta (Open Definition): use, reuse and transformation allowed with the textual citation \"Fuente: MINTIC- Servicios Postales Nacionales 4-72 (Unidad Código Postal Colombia)\" — https://visor.codigopostal.gov.co/472/visor/Clausula_Licencia_Abierta.pdf",
+        "attribution": "Fuente: MINTIC- Servicios Postales Nacionales 4-72 (Unidad Código Postal Colombia)",
+        "source": "https://visor.codigopostal.gov.co/arcgis/rest/services/DivisionAdministrativa/MapServer/1",
+        "selection": "manual",
+        "note": "Official barrio Urbanización La Patria",
+        "retrievedAt": "2026-12-26",
+        "stroke": "#f43f5e",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#f43f5e",
+        "fill-opacity": 0.16
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.693712,
+              4.543971
+            ],
+            [
+              -75.693772,
+              4.543988
+            ],
+            [
+              -75.696145,
+              4.544639
+            ],
+            [
+              -75.696415,
+              4.544521
+            ],
+            [
+              -75.696816,
+              4.544584
+            ],
+            [
+              -75.696884,
+              4.544183
+            ],
+            [
+              -75.697843,
+              4.543733
+            ],
+            [
+              -75.697888,
+              4.54385
+            ],
+            [
+              -75.698199,
+              4.543746
+            ],
+            [
+              -75.698114,
+              4.543598
+            ],
+            [
+              -75.699682,
+              4.542638
+            ],
+            [
+              -75.699929,
+              4.543345
+            ],
+            [
+              -75.70407,
+              4.541582
+            ],
+            [
+              -75.705286,
+              4.542076
+            ],
+            [
+              -75.705558,
+              4.541153
+            ],
+            [
+              -75.706274,
+              4.54172
+            ],
+            [
+              -75.70653,
+              4.54118
+            ],
+            [
+              -75.706638,
+              4.540599
+            ],
+            [
+              -75.706411,
+              4.540529
+            ],
+            [
+              -75.706454,
+              4.54034
+            ],
+            [
+              -75.706076,
+              4.540229
+            ],
+            [
+              -75.706016,
+              4.540409
+            ],
+            [
+              -75.7041,
+              4.539803
+            ],
+            [
+              -75.703808,
+              4.539
+            ],
+            [
+              -75.704798,
+              4.536968
+            ],
+            [
+              -75.704577,
+              4.536471
+            ],
+            [
+              -75.704385,
+              4.536532
+            ],
+            [
+              -75.70405,
+              4.536739
+            ],
+            [
+              -75.703951,
+              4.536881
+            ],
+            [
+              -75.703921,
+              4.537021
+            ],
+            [
+              -75.703901,
+              4.53712
+            ],
+            [
+              -75.703766,
+              4.537213
+            ],
+            [
+              -75.703683,
+              4.537479
+            ],
+            [
+              -75.703153,
+              4.537431
+            ],
+            [
+              -75.70308,
+              4.537348
+            ],
+            [
+              -75.703062,
+              4.537327
+            ],
+            [
+              -75.702948,
+              4.537343
+            ],
+            [
+              -75.702929,
+              4.537395
+            ],
+            [
+              -75.702751,
+              4.537879
+            ],
+            [
+              -75.702661,
+              4.537976
+            ],
+            [
+              -75.702575,
+              4.537994
+            ],
+            [
+              -75.702499,
+              4.537951
+            ],
+            [
+              -75.702294,
+              4.537943
+            ],
+            [
+              -75.702002,
+              4.538026
+            ],
+            [
+              -75.701865,
+              4.538129
+            ],
+            [
+              -75.701747,
+              4.538338
+            ],
+            [
+              -75.701839,
+              4.538419
+            ],
+            [
+              -75.701929,
+              4.538491
+            ],
+            [
+              -75.702202,
+              4.538756
+            ],
+            [
+              -75.702466,
+              4.539003
+            ],
+            [
+              -75.702757,
+              4.538984
+            ],
+            [
+              -75.702778,
+              4.539072
+            ],
+            [
+              -75.702389,
+              4.539278
+            ],
+            [
+              -75.70196,
+              4.539575
+            ],
+            [
+              -75.701632,
+              4.539923
+            ],
+            [
+              -75.70123,
+              4.54064
+            ],
+            [
+              -75.701171,
+              4.540623
+            ],
+            [
+              -75.700482,
+              4.540374
+            ],
+            [
+              -75.700458,
+              4.540638
+            ],
+            [
+              -75.700302,
+              4.541032
+            ],
+            [
+              -75.700191,
+              4.541183
+            ],
+            [
+              -75.699604,
+              4.54155
+            ],
+            [
+              -75.699487,
+              4.541691
+            ],
+            [
+              -75.699291,
+              4.541817
+            ],
+            [
+              -75.698537,
+              4.542088
+            ],
+            [
+              -75.697895,
+              4.54232
+            ],
+            [
+              -75.697732,
+              4.542379
+            ],
+            [
+              -75.697484,
+              4.542517
+            ],
+            [
+              -75.697194,
+              4.542676
+            ],
+            [
+              -75.697308,
+              4.542879
+            ],
+            [
+              -75.697552,
+              4.543107
+            ],
+            [
+              -75.697801,
+              4.543328
+            ],
+            [
+              -75.697632,
+              4.543459
+            ],
+            [
+              -75.697312,
+              4.543618
+            ],
+            [
+              -75.696889,
+              4.543755
+            ],
+            [
+              -75.696489,
+              4.543781
+            ],
+            [
+              -75.696059,
+              4.543694
+            ],
+            [
+              -75.695701,
+              4.543325
+            ],
+            [
+              -75.6954,
+              4.543017
+            ],
+            [
+              -75.695432,
+              4.542768
+            ],
+            [
+              -75.69534,
+              4.542752
+            ],
+            [
+              -75.694581,
+              4.542627
+            ],
+            [
+              -75.694492,
+              4.542568
+            ],
+            [
+              -75.693275,
+              4.542336
+            ],
+            [
+              -75.692991,
+              4.542221
+            ],
+            [
+              -75.692974,
+              4.542279
+            ],
+            [
+              -75.69294,
+              4.542393
+            ],
+            [
+              -75.692691,
+              4.542698
+            ],
+            [
+              -75.692666,
+              4.542891
+            ],
+            [
+              -75.693394,
+              4.543022
+            ],
+            [
+              -75.693352,
+              4.543331
+            ],
+            [
+              -75.693582,
+              4.543404
+            ],
+            [
+              -75.693573,
+              4.543473
+            ],
+            [
+              -75.693812,
+              4.543519
+            ],
+            [
+              -75.693712,
+              4.543971
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
