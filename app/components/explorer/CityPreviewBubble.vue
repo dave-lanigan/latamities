@@ -58,8 +58,9 @@ defineExpose({
   >
     <div v-if="isMobile" class="absolute inset-0" @click="emit('dismiss')" />
 
-    <div ref="cardEl" :class="isMobile ? 'relative z-10 w-full max-w-sm' : ''">
-      <Card :class="`shadow-[0_20px_50px_rgba(15,23,42,0.28)] ${isMobile ? 'pointer-events-auto max-h-[85vh] overflow-y-auto w-full bg-slate-200 backdrop-blur-none' : 'pointer-events-auto w-[min(22rem,calc(100vw-2rem))]'}`">
+    <!-- Mobile height is capped by the overlay, not vh: on phones vh ignores the visible browser toolbar, pushing the card's bottom off-screen. -->
+    <div ref="cardEl" :class="isMobile ? 'relative z-10 flex max-h-full w-full max-w-sm flex-col' : ''">
+      <Card :class="`shadow-[0_20px_50px_rgba(15,23,42,0.28)] ${isMobile ? 'pointer-events-auto min-h-0 overflow-y-auto overscroll-contain w-full bg-slate-200 backdrop-blur-none' : 'pointer-events-auto w-[min(22rem,calc(100vw-2rem))]'}`">
         <CardHeader class="gap-2 pb-3">
           <div class="flex items-start justify-between gap-3">
             <div>
