@@ -4,6 +4,7 @@ import AppLogo from '~/components/brand/AppLogo.vue'
 import Accordion from '~/components/ui/Accordion.vue'
 import CityLocalTime from '~/components/city/shared/CityLocalTime.vue'
 import { CITY_SECTIONS } from '~/components/city/section-registry'
+import { getRelatedCities } from '~~/data/city-pages'
 import type { CityViewModel } from '~~/data/city-view-model'
 
 const props = defineProps<{
@@ -16,6 +17,13 @@ const emit = defineEmits<{
 
 const visibleSections = computed(() =>
   CITY_SECTIONS.filter((section) => (section.isVisible ? section.isVisible(props.vm) : true))
+)
+
+const relatedCities = computed(() => getRelatedCities(props.vm.city))
+const relatedHeading = computed(() =>
+  relatedCities.value.every((city) => city.country === props.vm.city.country)
+    ? `More cities in ${props.vm.city.country}`
+    : 'Nearby cities'
 )
 </script>
 
@@ -62,6 +70,20 @@ const visibleSections = computed(() =>
           v-bind="section.getProps ? section.getProps(vm) : {}"
         />
       </template>
+
+      <nav v-if="relatedCities.length" :aria-label="relatedHeading" class="px-2 pb-4 pt-4">
+        <h3 class="text-sm font-bold text-slate-800">{{ relatedHeading }}</h3>
+        <ul class="mt-2 flex flex-wrap gap-2">
+          <li v-for="city in relatedCities" :key="city.id">
+            <NuxtLink
+              :to="`/city/${city.id}`"
+              class="inline-flex rounded-full bg-slate-100 px-3 py-1.5 text-sm font-medium text-slate-700 transition hover:bg-slate-200"
+            >
+              {{ city.name }}<span v-if="city.country !== vm.city.country">, {{ city.country }}</span>
+            </NuxtLink>
+          </li>
+        </ul>
+      </nav>
     </div>
   </div>
 </template>
