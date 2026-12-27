@@ -48,7 +48,7 @@ defineExpose({
 <template>
   <div
     :class="isMobile
-      ? 'fixed inset-0 z-50 flex items-center justify-center p-4 pt-20'
+      ? 'fixed inset-0 z-50 flex items-center justify-center p-4'
       : 'pointer-events-none absolute z-50 px-3'"
     :style="!isMobile && pixelPos ? {
       left: `${pixelPos.x}px`,

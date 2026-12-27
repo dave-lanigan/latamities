@@ -60,7 +60,7 @@ Do not hand-draw boundaries or substitute a hotel, park, plaza, sports facility,
 apartment complex or distant namesake.
 
 Manual (`selection: "manual"`) boundaries were reviewed on 2026-12-26 and include a `note`,
-e.g. Recife Antigo = official bairro "Bairro do Recife", Laureles = Comuna 11
+e.g. Recife Antigo = OSM "Ilha do Recife" island shoreline, Laureles = Comuna 11
 Laureles–Estadio, Casco Viejo = corregimiento San Felipe, Carmelitas = barrio Las Lomas,
 Cusco Centro = OSM's mapping of the World Heritage perimeter (OSM data, ODbL; UNESCO's own
 polygon service is not used).
