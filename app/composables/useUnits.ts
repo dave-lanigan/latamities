@@ -1,4 +1,7 @@
+import { formatHousingPrice } from '~/composables/useCityIndicators'
 import type { CityProfile, MonthlyDatum } from '~~/data/city-profiles'
+import { housingTiers } from '~~/data/housing-snapshots'
+import { getAirbnbPriceSliderConfig, matchesAirbnbPriceFilter } from '~~/data/housing-tiers'
 
 export type UnitSystem = 'imperial' | 'metric'
 
@@ -35,11 +38,22 @@ export interface CityClimateSummary {
 }
 
 export function useUnits() {
+  const airbnbPriceSliderConfig = getAirbnbPriceSliderConfig(housingTiers)
   const unitSystem = useState<UnitSystem>('latamities:unit-system', () => 'imperial')
   const minNiceWeatherDays = useState<number>('latamities:min-nice-days', () => 0)
   const preferredTempMinF = useState<number>('latamities:temp-min-f', () => 50)
   const preferredTempMaxF = useState<number>('latamities:temp-max-f', () => 95)
   const minPopulationM = useState<number>('latamities:min-population-m', () => 0)
+  const maxAirbnbPriceUSD = useState<number>('latamities:max-airbnb-price-usd', () => airbnbPriceSliderConfig.max)
+
+  const maxAirbnbPriceLabel = computed(() =>
+    maxAirbnbPriceUSD.value >= airbnbPriceSliderConfig.max
+      ? 'Any'
+      : formatHousingPrice(maxAirbnbPriceUSD.value)
+  )
+
+  const cityMatchesAirbnbPrice = (city: CityProfile) =>
+    matchesAirbnbPriceFilter(housingTiers.get(city.id), maxAirbnbPriceUSD.value, airbnbPriceSliderConfig.max)
 
   const displayTemperature = (valueC: number) =>
     unitSystem.value === 'imperial' ? Math.round(cToF(valueC)) : Math.round(valueC)
@@ -112,6 +126,10 @@ export function useUnits() {
     preferredTempMinF,
     preferredTempMaxF,
     minPopulationM,
+    maxAirbnbPriceUSD,
+    airbnbPriceSliderConfig,
+    maxAirbnbPriceLabel,
+    cityMatchesAirbnbPrice,
     displayTemperature,
     unitTemperatureLabel,
     displayRainfall,

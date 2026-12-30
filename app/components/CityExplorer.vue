@@ -32,7 +32,7 @@ const stackedNeighbours = ref<CityProfile[]>([])
 const bubbleRef = ref<{ getHeight: () => number } | null>(null)
 const isMobile = ref(false)
 
-const { minNiceWeatherDays, minPopulationM, cityPerfectWeatherDays } = useUnits()
+const { minNiceWeatherDays, minPopulationM, cityPerfectWeatherDays, cityMatchesAirbnbPrice } = useUnits()
 
 const checkMobile = () => {
   isMobile.value = window.innerWidth < 640
@@ -157,7 +157,8 @@ const cityPopulationM = (city: CityProfile) => {
 const filteredCities = computed(() =>
   cityProfiles.filter((city) =>
     cityPerfectWeatherDays(city) >= minNiceWeatherDays.value &&
-    cityPopulationM(city) >= minPopulationM.value
+    cityPopulationM(city) >= minPopulationM.value &&
+    cityMatchesAirbnbPrice(city)
   )
 )
 const filteredCityIds = computed(() => new Set(filteredCities.value.map((city) => city.id)))

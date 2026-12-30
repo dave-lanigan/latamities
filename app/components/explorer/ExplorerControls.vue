@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Filter, Info, Sun, Users } from 'lucide-vue-next'
+import { Filter, Home, Info, Sun, Users } from 'lucide-vue-next'
 import AppLogo from '~/components/brand/AppLogo.vue'
 import { CITY_INDICATOR_THRESHOLDS } from '~/composables/useCityIndicators'
 import { useUnits } from '~/composables/useUnits'
@@ -16,6 +16,9 @@ const {
   unitSystem,
   minNiceWeatherDays,
   minPopulationM,
+  maxAirbnbPriceUSD,
+  airbnbPriceSliderConfig,
+  maxAirbnbPriceLabel,
   unitTemperatureLabel,
   temperatureSliderConfig,
   preferredTempMinDisplay,
@@ -90,7 +93,7 @@ const {
       >
         <div
           v-if="isFiltersOpen"
-          class="absolute right-0 mt-2 w-56 rounded-2xl bg-white px-4 py-3 shadow-[0_4px_20px_rgba(15,23,42,0.18)]"
+          class="absolute right-0 mt-2 w-60 rounded-2xl bg-white px-4 py-3 shadow-[0_4px_20px_rgba(15,23,42,0.18)]"
         >
           <div class="mb-3 flex items-center justify-between">
             <span class="text-[10px] font-bold uppercase tracking-wide text-slate-400">Units</span>
@@ -172,6 +175,28 @@ const {
                 class="flex-1 accent-primary"
               />
               <span class="w-8 text-right text-sm font-extrabold text-slate-900">{{ minPopulationM }}M</span>
+            </div>
+          </div>
+
+          <div class="mt-3 space-y-1">
+            <div class="flex items-center justify-between text-[10px] font-bold uppercase tracking-wide text-slate-400">
+              <span>Max Airbnb (30 nights)</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <Home class="h-4 w-4 shrink-0 text-emerald-500" />
+              <div class="flex flex-1 items-center gap-2">
+                <input
+                  id="airbnb-price-filter"
+                  v-model.number="maxAirbnbPriceUSD"
+                  type="range"
+                  :min="airbnbPriceSliderConfig.min"
+                  :max="airbnbPriceSliderConfig.max"
+                  :step="airbnbPriceSliderConfig.step"
+                  aria-label="Maximum 30-night Airbnb price in USD"
+                  class="flex-1 accent-primary"
+                />
+                <span class="w-14 text-right text-sm font-extrabold text-slate-900">{{ maxAirbnbPriceLabel }}</span>
+              </div>
             </div>
           </div>
 

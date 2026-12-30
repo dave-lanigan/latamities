@@ -25,6 +25,44 @@ export interface HousingTierResult {
   collectedAt: string
 }
 
+export interface AirbnbPriceSliderConfig {
+  min: number
+  max: number
+  step: number
+}
+
+const DEFAULT_AIRBNB_SLIDER_CONFIG: AirbnbPriceSliderConfig = {
+  min: 500,
+  max: 2500,
+  step: 50
+}
+
+export function getAirbnbPriceSliderConfig(
+  tiers: ReadonlyMap<string, HousingTierResult>,
+  step = DEFAULT_AIRBNB_SLIDER_CONFIG.step
+): AirbnbPriceSliderConfig {
+  if (!tiers.size) return { ...DEFAULT_AIRBNB_SLIDER_CONFIG, step }
+  let rawMin = Infinity
+  let rawMax = -Infinity
+  for (const { medianMonthlyUSD } of tiers.values()) {
+    if (medianMonthlyUSD < rawMin) rawMin = medianMonthlyUSD
+    if (medianMonthlyUSD > rawMax) rawMax = medianMonthlyUSD
+  }
+  const min = Math.max(0, Math.floor(rawMin / step) * step)
+  // Reserve the top notch strictly above the highest city price to represent "Any" (unfiltered).
+  const max = Math.ceil(rawMax / step) * step + step
+  return { min, max, step }
+}
+
+export function matchesAirbnbPriceFilter(
+  tier: HousingTierResult | undefined,
+  maxPriceUSD: number,
+  sliderMax: number
+): boolean {
+  if (maxPriceUSD >= sliderMax) return true
+  return tier != null && tier.medianMonthlyUSD <= maxPriceUSD
+}
+
 const TIER_LABELS: Record<HousingTier, string> = {
   cheap: 'Cheap',
   moderate: 'Moderate',

@@ -1,6 +1,6 @@
 import { expect, test } from 'bun:test'
 import { createSnapshot } from '../scripts/update-airbnb-averages.mjs'
-import { getHousingTiers } from './housing-tiers'
+import { getAirbnbPriceSliderConfig, getHousingTiers, matchesAirbnbPriceFilter } from './housing-tiers'
 
 const exportMetadata = {
   source: 'Test fixture',
@@ -52,4 +52,35 @@ test('assigns equal medians to the same tier', () => {
   const cities = ['lima', 'bogota', 'quito'].map((id) => cityQuotes(id, 10000, 20000, 30000))
   const tiers = getHousingTiers({ run: createSnapshot({ ...exportMetadata, cities }) })
   expect([...tiers.values()].map(({ tier }) => tier)).toEqual(['moderate', 'moderate', 'moderate'])
+})
+
+test('derives Airbnb price slider bounds with an Any notch above the highest city', () => {
+  const cities = [
+    cityQuotes('cochabamba', 52000, 52000, 52000),
+    cityQuotes('lima', 137000, 137000, 137000),
+    cityQuotes('salvador', 225000, 225000, 225000)
+  ]
+  const tiers = getHousingTiers({ run: createSnapshot({ ...exportMetadata, cities }) })
+  expect(getAirbnbPriceSliderConfig(tiers)).toEqual({ min: 500, max: 2300, step: 50 })
+  expect(getAirbnbPriceSliderConfig(new Map())).toEqual({ min: 500, max: 2500, step: 50 })
+})
+
+test('filters cities by max Airbnb price while keeping missing snapshots when unfiltered', () => {
+  const cities = [
+    cityQuotes('cochabamba', 52000, 52000, 52000),
+    cityQuotes('lima', 137000, 137000, 137000),
+    cityQuotes('salvador', 225000, 225000, 225000)
+  ]
+  const tiers = getHousingTiers({ run: createSnapshot({ ...exportMetadata, cities }) })
+  const { max } = getAirbnbPriceSliderConfig(tiers)
+
+  // At slider max ("Any"), every city passes including those without an Airbnb snapshot.
+  expect(matchesAirbnbPriceFilter(tiers.get('salvador'), max, max)).toBe(true)
+  expect(matchesAirbnbPriceFilter(undefined, max, max)).toBe(true)
+
+  // Below slider max, only cities with snapshots at or below the cap pass.
+  expect(matchesAirbnbPriceFilter(tiers.get('cochabamba'), 1370, max)).toBe(true)
+  expect(matchesAirbnbPriceFilter(tiers.get('lima'), 1370, max)).toBe(true)
+  expect(matchesAirbnbPriceFilter(tiers.get('salvador'), 1370, max)).toBe(false)
+  expect(matchesAirbnbPriceFilter(undefined, 2250, max)).toBe(false)
 })
