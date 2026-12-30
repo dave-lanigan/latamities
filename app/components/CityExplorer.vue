@@ -244,7 +244,7 @@ onUnmounted(() => {
 })
 
 if (!props.initialCitySlug) {
-  const title = 'Latamities'
+  const title = 'Latamities — Latin America city profiles for remote workers'
   const description = 'Map-first city profiles for remote workers in Latin America.'
   const ogImage = `${useSiteUrl().replace(/\/$/, '')}/og-image.png`
   useSeoMeta({
@@ -253,6 +253,7 @@ if (!props.initialCitySlug) {
     ogTitle: title,
     ogDescription: description,
     ogType: 'website',
+    ogUrl: 'https://www.latamities.com/',
     ogImage,
     ogImageWidth: 1200,
     ogImageHeight: 630,
@@ -260,11 +261,17 @@ if (!props.initialCitySlug) {
     twitterCard: 'summary_large_image',
     twitterImage: ogImage
   })
+  useHead({
+    link: [
+      { rel: 'canonical', href: 'https://www.latamities.com/' }
+    ]
+  })
 }
 </script>
 
 <template>
   <div class="fixed inset-0">
+    <h1 v-if="!initialCitySlug" class="sr-only">Latamities — Latin America city profiles for remote workers</h1>
     <!-- Title – top left -->
     <div v-show="!isMobile || !selectedCity" class="absolute left-4 top-4 z-40 select-none">
       <button
