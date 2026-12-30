@@ -2,6 +2,18 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import cityProfiles from '../data/city-profiles.ts'
 import { MIN_SAMPLE_SIZE } from '../data/housing-tiers.ts'
+import { fetchCityAirbnbAverage } from '../server/utils/airbnb-average.ts'
+import { parseBoundaryCollection } from '../server/utils/city-map.ts'
+
+const BOUNDARY_DIR = resolve(import.meta.dir, '../data/neighborhood-boundaries')
+
+async function loadLocalBoundary(cityId) {
+  try {
+    return parseBoundaryCollection(await readFile(resolve(BOUNDARY_DIR, `${cityId}.geojson`), 'utf8'))
+  } catch {
+    return null
+  }
+}
 
 export function createSnapshot(input) {
   const { source, collectedAt, checkin, checkout, currency, priceBasis, adults, roomType, maxBedrooms, cities } = input
@@ -47,41 +59,46 @@ export function createSnapshot(input) {
   return { version: 1, source: source.trim(), collectedAt, checkin, checkout, currency, priceBasis, adults, roomType, maxBedrooms, cities: results }
 }
 
-export async function collectSnapshot({ cityId, baseUrl = process.env.AIRBNB_API_BASE_URL ?? 'http://127.0.0.1:3000' } = {}) {
+export async function collectSnapshot({ cityId, baseUrl = process.env.AIRBNB_API_BASE_URL } = {}) {
   const profiles = cityId ? cityProfiles.filter((city) => city.id === cityId || city.name.toLowerCase() === cityId.toLowerCase()) : cityProfiles
   if (!profiles.length) throw new Error(`Unknown city: ${cityId}`)
 
   const cities = []
   for (const city of profiles) {
-    const url = new URL('/api/airbnb-average', baseUrl)
-    url.search = new URLSearchParams({
-      city: city.name,
-      country: city.country,
-      longitude: String(city.coordinates[0]),
-      latitude: String(city.coordinates[1])
-    }).toString()
-
     try {
-      const response = await fetch(url, { signal: AbortSignal.timeout(60000) })
-      const body = await response.json()
-      if (!response.ok) throw new Error(body?.statusMessage ?? `HTTP ${response.status}`)
+      let body
+      if (baseUrl) {
+        const url = new URL('/api/airbnb-average', baseUrl)
+        url.search = new URLSearchParams({ cityId: city.id }).toString()
+        const response = await fetch(url, { signal: AbortSignal.timeout(90000) })
+        body = await response.json()
+        if (!response.ok) throw new Error(body?.statusMessage ?? `HTTP ${response.status}`)
+      } else {
+        const boundary = await loadLocalBoundary(city.id)
+        body = await fetchCityAirbnbAverage({ city, boundary })
+      }
       cities.push({
         cityId: city.id,
         medianTotalCents: Math.round(body.medianMonthlyUSD * 100),
         sampleSize: body.sampleSize,
+        neighborhoodCounts: body.neighborhoodCounts,
         searches: body.searches
       })
-      console.log(`${city.name}: $${body.medianMonthlyUSD} median (${body.sampleSize} listings)`)
+      const breakdown = Object.entries(body.neighborhoodCounts ?? {})
+        .map(([name, count]) => `${name}: ${count}`)
+        .join(', ')
+      console.log(`${city.name}: $${body.medianMonthlyUSD} median (${body.sampleSize} listings — ${breakdown})`)
     } catch (error) {
       cities.push({ cityId: city.id, medianTotalCents: null, sampleSize: 0, error: error.message })
       console.error(`${city.name}: ${error.message}`)
     }
-    await new Promise((done) => setTimeout(done, 1200))
+    await new Promise((done) => setTimeout(done, 800))
   }
 
   return {
     version: 1,
     source: 'Airbnb search',
+    scope: 'listed-neighborhoods',
     collectedAt: new Date().toISOString().slice(0, 10),
     currency: 'USD',
     priceBasis: 'search-displayed-30-night-total',

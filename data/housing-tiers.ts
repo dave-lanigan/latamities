@@ -4,6 +4,7 @@ export const MIN_SAMPLE_SIZE = 3
 
 export interface AirbnbSnapshot {
   version: number
+  scope?: string
   collectedAt: string
   checkin?: string
   checkout?: string
@@ -11,7 +12,8 @@ export interface AirbnbSnapshot {
     cityId: string
     medianTotalCents: number | null
     sampleSize: number
-    searches?: { checkin: string; checkout: string; url: string }[]
+    neighborhoodCounts?: Record<string, number>
+    searches?: { neighborhood?: string; checkin: string; checkout: string; url: string }[]
   }[]
 }
 

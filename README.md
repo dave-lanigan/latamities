@@ -35,14 +35,13 @@ bun run airbnb:averages path/to/quotes.json
 bun run airbnb:averages path/to/quotes.json --write
 ```
 
-To collect directly with the local Nuxt server running, use the same three 30-night searches for every city and save the resulting snapshot:
+To collect directly using each city's listed neighborhoods (filtered to exact polygons in `data/neighborhood-boundaries/<city>.geojson` or a 1.2 km radius around point pins across three 30-night stay windows) and save the resulting snapshot:
 
 ```bash
-bun run dev
-AIRBNB_API_BASE_URL=http://127.0.0.1:3000 bun run airbnb:averages --collect --write
+bun run airbnb:averages --collect --write
 ```
 
-Add `--city <id>` to test one city first. Direct collection is a point-in-time search sample, not a guaranteed market-wide census.
+Add `--city <id>` to test one city first, or set `AIRBNB_API_BASE_URL=http://127.0.0.1:3000` to collect through the local Nuxt server. Direct collection is a point-in-time search sample, not a guaranteed market-wide census.
 
 Keep the raw export outside the repo. `--write` adds a dated summary under `data/airbnb-snapshots/` without modifying profiles or storing listing IDs. Commit the summary and rebuild to publish. A city needs at least three unique quotes to display a median. The app ranks cities from the newest run with at least three eligible cities, keeping price ties together. If no run qualifies for ranking, it can show prices from the newest usable run without assigning tiers. The tiers describe relative short-stay prices, not local rents or overall living costs.
 
