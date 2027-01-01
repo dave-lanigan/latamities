@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { X } from 'lucide-vue-next'
+import { Share2, X } from 'lucide-vue-next'
 import AppLogo from '~/components/brand/AppLogo.vue'
 import Accordion from '~/components/ui/Accordion.vue'
 import CityLocalTime from '~/components/city/shared/CityLocalTime.vue'
@@ -18,6 +18,27 @@ const emit = defineEmits<{
 const visibleSections = computed(() =>
   CITY_SECTIONS.filter((section) => (section.isVisible ? section.isVisible(props.vm) : true))
 )
+
+const siteUrl = useSiteUrl()
+const linkCopied = ref(false)
+let copiedTimer: ReturnType<typeof setTimeout> | undefined
+
+async function shareCity() {
+  const url = `${siteUrl.replace(/\/$/, '')}/city/${props.vm.city.id}`
+  const title = `${props.vm.city.name}, ${props.vm.city.country} — LatAmities`
+  if (navigator.share) {
+    try {
+      await navigator.share({ title, url })
+    } catch {
+      // User dismissed the share sheet.
+    }
+    return
+  }
+  await navigator.clipboard.writeText(url)
+  linkCopied.value = true
+  clearTimeout(copiedTimer)
+  copiedTimer = setTimeout(() => { linkCopied.value = false }, 2000)
+}
 
 const relatedCities = computed(() => getRelatedCities(props.vm.city))
 const relatedHeading = computed(() =>
@@ -39,14 +60,25 @@ const relatedHeading = computed(() =>
           <p class="mt-1 text-sm italic text-teal-200/80">{{ vm.city.details.tagline }}</p>
           <CityLocalTime :timezone="vm.city.timezone" />
         </div>
-        <button
-          type="button"
-          class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-white/20"
-          aria-label="Close panel"
-          @click="emit('close')"
-        >
-          <X class="h-4 w-4" />
-        </button>
+        <div class="flex shrink-0 items-center gap-2">
+          <button
+            type="button"
+            class="flex h-10 items-center gap-1.5 rounded-full bg-white/10 px-3.5 text-sm font-semibold text-white transition hover:bg-white/20"
+            aria-label="Share this city"
+            @click="shareCity"
+          >
+            <Share2 class="h-4 w-4" />
+            {{ linkCopied ? 'Link copied' : 'Share' }}
+          </button>
+          <button
+            type="button"
+            class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-white/20"
+            aria-label="Close panel"
+            @click="emit('close')"
+          >
+            <X class="h-4 w-4" />
+          </button>
+        </div>
       </div>
     </div>
 
